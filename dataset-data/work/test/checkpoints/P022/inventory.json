@@ -1,0 +1,163 @@
+{
+  "key": "56a2d474fc22ed60fdf101ff6ca66ac7817656c0cc7fce04c23caace97a1a376",
+  "data": {
+    "publication": {
+      "in_scope": true,
+      "title": "Codesigning Alloy Compositions of CdSeyTe1/C0y Absorbers and MgxZn1/C0xO Contacts to Increase Solar Cell Efﬁciency",
+      "authors": "Imran S. Khan; Tursun Ablekim; Deborah L. McGott; Brian Good; Craig L. Perkins; Wyatt K. Metzger; Andriy Zakutayev",
+      "exclusion_reason": null,
+      "year": null,
+      "DOI": null
+    },
+    "materials": [
+      {
+        "material_id": "M1",
+        "material_name_raw": "CdSeyTe1/C0y",
+        "material_class": "CdTe",
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "bandgap_unit": null,
+        "dimensionality": null,
+        "bandgap_method": null
+      },
+      {
+        "material_id": "M2",
+        "material_name_raw": "MgxZn1/C0xO",
+        "material_class": "CIGS",
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "bandgap_unit": null,
+        "dimensionality": null,
+        "bandgap_method": null
+      }
+    ],
+    "devices": [
+      {
+        "device_id": "DV1",
+        "device_label": "MgxZn1/C0xO/CdSeyTe1/C0y combinatorial library device",
+        "device_type": "cell",
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "architecture": null,
+        "substrate_type": null,
+        "area_definition": null
+      }
+    ],
+    "layers": [
+      {
+        "device_id": "DV1",
+        "layer_order": 1,
+        "layer_material": "MgxZn1/C0xO",
+        "thickness_unit": null,
+        "deposition_method": "combinatorial radio frequency magnetron sputtering",
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 2,
+        "layer_material": "CdSeyTe1/C0y",
+        "thickness_unit": null,
+        "deposition_method": "sequential thermal evaporation",
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 3,
+        "layer_material": "Au",
+        "thickness_unit": null,
+        "deposition_method": "thermal evaporation",
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      }
+    ],
+    "measurements": [
+      {
+        "measurement_id": "MS1",
+        "device_id": "DV1",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "intensity_unit": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "light_intensity": null,
+        "scan_rate": null,
+        "certification_lab": null
+      },
+      {
+        "measurement_id": "MS2",
+        "device_id": "DV1",
+        "measurement_type": "EQE",
+        "scan_direction": null,
+        "intensity_unit": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "light_intensity": null,
+        "scan_rate": null,
+        "certification_lab": null
+      },
+      {
+        "measurement_id": "MS3",
+        "device_id": "DV1",
+        "measurement_type": "MPP tracking",
+        "scan_direction": null,
+        "intensity_unit": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "light_intensity": null,
+        "scan_rate": null,
+        "certification_lab": null
+      },
+      {
+        "measurement_id": "MS4",
+        "device_id": "DV1",
+        "measurement_type": "stability",
+        "scan_direction": null,
+        "intensity_unit": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "light_intensity": null,
+        "scan_rate": null,
+        "certification_lab": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 119.17,
+    "input_tokens": 3190,
+    "output_tokens": 776
+  }
+}

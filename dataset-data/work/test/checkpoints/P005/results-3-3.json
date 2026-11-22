@@ -1,0 +1,13 @@
+{
+  "key": "efe66b31943f0bbcd649be59f1dc1cb4169086853bfe4c653a124fcc4d025dbf",
+  "data": {
+    "results": []
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 21.48,
+    "input_tokens": 2193,
+    "output_tokens": 10
+  }
+}

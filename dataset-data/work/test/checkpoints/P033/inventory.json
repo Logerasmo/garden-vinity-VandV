@@ -1,0 +1,24 @@
+{
+  "key": "4c401843ea840be2f8d422f2cc8616739771fd4f77b0de6cd1f9652f9fc6f0b9",
+  "data": {
+    "publication": {
+      "in_scope": false,
+      "exclusion_reason": "The study focuses on inverted perovskite solar cells but does not report specific photovoltaic performance metrics (J-V curves, PCE, EQE) for the fabricated devices in the provided text. The abstract mentions an optimized device efficiency of 14.21% and stability data, but the detailed experimental results and layer stacks required to populate the entity arrays are not present in the excerpt. Additionally, the primary focus is on the synthesis method of NiOx nanoﬂakes rather than a comparative study of multiple device variants with full characterization as implied by the request for 'device variants' and 'measurements'. Without the specific J-V data, EQE spectra, or detailed layer stack thicknesses in the provided text, the dataset cannot be populated according to the strict instruction to 'Copy reported facts without making assumptions or estimates'.",
+      "title": null,
+      "year": null,
+      "DOI": null,
+      "authors": null
+    },
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": []
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 48.66,
+    "input_tokens": 2952,
+    "output_tokens": 226
+  }
+}

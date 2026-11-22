@@ -1,0 +1,34 @@
+{
+  "key": "10ae98429275f7b09188202e4f0a96722d30f2fdbfa3cc760be5c858fb43de81",
+  "data": {
+    "results": [
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 2,
+        "source_fragment": "The efficiency of the device was tested, and it achieved the highest power conversion efficiency of 0.59% [17].",
+        "device_id": null,
+        "measurement_id": null,
+        "cited_publication_id": "[17]",
+        "aggregation": null,
+        "source_table": null,
+        "source_figure": null,
+        "result_origin": "cited",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "spread_value": null,
+        "n_devices": null,
+        "source_section": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 36.85,
+    "input_tokens": 2077,
+    "output_tokens": 171
+  }
+}

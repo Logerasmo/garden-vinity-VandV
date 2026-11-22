@@ -1,0 +1,128 @@
+{
+  "key": "8ae7248874bf17137d60d8d9cf2fd40912244c8f230519cd541e516501184070",
+  "data": {
+    "publication": {
+      "in_scope": true,
+      "title": "Fast and Balanced Charge Transport Enabled by Solution-Processed Metal Oxide Layers for Efﬁcient and Stable Inverted Perovskite Solar Cells",
+      "authors": "Jing Zhang; James Mcgettrick; Kangyu Ji; Jinxin Bi; Thomas Webb; Xueping Liu; Dongtao Liu; Aobo Ren; Yuren Xiang; Bowei Li; Vlad Stolojan; Trystan Watson; Samuel D. Stranks; Wei Zhang",
+      "exclusion_reason": null,
+      "year": null,
+      "DOI": null
+    },
+    "materials": [
+      {
+        "material_id": "M1",
+        "material_name_raw": "Cu:NiOx/2-PACz/perovskite/SnO2/PCBM",
+        "material_class": "perovskite",
+        "bandgap_method": null,
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "bandgap_unit": null,
+        "dimensionality": null
+      }
+    ],
+    "devices": [
+      {
+        "device_id": "DV1",
+        "device_label": "champion device",
+        "device_type": "cell",
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "architecture": null,
+        "substrate_type": null,
+        "area_definition": null
+      }
+    ],
+    "layers": [
+      {
+        "device_id": "DV1",
+        "layer_order": 1,
+        "layer_material": "Cu:NiOx",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 2,
+        "layer_material": "2-PACz",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 3,
+        "layer_material": "perovskite",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 4,
+        "layer_material": "SnO2",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 5,
+        "layer_material": "PCBM",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      }
+    ],
+    "measurements": [
+      {
+        "measurement_id": "MS1",
+        "device_id": "DV1",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 107.61,
+    "input_tokens": 3086,
+    "output_tokens": 662
+  }
+}

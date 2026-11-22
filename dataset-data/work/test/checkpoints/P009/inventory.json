@@ -1,0 +1,130 @@
+{
+  "key": "63f2852efbcb083fdb01218592b40939cdb664d7f239b10448ebec0744de1413",
+  "data": {
+    "publication": {
+      "in_scope": true,
+      "title": "Selective Isolation of Surface Grain Boundaries by Oxide Dielectrics Improves Cd(Se,Te) Device Performance",
+      "authors": "B. Edward Sartor; Ryan Muzzio; Chun-Sheng Jiang; Chungho Lee; Craig L. Perkins; André D. Taylor; Matthew O. Reese",
+      "exclusion_reason": null,
+      "year": null,
+      "DOI": null
+    },
+    "materials": [
+      {
+        "material_id": "M1",
+        "material_name_raw": "Cd(Se,Te)",
+        "material_class": "CdTe",
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "bandgap_unit": null,
+        "dimensionality": null,
+        "bandgap_method": null
+      }
+    ],
+    "devices": [
+      {
+        "device_id": "DV1",
+        "device_label": "Control (no barrier layer)",
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null,
+        "substrate_type": null,
+        "area_definition": null
+      },
+      {
+        "device_id": "DV2",
+        "device_label": "AlGaOx barrier layer",
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null,
+        "substrate_type": null,
+        "area_definition": null
+      },
+      {
+        "device_id": "DV3",
+        "device_label": "SiOx barrier layer",
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null,
+        "substrate_type": null,
+        "area_definition": null
+      }
+    ],
+    "layers": [
+      {
+        "device_id": "DV1",
+        "layer_order": 1,
+        "layer_material": "Cd(Se,Te)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV2",
+        "layer_order": 1,
+        "layer_material": "Cd(Se,Te)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV3",
+        "layer_order": 1,
+        "layer_material": "Cd(Se,Te)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      }
+    ],
+    "measurements": [
+      {
+        "measurement_id": "MS1",
+        "device_id": "DV1;DV2;DV3",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 102.56,
+    "input_tokens": 2840,
+    "output_tokens": 534
+  }
+}

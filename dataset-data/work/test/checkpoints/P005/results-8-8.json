@@ -1,0 +1,34 @@
+{
+  "key": "a0256e44a4069484bb0243c5a94574337765e4d808ac28af39f0d3dc0e9134cc",
+  "data": {
+    "results": [
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 8,
+        "source_fragment": "coupling ZnAc2−CZTSSe with a 25 nm Mo insertion layer led to a champion PCE of 6.02% on an FTO substrate",
+        "device_id": null,
+        "measurement_id": null,
+        "cited_publication_id": null,
+        "aggregation": "champion",
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "spread_value": null,
+        "n_devices": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 54.27,
+    "input_tokens": 3227,
+    "output_tokens": 169
+  }
+}

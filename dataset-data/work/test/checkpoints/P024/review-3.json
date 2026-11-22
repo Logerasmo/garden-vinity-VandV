@@ -1,0 +1,34 @@
+{
+  "key": "6f62dcdb6a3fd9afcc1ecd9c7eb41dd6c9ec439fabf960fa0a058d781d1f9b34",
+  "data": {
+    "results": [
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 3,
+        "source_fragment": "An SnO2:F/TiO2/Sb2Se3/P3HT/Au device fabricated with a reactively sputtered TiO2 ETL achieved an improved 8.12% 𝜂 due to signiﬁcantly reduced series resistance (Rs) compared to similar device structures.",
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 152.34,
+    "input_tokens": 2477,
+    "output_tokens": 163
+  }
+}

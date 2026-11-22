@@ -1,0 +1,210 @@
+{
+  "key": "bc05681c9469af3eca026988e715e73a17ccf3889c4ceb77ee860b208d396b1b",
+  "data": {
+    "publication": {
+      "in_scope": true,
+      "title": "From Solutions to Photovoltaic Devices: Assessing the Impact of Zn Complexation for Bifacial Cu2ZnSn(S,Se)4 Thin Films",
+      "authors": "Alice Sheppard; Jacques Kenyon; Nada Benhaddou; Lila Mahmoud; Alexander W. Black; Jake W. Bowers; David J. Fermin",
+      "exclusion_reason": null,
+      "year": null,
+      "DOI": null
+    },
+    "materials": [
+      {
+        "material_id": "M1",
+        "material_name_raw": "Cu2ZnSn(S,Se)4 (CZTSSe)",
+        "material_class": "kesterite",
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "bandgap_unit": null,
+        "dimensionality": null,
+        "bandgap_method": null
+      }
+    ],
+    "devices": [
+      {
+        "device_id": "DV1",
+        "device_label": "ZnCl2-based CZTSSe on FTO",
+        "substrate_type": "flexible",
+        "area_definition": null,
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null
+      },
+      {
+        "device_id": "DV2",
+        "device_label": "ZnAc2-based CZTSSe on FTO",
+        "substrate_type": "flexible",
+        "area_definition": null,
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null
+      },
+      {
+        "device_id": "DV3",
+        "device_label": "ZnAc2-based CZTSSe with Mo interlayer on FTO",
+        "substrate_type": "flexible",
+        "area_definition": null,
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null
+      }
+    ],
+    "layers": [
+      {
+        "device_id": "DV1",
+        "layer_order": 1,
+        "layer_material": "FTO (SnO2)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 2,
+        "layer_material": "CZTSSe (precursor + selenized)",
+        "thickness_unit": null,
+        "deposition_method": "solution-based spin coating; reactive annealing",
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV2",
+        "layer_order": 1,
+        "layer_material": "FTO (SnO2)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV2",
+        "layer_order": 2,
+        "layer_material": "CZTSSe (precursor + selenized)",
+        "thickness_unit": null,
+        "deposition_method": "solution-based spin coating; reactive annealing",
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV3",
+        "layer_order": 1,
+        "layer_material": "FTO (SnO2)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV3",
+        "layer_order": 2,
+        "layer_material": "Mo",
+        "thickness_unit": "nm",
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV3",
+        "layer_order": 3,
+        "layer_material": "CZTSSe (precursor + selenized)",
+        "thickness_unit": null,
+        "deposition_method": "solution-based spin coating; reactive annealing",
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null
+      }
+    ],
+    "measurements": [
+      {
+        "measurement_id": "MS1",
+        "device_id": "DV1",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      },
+      {
+        "measurement_id": "MS2",
+        "device_id": "DV2",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      },
+      {
+        "measurement_id": "MS3",
+        "device_id": "DV3",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 162.44,
+    "input_tokens": 3000,
+    "output_tokens": 1059
+  }
+}

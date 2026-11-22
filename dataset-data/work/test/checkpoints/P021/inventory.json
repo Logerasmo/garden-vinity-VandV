@@ -1,0 +1,24 @@
+{
+  "key": "8776b750c74dedccb3952ae8648bb1774caaf0d2e5020a2f894f73f9557702d8",
+  "data": {
+    "publication": {
+      "in_scope": false,
+      "title": "Path Toward High-Eﬃciency CZTS Solar Cells with Buﬀer Layer Optimization",
+      "authors": "W. Henni; W.L. Rahal; D. Rached",
+      "exclusion_reason": "Simulation-only study",
+      "year": null,
+      "DOI": null
+    },
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": []
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 39.74,
+    "input_tokens": 3660,
+    "output_tokens": 109
+  }
+}

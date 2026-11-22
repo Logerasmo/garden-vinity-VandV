@@ -1,0 +1,354 @@
+{
+  "key": "6cbd40fbe3de07a60054eb9b931ea013077d17b015ba9f16dc344aeeaee96f33",
+  "pdf_hash": "9b2a1b3e01a4ed7599c2bb32ba26270a79f79d464299a6f1d96eee4601f22c8e",
+  "stats": [
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 102.81,
+      "input_tokens": 3426,
+      "output_tokens": 613
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 15.17,
+      "input_tokens": 1846,
+      "output_tokens": 10
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 16.11,
+      "input_tokens": 2123,
+      "output_tokens": 5
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 48.27,
+      "input_tokens": 3283,
+      "output_tokens": 201
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 19.73,
+      "input_tokens": 2505,
+      "output_tokens": 10
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 19.53,
+      "input_tokens": 2435,
+      "output_tokens": 10
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 19.35,
+      "input_tokens": 2338,
+      "output_tokens": 10
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 40.66,
+      "input_tokens": 2368,
+      "output_tokens": 187
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 37.24,
+      "input_tokens": 1962,
+      "output_tokens": 174
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 18.49,
+      "input_tokens": 2498,
+      "output_tokens": 5
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 152.34,
+      "input_tokens": 2477,
+      "output_tokens": 163
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 147.48,
+      "input_tokens": 2455,
+      "output_tokens": 130
+    }
+  ],
+  "tables": {
+    "publications": [
+      {
+        "publication_id": "P024",
+        "in_scope": true,
+        "title": "ReactiveDCSputteredTiO2 ElectronTransportLayersfor Cadmium-FreeSb2Se3 SolarCells",
+        "authors": "Christopher H. Don; Thomas P. Shalvey; Daniya A. Sindi; Bradley Lewis; Jack E. N. Swallow; Leon Bowen; Daniel F. Fernandes; Tomas Kubart; Deepnarayan Biswas; Pardeep K. Thakur; Tien-Lin Lee; Jonathan D. Major",
+        "exclusion_reason": null,
+        "year": null,
+        "DOI": null
+      }
+    ],
+    "materials": [
+      {
+        "publication_id": "P024",
+        "material_id": "M1",
+        "material_name_raw": "Sb2Se3",
+        "material_class": "Sb2Se3",
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "bandgap_unit": null,
+        "dimensionality": null,
+        "bandgap_method": null
+      }
+    ],
+    "devices": [
+      {
+        "publication_id": "P024",
+        "device_id": "DV1",
+        "device_label": "SnO2:F/TiO2/Sb2Se3/P3HT/Au",
+        "substrate_type": "flexible",
+        "area_definition": null,
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null
+      }
+    ],
+    "layers": [
+      {
+        "publication_id": "P024",
+        "device_id": "DV1",
+        "layer_order": 1,
+        "layer_material": "SnO2:F",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null,
+        "layer_id": "L001"
+      },
+      {
+        "publication_id": "P024",
+        "device_id": "DV1",
+        "layer_order": 2,
+        "layer_material": "TiO2",
+        "thickness_unit": null,
+        "deposition_method": "reactive DC sputtering",
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null,
+        "layer_id": "L002"
+      },
+      {
+        "publication_id": "P024",
+        "device_id": "DV1",
+        "layer_order": 3,
+        "layer_material": "Sb2Se3",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null,
+        "layer_id": "L003"
+      },
+      {
+        "publication_id": "P024",
+        "device_id": "DV1",
+        "layer_order": 4,
+        "layer_material": "P3HT",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null,
+        "layer_id": "L004"
+      },
+      {
+        "publication_id": "P024",
+        "device_id": "DV1",
+        "layer_order": 5,
+        "layer_material": "Au",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null,
+        "layer_id": "L005"
+      }
+    ],
+    "measurements": [
+      {
+        "publication_id": "P024",
+        "measurement_id": "MS1",
+        "device_id": "DV1",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      }
+    ],
+    "results": [
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 3,
+        "source_fragment": "An SnO2:F/TiO2/Sb2Se3/P3HT/Au device fabricated with a reactively sputtered TiO2 ETL achieved an improved 8.12% 𝜂 due to signiﬁcantly reduced series resistance (Rs) compared to similar device structures.",
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": null,
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null,
+        "normalized_value": null,
+        "normalized_unit": null,
+        "metric_value": null,
+        "metric_unit": null,
+        "material_id": null,
+        "publication_id": "P024",
+        "result_id": "R0001",
+        "duplicate_of": null
+      },
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 9,
+        "source_fragment": "The much reduced Rs of the cell in Figure 9a of 2.73 Ω cm2 (taken at open-circuit)...",
+        "result_origin": "primary",
+        "metric_name": "Rs",
+        "raw_value": null,
+        "raw_unit": null,
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null,
+        "normalized_value": null,
+        "normalized_unit": null,
+        "metric_value": null,
+        "metric_unit": null,
+        "material_id": null,
+        "publication_id": "P024",
+        "result_id": "R0002",
+        "duplicate_of": null
+      }
+    ],
+    "issues": []
+  },
+  "review": [
+    {
+      "reason": "цитата не найдена на странице",
+      "result": {
+        "extraction_status": "present_not_extractable",
+        "source_page": 3,
+        "source_fragment": "An SnO2:F/TiO2/Sb2Se3/P3HT/Au device fabricated with a reactively sputtered TiO2 ETL achieved an improved 8.12% 𝜂 due to signiﬁcantly reduced series resistance (Rs) compared to similar device structures.",
+        "device_id": "DV1",
+        "measurement_id": "MS1",
+        "cited_publication_id": null,
+        "source_table": null,
+        "source_figure": null,
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "spread_value": null,
+        "n_devices": null,
+        "aggregation": null,
+        "source_section": null
+      }
+    },
+    {
+      "reason": "цитата не найдена на странице",
+      "result": {
+        "extraction_status": "present_not_extractable",
+        "source_page": 9,
+        "source_fragment": "Figure 9a shows the device’s resistance to shunting pathways... The much reduced Rs of the cell in Figure 9a of 2.73 Ω cm2 (taken at open-circuit)...",
+        "device_id": "DV1",
+        "measurement_id": "MS1",
+        "cited_publication_id": null,
+        "source_table": null,
+        "source_figure": "Figure 9a",
+        "result_origin": "primary",
+        "metric_name": "Rs",
+        "raw_value": null,
+        "raw_unit": "Ω cm2",
+        "time_point": null,
+        "time_unit": null,
+        "spread_value": null,
+        "n_devices": null,
+        "aggregation": null,
+        "source_section": null
+      }
+    },
+    {
+      "reason": "цитата не найдена на странице",
+      "result": {
+        "extraction_status": "present_not_extractable",
+        "source_page": 10,
+        "source_fragment": "The32.5mAcm−2 Jsc (Figure9a)isapproachingthemaximum...",
+        "device_id": null,
+        "measurement_id": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_table": null,
+        "source_figure": "Figure 9a",
+        "result_origin": "primary",
+        "metric_name": "Jsc",
+        "raw_value": null,
+        "raw_unit": "mA cm-2",
+        "time_point": null,
+        "time_unit": null,
+        "spread_value": null,
+        "n_devices": null,
+        "source_section": null
+      }
+    }
+  ]
+}

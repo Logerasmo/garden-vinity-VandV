@@ -1,0 +1,54 @@
+{
+  "key": "20f6a956319f75583da0c28abf4c5f70557ff1468f30b072b9aeea96fd36f39d",
+  "data": {
+    "results": [
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 1,
+        "source_fragment": "PV device based on high-quality CIGS bulk single crystal demonstrates high open-circuit voltage of 0.765 V with the efficiency of 12.6%.",
+        "device_id": null,
+        "measurement_id": null,
+        "cited_publication_id": null,
+        "source_table": null,
+        "source_figure": null,
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "spread_value": null,
+        "n_devices": null,
+        "aggregation": null,
+        "source_section": null
+      },
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 1,
+        "source_fragment": "PV device based on high-quality CIGS bulk single crystal demonstrates high open-circuit voltage of 0.765 V with the efficiency of 12.6%.",
+        "device_id": null,
+        "measurement_id": null,
+        "cited_publication_id": null,
+        "source_table": null,
+        "source_figure": null,
+        "result_origin": "primary",
+        "metric_name": "Voc",
+        "raw_value": null,
+        "raw_unit": "V",
+        "time_point": null,
+        "time_unit": null,
+        "spread_value": null,
+        "n_devices": null,
+        "aggregation": null,
+        "source_section": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 39.3,
+    "input_tokens": 1859,
+    "output_tokens": 215
+  }
+}

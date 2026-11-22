@@ -1,0 +1,24 @@
+{
+  "key": "e257b0c6116ce1eef64fd34e60dc61ef6042469ca13167af499aa0e7322c4040",
+  "data": {
+    "publication": {
+      "in_scope": false,
+      "title": null,
+      "authors": null,
+      "exclusion_reason": "The provided text is an excerpt from a research article (Nature Communications) discussing low-dimensional perovskites (LDPs). While it mentions device fabrication and reports a champion PCE of 9.4%, the specific experimental details required for Pass 1 (complete layer stack, precise measurement conditions like light intensity/area, full device variants, and complete bibliographic data including DOI) are not fully present in this excerpt alone to construct a complete dataset entry without assumptions or external lookup. Furthermore, the text describes the material properties and fabrication strategy but does not explicitly list the full device architecture (e.g., specific ETL/HTL materials, exact layer thicknesses for every component) in a tabular or explicit format suitable for direct extraction as 'reported facts' without inference.",
+      "year": null,
+      "DOI": null
+    },
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": []
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 46.76,
+    "input_tokens": 2671,
+    "output_tokens": 225
+  }
+}

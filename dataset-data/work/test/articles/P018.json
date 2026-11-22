@@ -1,0 +1,33 @@
+{
+  "key": "cee48bf6f67bee70cbb215fe0be9019694200863f02d910a0773cc1c5abb701e",
+  "pdf_hash": "a001b28ad9cf30851ed6e9b11a80efede7f24d59f696ee6720bd8f2c7ca9daeb",
+  "stats": [
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 36.58,
+      "input_tokens": 2855,
+      "output_tokens": 127
+    }
+  ],
+  "tables": {
+    "publications": [
+      {
+        "publication_id": "P018",
+        "in_scope": false,
+        "title": "Article P018",
+        "authors": "",
+        "exclusion_reason": "The text describes Silicon (c-Si) SHJ solar cells. The scope explicitly excludes c-Si devices and only includes single-junction perovskite, CIGS, CdTe, kesterite, Sb2Se3 or thin-film Si devices.",
+        "year": null,
+        "DOI": null
+      }
+    ],
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": [],
+    "results": [],
+    "issues": []
+  },
+  "review": []
+}

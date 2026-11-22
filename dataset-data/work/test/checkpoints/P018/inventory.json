@@ -1,0 +1,24 @@
+{
+  "key": "a1036a2a706eba7672679e519ac1b14282f19f866cc3eeb5fdedeac8af0fb793",
+  "data": {
+    "publication": {
+      "in_scope": false,
+      "title": "Article P018",
+      "authors": "",
+      "exclusion_reason": "The text describes Silicon (c-Si) SHJ solar cells. The scope explicitly excludes c-Si devices and only includes single-junction perovskite, CIGS, CdTe, kesterite, Sb2Se3 or thin-film Si devices.",
+      "year": null,
+      "DOI": null
+    },
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": []
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 36.58,
+    "input_tokens": 2855,
+    "output_tokens": 127
+  }
+}

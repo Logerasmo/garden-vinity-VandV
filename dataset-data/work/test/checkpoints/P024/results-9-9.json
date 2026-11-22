@@ -1,0 +1,34 @@
+{
+  "key": "63c31c4c24d8db73b536ba0a8a09aeb0ae227a2463bbc7e7f247ad86c8869bf7",
+  "data": {
+    "results": [
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 9,
+        "source_fragment": "Figure 9a shows the device’s resistance to shunting pathways... The much reduced Rs of the cell in Figure 9a of 2.73 Ω cm2 (taken at open-circuit)...",
+        "device_id": "DV1",
+        "measurement_id": "MS1",
+        "cited_publication_id": null,
+        "source_table": null,
+        "source_figure": "Figure 9a",
+        "result_origin": "primary",
+        "metric_name": "Rs",
+        "raw_value": null,
+        "raw_unit": "Ω cm2",
+        "time_point": null,
+        "time_unit": null,
+        "spread_value": null,
+        "n_devices": null,
+        "aggregation": null,
+        "source_section": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 40.66,
+    "input_tokens": 2368,
+    "output_tokens": 187
+  }
+}

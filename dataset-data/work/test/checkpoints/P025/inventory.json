@@ -1,0 +1,160 @@
+{
+  "key": "6409239c94896c3f15e3ba391b3928d83cb94854fd4b02116671c214010d6916",
+  "data": {
+    "publication": {
+      "in_scope": true,
+      "title": "Constructing Heterostructure through Bidentate Coordination toward Operationally Stable Inverted Perovskite Solar Cells",
+      "authors": "Caiyi Zhang; Ting Guo; Luis K. Ono; Shuai Yuan; Tianhao Wu; Hengyuan Wang; Jiahao Zhang; Xiaomin Liu; Xiaomin Huo; Congyang Zhang; Chenfeng Ding; Tongtong Li; Yanbo Wang; Liyuan Han; Yabing Qi",
+      "exclusion_reason": null,
+      "year": null,
+      "DOI": null
+    },
+    "materials": [
+      {
+        "material_id": "M1",
+        "material_name_raw": "Inverted Perovskite (FA-based)",
+        "material_class": "perovskite",
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "bandgap_unit": null,
+        "dimensionality": null,
+        "bandgap_method": null
+      }
+    ],
+    "devices": [
+      {
+        "device_id": "DV1",
+        "device_label": "1,2-DITFB-based inverted PSC",
+        "device_type": "cell",
+        "architecture": "p-i-n",
+        "substrate_type": "flexible",
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "area_definition": null
+      }
+    ],
+    "layers": [
+      {
+        "device_id": "DV1",
+        "layer_order": 1,
+        "layer_material": "Hole Transport Layer (HTL)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 2,
+        "layer_material": "Perovskite (FA-based)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 3,
+        "layer_material": "1,2-DITFB",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 4,
+        "layer_material": "C60",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 5,
+        "layer_material": "Ag",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      }
+    ],
+    "measurements": [
+      {
+        "measurement_id": "MS1",
+        "device_id": "DV1",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      },
+      {
+        "measurement_id": "MS2",
+        "device_id": "DV1",
+        "measurement_type": "EQE",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      },
+      {
+        "measurement_id": "MS3",
+        "device_id": "DV1",
+        "measurement_type": "stability",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": "unencapsulated; 500 h aging under illumination at N2",
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 120.28,
+    "input_tokens": 3055,
+    "output_tokens": 778
+  }
+}

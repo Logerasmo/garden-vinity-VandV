@@ -1,0 +1,154 @@
+{
+  "key": "17d7e1874b0cbc3ae8e3ef0790bb4069d763df82bb7ce47c43587711b3852049",
+  "data": {
+    "publication": {
+      "in_scope": true,
+      "title": "Performance improvement of Cu2ZnSn(S,Se)4 thin-film solar cells by optimizing the selenization temperature",
+      "authors": "Xiaogong Lv; Chengjun Zhu; Yanchun Yang; Ruijian Liu; Wenliang Fan; Yiming Wang",
+      "exclusion_reason": null,
+      "year": null,
+      "DOI": null
+    },
+    "materials": [
+      {
+        "material_id": "M1",
+        "material_name_raw": "Cu2ZnSn(S,Se)4 (CZTSSe)",
+        "material_class": "kesterite",
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "bandgap_unit": null,
+        "dimensionality": null,
+        "bandgap_method": null
+      }
+    ],
+    "devices": [
+      {
+        "device_id": "DV1",
+        "device_label": "CZTSSe cell device with absorber layer selenized at 480 C",
+        "active_area": "0.22 cm2",
+        "absorber_material_id": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null,
+        "substrate_type": null,
+        "area_definition": null
+      },
+      {
+        "device_id": "DV2",
+        "device_label": "CZTSSe cell device with absorber layer selenized at 550 C",
+        "active_area": "0.22 cm2",
+        "absorber_material_id": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null,
+        "substrate_type": null,
+        "area_definition": null
+      },
+      {
+        "device_id": "DV3",
+        "device_label": "CZTSSe cell device with absorber layer selenized at 610 C",
+        "active_area": "0.22 cm2",
+        "absorber_material_id": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null,
+        "substrate_type": null,
+        "area_definition": null
+      }
+    ],
+    "layers": [
+      {
+        "device_id": "DV1;DV2;DV3",
+        "layer_order": 1,
+        "layer_material": "CZTSSe absorber layer",
+        "thickness_unit": null,
+        "deposition_method": "water-based solution approach followed by selenization",
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      }
+    ],
+    "measurements": [
+      {
+        "measurement_id": "MS1",
+        "device_id": "DV1;DV2;DV3",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "light_intensity": "AM 1.5G",
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      },
+      {
+        "measurement_id": "MS2",
+        "device_id": "DV1;DV2;DV3",
+        "measurement_type": "EQE",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      },
+      {
+        "measurement_id": "MS3",
+        "device_id": "DV1;DV2;DV3",
+        "measurement_type": "MPP tracking",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      },
+      {
+        "measurement_id": "MS4",
+        "device_id": "DV1;DV2;DV3",
+        "measurement_type": "stability",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 117.34,
+    "input_tokens": 3274,
+    "output_tokens": 740
+  }
+}

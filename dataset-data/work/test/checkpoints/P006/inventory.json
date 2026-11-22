@@ -1,0 +1,24 @@
+{
+  "key": "9299b0f5f1e27bd11ec7862eab18fde9ed5e04bcc15a0d1f56aa554c3ea8363e",
+  "data": {
+    "publication": {
+      "in_scope": false,
+      "exclusion_reason": "The study focuses on inverted perovskite solar cells (PSCs), which are single-junction devices. However, the provided text is an abstract and introduction section that discusses general literature and device concepts but does not contain specific experimental data for fabricated devices with reported photovoltaic measurements (J-V, EQE, etc.) in tables or figures within the provided excerpts. The prompt requires extracting data for experimentally fabricated devices with measurements; without the results section containing specific device variants and their measured values, this cannot be processed as a valid dataset entry for Pass 1.",
+      "title": null,
+      "year": null,
+      "DOI": null,
+      "authors": null
+    },
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": []
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 53.84,
+    "input_tokens": 3240,
+    "output_tokens": 169
+  }
+}

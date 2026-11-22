@@ -1,0 +1,542 @@
+{
+  "key": "aba5d9192ef9f5cbc218698418a0e294e09f6c19ec1f3033ae67dde781cd57c7",
+  "pdf_hash": "cadc27ba5e4386fdc2a0a694f808ba11b201c51118435283470cef25f2e54a18",
+  "stats": [
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 125.11,
+      "input_tokens": 2963,
+      "output_tokens": 774
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 13.32,
+      "input_tokens": 1230,
+      "output_tokens": 10
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 21.14,
+      "input_tokens": 2514,
+      "output_tokens": 10
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 19.92,
+      "input_tokens": 2488,
+      "output_tokens": 10
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 33.12,
+      "input_tokens": 1723,
+      "output_tokens": 176
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 121.86,
+      "input_tokens": 2474,
+      "output_tokens": 877
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 139.33,
+      "input_tokens": 2660,
+      "output_tokens": 10
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 140.34,
+      "input_tokens": 2399,
+      "output_tokens": 132
+    }
+  ],
+  "tables": {
+    "publications": [
+      {
+        "publication_id": "P001",
+        "in_scope": true,
+        "title": "CZTS thin film solar cells on flexible Molybdenum foil by electrodeposition‑annealing route",
+        "authors": "M. I. Khalil; R. Bernasconi; A. Lucotti; A. Le Donne; R. A. Mereu; S. Binetti; J. L. Hart; M. L. Taheri; L. Nobili; L. Magagnin",
+        "exclusion_reason": null,
+        "year": null,
+        "DOI": null
+      }
+    ],
+    "materials": [
+      {
+        "publication_id": "P001",
+        "material_id": "M1",
+        "material_name_raw": "CZTS (Cu2ZnSnS4)",
+        "bandgap_unit": "eV",
+        "bandgap_method": "cited",
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "material_class": null,
+        "dimensionality": null
+      }
+    ],
+    "devices": [
+      {
+        "publication_id": "P001",
+        "device_id": "DV1",
+        "device_label": "Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil",
+        "substrate_type": "flexible",
+        "area_definition": null,
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null
+      }
+    ],
+    "layers": [
+      {
+        "publication_id": "P001",
+        "device_id": "DV1",
+        "layer_order": 1,
+        "layer_material": "Mo",
+        "thickness_unit": "nm",
+        "deposition_method": "DC sputtering (800 nm back contact)",
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null,
+        "layer_id": "L001"
+      },
+      {
+        "publication_id": "P001",
+        "device_id": "DV1",
+        "layer_order": 2,
+        "layer_material": "CZTS",
+        "thickness_unit": "nm",
+        "deposition_method": "electrodeposition-annealing",
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null,
+        "layer_id": "L002"
+      },
+      {
+        "publication_id": "P001",
+        "device_id": "DV1",
+        "layer_order": 3,
+        "layer_material": "CdS",
+        "thickness_unit": "nm",
+        "deposition_method": "chemical bath deposition",
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null,
+        "layer_id": "L003"
+      },
+      {
+        "publication_id": "P001",
+        "device_id": "DV1",
+        "layer_order": 4,
+        "layer_material": "i-ZnO",
+        "thickness_unit": "nm",
+        "deposition_method": "DC sputtering",
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null,
+        "layer_id": "L004"
+      },
+      {
+        "publication_id": "P001",
+        "device_id": "DV1",
+        "layer_order": 5,
+        "layer_material": "Al-ZnO",
+        "thickness_unit": "nm",
+        "deposition_method": "DC sputtering",
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null,
+        "layer_id": "L005"
+      },
+      {
+        "publication_id": "P001",
+        "device_id": "DV1",
+        "layer_order": 6,
+        "layer_material": "Al",
+        "thickness_unit": "nm",
+        "deposition_method": "evaporation/deposition",
+        "annealing_temperature": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_time": null,
+        "atmosphere": null,
+        "layer_id": "L006"
+      }
+    ],
+    "measurements": [
+      {
+        "publication_id": "P001",
+        "measurement_id": "MS1",
+        "device_id": "DV1",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      }
+    ],
+    "results": [
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 7,
+        "source_fragment": "As fabricated Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil device shows 0.55% power conversion efficiency",
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": null,
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null,
+        "normalized_value": null,
+        "normalized_unit": null,
+        "metric_value": null,
+        "metric_unit": null,
+        "material_id": null,
+        "publication_id": "P001",
+        "result_id": "R0001",
+        "duplicate_of": null
+      }
+    ],
+    "issues": []
+  },
+  "review": [
+    {
+      "reason": "цитата не найдена на странице",
+      "result": {
+        "extraction_status": "present_not_extractable",
+        "source_page": 7,
+        "source_fragment": "As fabricated Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil device shows 0.55% power conversion efficiency",
+        "device_id": "DV1",
+        "measurement_id": "MS1",
+        "cited_publication_id": null,
+        "source_table": null,
+        "source_figure": "Fig. 6a",
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "spread_value": null,
+        "n_devices": null,
+        "aggregation": null,
+        "source_section": null
+      }
+    },
+    {
+      "reason": "цитата не найдена на странице",
+      "result": {
+        "extraction_status": "extracted",
+        "source_page": 8,
+        "source_fragment": "As fabricated Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil device shows 0.55% power conversion efficiency Fig. 6a shows the current–voltage (J-V) characteristics of CZTS solar cells measured under AM 1.5 illumination. As fabricated Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil device shows 0.55% power conversion efficiency (PCE) with Jsc = 7.60 mA/cm2, Voc = 203.98 mV and FF = 35.68%. The low fill factor can come from high series resistance due to back contact electrical characteristics.",
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": "0.55%",
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    },
+    {
+      "reason": "цитата не найдена на странице",
+      "result": {
+        "extraction_status": "extracted",
+        "source_page": 8,
+        "source_fragment": "As fabricated Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil device shows 0.55% power conversion efficiency Fig. 6a shows the current–voltage (J-V) characteristics of CZTS solar cells measured under AM 1.5 illumination. As fabricated Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil device shows 0.55% power conversion efficiency (PCE) with Jsc = 7.60 mA/cm2, Voc = 203.98 mV and FF = 35.68%. The low fill factor can come from high series resistance due to back contact electrical characteristics.",
+        "result_origin": "primary",
+        "metric_name": "Jsc",
+        "raw_value": "7.60",
+        "raw_unit": "mA/cm2",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    },
+    {
+      "reason": "цитата не найдена на странице",
+      "result": {
+        "extraction_status": "extracted",
+        "source_page": 8,
+        "source_fragment": "As fabricated Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil device shows 0.55% power conversion efficiency Fig. 6a shows the current–voltage (J-V) characteristics of CZTS solar cells measured under AM 1.5 illumination. As fabricated Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil device shows 0.55% power conversion efficiency (PCE) with Jsc = 7.60 mA/cm2, Voc = 203.98 mV and FF = 35.68%. The low fill factor can come from high series resistance due to back contact electrical characteristics.",
+        "result_origin": "primary",
+        "metric_name": "Voc",
+        "raw_value": "203.98",
+        "raw_unit": "mV",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    },
+    {
+      "reason": "цитата не найдена на странице",
+      "result": {
+        "extraction_status": "extracted",
+        "source_page": 8,
+        "source_fragment": "As fabricated Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil device shows 0.55% power conversion efficiency Fig. 6a shows the current–voltage (J-V) characteristics of CZTS solar cells measured under AM 1.5 illumination. As fabricated Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil device shows 0.55% power conversion efficiency (PCE) with Jsc = 7.60 mA/cm2, Voc = 203.98 mV and FF = 35.68%. The low fill factor can come from high series resistance due to back contact electrical characteristics.",
+        "result_origin": "primary",
+        "metric_name": "FF",
+        "raw_value": "35.68",
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    },
+    {
+      "reason": "число не найдено в указанном фрагменте",
+      "result": {
+        "extraction_status": "extracted",
+        "source_page": 8,
+        "source_fragment": "Figure 6b shows the external quantum efficiency (EQE) spectrum of our CZTS solar cell between 350 and 1000 nm. The EQE demonstrates a low overall spectrum response with the maximum value of 38.5% (at 510 nm) indicating a high recombination rate, in agreement with Voc value obtained by J-V characterization.",
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    },
+    {
+      "reason": "число не найдено в указанном фрагменте",
+      "result": {
+        "extraction_status": "extracted",
+        "source_page": 8,
+        "source_fragment": "Figure 6b shows the external quantum efficiency (EQE) spectrum of our CZTS solar cell between 350 and 1000 nm. The EQE demonstrates a low overall spectrum response with the maximum value of 38.5% (at 510 nm) indicating a high recombination rate, in agreement with Voc value obtained by J-V characterization.",
+        "result_origin": "primary",
+        "metric_name": "Jsc",
+        "raw_value": null,
+        "raw_unit": "mA/cm2",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    },
+    {
+      "reason": "число не найдено в указанном фрагменте",
+      "result": {
+        "extraction_status": "extracted",
+        "source_page": 8,
+        "source_fragment": "Figure 6b shows the external quantum efficiency (EQE) spectrum of our CZTS solar cell between 350 and 1000 nm. The EQE demonstrates a low overall spectrum response with the maximum value of 38.5% (at 510 nm) indicating a high recombination rate, in agreement with Voc value obtained by J-V characterization.",
+        "result_origin": "primary",
+        "metric_name": "Voc",
+        "raw_value": null,
+        "raw_unit": "mV",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    },
+    {
+      "reason": "число не найдено в указанном фрагменте",
+      "result": {
+        "extraction_status": "extracted",
+        "source_page": 8,
+        "source_fragment": "Figure 6b shows the external quantum efficiency (EQE) spectrum of our CZTS solar cell between 350 and 1000 nm. The EQE demonstrates a low overall spectrum response with the maximum value of 38.5% (at 510 nm) indicating a high recombination rate, in agreement with Voc value obtained by J-V characterization.",
+        "result_origin": "primary",
+        "metric_name": "FF",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    },
+    {
+      "reason": "число не найдено в указанном фрагменте",
+      "result": {
+        "extraction_status": "extracted",
+        "source_page": 8,
+        "source_fragment": "Figure 6b shows the external quantum efficiency (EQE) spectrum of our CZTS solar cell between 350 and 1000 nm. The EQE demonstrates a low overall spectrum response with the maximum value of 38.5% (at 510 nm) indicating a high recombination rate, in agreement with Voc value obtained by J-V characterization.",
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    },
+    {
+      "reason": "число не найдено в указанном фрагменте",
+      "result": {
+        "extraction_status": "extracted",
+        "source_page": 8,
+        "source_fragment": "Figure 6b shows the external quantum efficiency (EQE) spectrum of our CZTS solar cell between 350 and 1000 nm. The EQE demonstrates a low overall spectrum response with the maximum value of 38.5% (at 510 nm) indicating a high recombination rate, in agreement with Voc value obtained by J-V characterization.",
+        "result_origin": "primary",
+        "metric_name": "Jsc",
+        "raw_value": null,
+        "raw_unit": "mA/cm2",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    },
+    {
+      "reason": "число не найдено в указанном фрагменте",
+      "result": {
+        "extraction_status": "extracted",
+        "source_page": 8,
+        "source_fragment": "Figure 6b shows the external quantum efficiency (EQE) spectrum of our CZTS solar cell between 350 and 1000 nm. The EQE demonstrates a low overall spectrum response with the maximum value of 38.5% (at 510 nm) indicating a high recombination rate, in agreement with Voc value obtained by J-V characterization.",
+        "result_origin": "primary",
+        "metric_name": "Voc",
+        "raw_value": null,
+        "raw_unit": "mV",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    },
+    {
+      "reason": "число не найдено в указанном фрагменте",
+      "result": {
+        "extraction_status": "extracted",
+        "source_page": 8,
+        "source_fragment": "Figure 6b shows the external quantum efficiency (EQE) spectrum of our CZTS solar cell between 350 and 1000 nm. The EQE demonstrates a low overall spectrum response with the maximum value of 38.5% (at 510 nm) indicating a high recombination rate, in agreement with Voc value obtained by J-V characterization.",
+        "result_origin": "primary",
+        "metric_name": "FF",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    }
+  ]
+}

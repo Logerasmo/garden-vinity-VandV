@@ -1,0 +1,133 @@
+{
+  "key": "2c00afaf266739f0875c4c4e1d78358f4fb215fd10a749fe37b98516599238f5",
+  "data": {
+    "publication": {
+      "in_scope": true,
+      "title": "The effect of remnant CdSe layers on the performance of CdSeTe/CdTe photovoltaic devices",
+      "authors": "Xiaolei Liu; Ali Abbas; Mustafa Togay; Vlad Kornienko; Rachael Greenhalgh; Kieran Curson; Jake Bowers; Kurt Barth; Michael Walls; Ebin Bastola; Griffin Barros-King; Adam B. Phillips; Michael J. Heben",
+      "exclusion_reason": null,
+      "year": null,
+      "DOI": null
+    },
+    "materials": [
+      {
+        "material_id": "M1",
+        "material_name_raw": "CdSeTe/CdTe (with intrinsic SnO2 window)",
+        "bandgap_unit": "eV",
+        "bandgap_method": null,
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "material_class": null,
+        "dimensionality": null
+      }
+    ],
+    "devices": [
+      {
+        "device_id": "DV1",
+        "device_label": "CdSe precursor thickness 120 nm",
+        "device_type": "cell",
+        "substrate_type": "flexible",
+        "area_definition": null,
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "architecture": null
+      },
+      {
+        "device_id": "DV2",
+        "device_label": "CdSe precursor thickness 400 nm",
+        "device_type": "cell",
+        "substrate_type": "flexible",
+        "area_definition": null,
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "architecture": null
+      }
+    ],
+    "layers": [
+      {
+        "device_id": "DV1;DV2",
+        "layer_order": 1,
+        "layer_material": "intrinsic SnO2",
+        "thickness_unit": "nm",
+        "deposition_method": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1;DV2",
+        "layer_order": 2,
+        "layer_material": "CdSe precursor",
+        "thickness_unit": "nm",
+        "deposition_method": "evaporation",
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1;DV2",
+        "layer_order": 3,
+        "layer_material": "CdTe",
+        "thickness_unit": "nm",
+        "deposition_method": "evaporation",
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "atmosphere": null
+      }
+    ],
+    "measurements": [
+      {
+        "measurement_id": "MS1",
+        "device_id": "DV1;DV2",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "light_intensity": "AM 1.5G",
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      },
+      {
+        "measurement_id": "MS2",
+        "device_id": "DV1;DV2",
+        "measurement_type": "EQE",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 110.5,
+    "input_tokens": 2741,
+    "output_tokens": 734
+  }
+}

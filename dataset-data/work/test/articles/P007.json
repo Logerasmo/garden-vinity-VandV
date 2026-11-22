@@ -1,0 +1,33 @@
+{
+  "key": "5ff39865f23a139a551f0dff189867fdc39f1a900938350eb998041f2e794ec3",
+  "pdf_hash": "e5c2ddb66326f297b134aefc26aa299fb140634484d87d0107cafcbb333c63bc",
+  "stats": [
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 46.22,
+      "input_tokens": 2956,
+      "output_tokens": 128
+    }
+  ],
+  "tables": {
+    "publications": [
+      {
+        "publication_id": "P007",
+        "in_scope": false,
+        "exclusion_reason": "The study focuses on monolithic Perovskite/Perovskite/Silicon Triple-Junction solar cells (tandem-only study). The scope excludes tandem-only studies and simulation-only studies. Additionally, the provided text is an introduction discussing literature but does not contain experimental data for a fabricated single-junction device with photovoltaic measurements in this specific article.",
+        "title": null,
+        "year": null,
+        "DOI": null,
+        "authors": null
+      }
+    ],
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": [],
+    "results": [],
+    "issues": []
+  },
+  "review": []
+}

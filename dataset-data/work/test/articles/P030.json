@@ -1,0 +1,33 @@
+{
+  "key": "220c7f20c601132f0ed11af417c447da2861b15573f18419806c0516ca0ea5b0",
+  "pdf_hash": "8738dafa9f1f26a926e574aa739d95b4307a66b034a156879dbf54952326dc7a",
+  "stats": [
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 47.83,
+      "input_tokens": 3183,
+      "output_tokens": 203
+    }
+  ],
+  "tables": {
+    "publications": [
+      {
+        "publication_id": "P030",
+        "in_scope": false,
+        "exclusion_reason": "The study focuses on perovskite solar cells with petal-inspired photonic nanostructures (light-polymerized coatings) applied to the front surface for light trapping and protection. The absorber material is not explicitly detailed in the provided excerpts beyond being a 'perovskite', and the primary innovation is the external coating rather than the intrinsic device stack or absorber composition. Furthermore, the text describes applying these coatings to existing cells (reference and control) rather than defining a new single-junction perovskite device variant with specific layer stacks as the primary experimental subject for extraction in this context. The provided text lacks the specific absorber composition details required to define the 'absorber materials' entity array confidently without assumptions.",
+        "title": null,
+        "year": null,
+        "DOI": null,
+        "authors": null
+      }
+    ],
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": [],
+    "results": [],
+    "issues": []
+  },
+  "review": []
+}

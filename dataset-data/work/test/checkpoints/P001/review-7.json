@@ -1,0 +1,34 @@
+{
+  "key": "870973f94335ecb103d916f2d12e6c806dfc23cb41df8864f9ddbaa0b8c45f52",
+  "data": {
+    "results": [
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 7,
+        "source_fragment": "As fabricated Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil device shows 0.55% power conversion efficiency",
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "device_id": null,
+        "measurement_id": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 140.34,
+    "input_tokens": 2399,
+    "output_tokens": 132
+  }
+}

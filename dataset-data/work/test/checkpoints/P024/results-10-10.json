@@ -1,0 +1,34 @@
+{
+  "key": "7550ea05ab9a062780b76d264f6bfb475aa332c650d32ad65888b4ed80ce045d",
+  "data": {
+    "results": [
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 10,
+        "source_fragment": "The32.5mAcm−2 Jsc (Figure9a)isapproachingthemaximum...",
+        "device_id": null,
+        "measurement_id": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_table": null,
+        "source_figure": "Figure 9a",
+        "result_origin": "primary",
+        "metric_name": "Jsc",
+        "raw_value": null,
+        "raw_unit": "mA cm-2",
+        "time_point": null,
+        "time_unit": null,
+        "spread_value": null,
+        "n_devices": null,
+        "source_section": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 37.24,
+    "input_tokens": 1962,
+    "output_tokens": 174
+  }
+}

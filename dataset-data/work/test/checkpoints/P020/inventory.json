@@ -1,0 +1,24 @@
+{
+  "key": "e14baf641410f1656ecfc9158847b5a15d505b410f6381b9c0a26fc0d615ef47",
+  "data": {
+    "publication": {
+      "in_scope": false,
+      "title": "Optoelectronic optimization of graded-bandgap CdTeSe thin-film solar cells",
+      "authors": "Faiz Ahmad; Akhlesh Lakhtakia; Peter B Monk",
+      "exclusion_reason": "The study consists entirely of optoelectronic simulations and modeling. No experimentally fabricated devices with measured photovoltaic data (J-V, EQE, etc.) are reported for the graded-bandgap CdTeSe structures. The only experimental data presented is for a homogeneous CdTe device used solely for model validation against external literature.",
+      "year": null,
+      "DOI": null
+    },
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": []
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 45.74,
+    "input_tokens": 3466,
+    "output_tokens": 167
+  }
+}

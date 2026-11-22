@@ -1,0 +1,33 @@
+{
+  "key": "cf00e771b28decf9c5a14d80379f69ed209101803b56fddbd4ceed579c7b626f",
+  "pdf_hash": "3d0a55add78472582f1a167327bd3bf0304e8a281d338a27301ee8db72a73027",
+  "stats": [
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 60.6,
+      "input_tokens": 2881,
+      "output_tokens": 290
+    }
+  ],
+  "tables": {
+    "publications": [
+      {
+        "publication_id": "P010",
+        "in_scope": false,
+        "title": "Quantiﬁcation of Efﬁciency Losses Due to Mobile Ions in Perovskite Solar Cells via Fast Hysteresis Measurements",
+        "authors": "Vincent M. Le Corre; Jonas Diekmann; Francisco Pe˜na-Camargo; Jarla Thiesbrummel; Nurlan Tokmoldin; Emilio Gutierrez-Partida; Karol Pawel Peters; Lorena Perdigón-Toro; Moritz H. Futscher; Felix Lang; Jonathan Warby; Henry J. Snaith; Dieter Neher; Martin Stolterfoht",
+        "exclusion_reason": "The provided text is an introduction and partial results section describing a study on perovskite solar cells with mobile ions. However, the specific experimental data tables containing device labels, layer stacks, and measured values (J-V, EQE, etc.) for fabricated devices are not present in the provided excerpts. The text describes the methodology and general findings but does not provide the raw dataset required to populate the entity arrays as per the instruction to 'Copy reported facts without making assumptions or estimates' from the data itself.",
+        "year": null,
+        "DOI": null
+      }
+    ],
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": [],
+    "results": [],
+    "issues": []
+  },
+  "review": []
+}

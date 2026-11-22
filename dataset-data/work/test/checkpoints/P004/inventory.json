@@ -1,0 +1,157 @@
+{
+  "key": "6b307e1b94ca178a89f3a30c140a6af5c82255c422df132aabdc7f2c12cf5681",
+  "data": {
+    "publication": {
+      "in_scope": true,
+      "title": "Solar Fabric Based on Amorphous Silicon Thin Film Solar Cells on Flexible Textiles",
+      "authors": "Plentz, J.; Brückner, U.; Schmidl, G.; Gawlik, A.; Richter, K.; Andrä, G.",
+      "exclusion_reason": null,
+      "year": null,
+      "DOI": null
+    },
+    "materials": [
+      {
+        "material_id": "M1",
+        "material_name_raw": "hydrogenated amorphous silicon (a-Si:H)",
+        "bandgap_unit": "eV",
+        "bandgap_method": null,
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "material_class": null,
+        "dimensionality": null
+      }
+    ],
+    "devices": [
+      {
+        "device_id": "DV1",
+        "device_label": "optimized solar fabric layer system (after annealing)",
+        "substrate_type": "flexible",
+        "area_definition": null,
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null
+      },
+      {
+        "device_id": "DV2",
+        "device_label": "optimized solar fabric layer system (before annealing)",
+        "substrate_type": "flexible",
+        "area_definition": null,
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null
+      }
+    ],
+    "layers": [
+      {
+        "device_id": "DV1;DV2",
+        "layer_order": 1,
+        "layer_material": "Ag (silver)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1;DV2",
+        "layer_order": 2,
+        "layer_material": "a-Si:H (p+)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1;DV2",
+        "layer_order": 3,
+        "layer_material": "a-Si:H (i)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1;DV2",
+        "layer_order": 4,
+        "layer_material": "a-Si:H (n+)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1;DV2",
+        "layer_order": 5,
+        "layer_material": "ITO (indium tin oxide)",
+        "thickness_unit": null,
+        "deposition_method": null,
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      }
+    ],
+    "measurements": [
+      {
+        "measurement_id": "MS1",
+        "device_id": "DV1",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      },
+      {
+        "measurement_id": "MS2",
+        "device_id": "DV2",
+        "measurement_type": "J-V",
+        "scan_direction": null,
+        "light_intensity": null,
+        "temperature": null,
+        "stress_conditions": null,
+        "stability_protocol": null,
+        "mask_used": null,
+        "certified": null,
+        "spectrum": null,
+        "intensity_unit": null,
+        "scan_rate": null,
+        "certification_lab": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 129.0,
+    "input_tokens": 2902,
+    "output_tokens": 720
+  }
+}

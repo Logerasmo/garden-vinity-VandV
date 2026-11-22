@@ -1,0 +1,4 @@
+{
+  "article_id": "P032",
+  "error": "'utf-8' codec can't encode character '\\ud835' in position 1971: surrogates not allowed"
+}

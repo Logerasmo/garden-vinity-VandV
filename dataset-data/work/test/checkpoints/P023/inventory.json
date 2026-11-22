@@ -1,0 +1,24 @@
+{
+  "key": "f426e5daa3981a4f6814638cd4bdaea21ded10ca10296fb4461613cb5e02da82",
+  "data": {
+    "publication": {
+      "in_scope": false,
+      "title": "The Properties of the CH3NH3PbI3/TiO2 Composite Layer Prepared from PbO-TiO2 Mesoporous Layer under Air Ambience",
+      "authors": "Chen, Q.; Zhu, W.; Ni, Y.; Yuan, H.",
+      "exclusion_reason": "The study focuses on the properties of a composite layer and fabrication method rather than reporting complete photovoltaic device performance metrics (J-V curves, EQE, stability) for experimentally fabricated single-junction devices. The reported values (16.4 mA/cm2, 900 mV, 61% FF, 9.00% PCE) are presented as a summary result without the detailed experimental data tables or device variants required for this dataset extraction pass.",
+      "year": null,
+      "DOI": null
+    },
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": []
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 47.44,
+    "input_tokens": 2819,
+    "output_tokens": 217
+  }
+}

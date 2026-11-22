@@ -1,0 +1,121 @@
+{
+  "key": "52e064fda0a448df20de4cd86730dc1b5065258b4e61c1b4ce4e0645bd36a00f",
+  "data": {
+    "publication": {
+      "in_scope": true,
+      "title": "MOCVD of II-VI HRT/Emitters for Voc Improvements to CdTe Solar Cells",
+      "authors": "Clayton, A.J.; Abbas, A.; Siderfin, P.J.; Jones, S.; Teloeken, A.; Oklobia, O.; Walls, J.M.; Irvine, S.J.C.",
+      "exclusion_reason": null,
+      "year": null,
+      "DOI": null
+    },
+    "materials": [
+      {
+        "material_id": "M1",
+        "material_name_raw": "(Zn,Al)S (AZS)",
+        "material_class": "thin-film Si",
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "bandgap_unit": null,
+        "dimensionality": null,
+        "bandgap_method": null
+      },
+      {
+        "material_id": "M2",
+        "material_name_raw": "Cd(Zn)S",
+        "material_class": "thin-film Si",
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "bandgap_unit": null,
+        "dimensionality": null,
+        "bandgap_method": null
+      },
+      {
+        "material_id": "M3",
+        "material_name_raw": "CdTe:As",
+        "material_class": "thin-film Si",
+        "formula_normalized": null,
+        "additives": null,
+        "bandgap_value": null,
+        "bandgap_unit": null,
+        "dimensionality": null,
+        "bandgap_method": null
+      }
+    ],
+    "devices": [
+      {
+        "device_id": "DV1",
+        "device_label": "FTO/AZS/Cd(Zn)S/CdTe:As",
+        "substrate_type": "flexible",
+        "area_definition": "total",
+        "absorber_material_id": null,
+        "active_area": null,
+        "area_unit": null,
+        "encapsulation": null,
+        "device_role": null,
+        "device_type": null,
+        "architecture": null
+      }
+    ],
+    "layers": [
+      {
+        "device_id": "DV1",
+        "layer_order": 1,
+        "layer_material": "FTO",
+        "thickness_unit": null,
+        "deposition_method": "inherent",
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 2,
+        "layer_material": "(Zn,Al)S (AZS)",
+        "thickness_unit": null,
+        "deposition_method": "MOCVD",
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 3,
+        "layer_material": "Cd(Zn)S",
+        "thickness_unit": null,
+        "deposition_method": "MOCVD",
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      },
+      {
+        "device_id": "DV1",
+        "layer_order": 4,
+        "layer_material": "CdTe:As",
+        "thickness_unit": null,
+        "deposition_method": "MOCVD",
+        "layer_function": null,
+        "layer_thickness": null,
+        "annealing_temperature": null,
+        "annealing_time": null,
+        "atmosphere": null
+      }
+    ],
+    "measurements": []
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 92.26,
+    "input_tokens": 2966,
+    "output_tokens": 569
+  }
+}

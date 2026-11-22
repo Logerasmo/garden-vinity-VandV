@@ -1,0 +1,54 @@
+{
+  "key": "2ae32ed456716390f6f7b09f968da64cfcee829e15549fe4a50e9a20612a0ce0",
+  "data": {
+    "results": [
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 6,
+        "source_fragment": "PV device based on high-quality CIGS bulk single crystal demonstrates high Voc of 0.765 V with the efficiency of 12.6%.",
+        "device_id": "DV1",
+        "measurement_id": "MS1",
+        "cited_publication_id": null,
+        "source_table": null,
+        "result_origin": "primary",
+        "metric_name": "retained_PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "spread_value": null,
+        "n_devices": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_figure": null
+      },
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 6,
+        "source_fragment": "PV device based on high-quality CIGS bulk single crystal demonstrates high Voc of 0.765 V with the efficiency of 12.6%.",
+        "device_id": "DV1",
+        "measurement_id": "MS1",
+        "cited_publication_id": null,
+        "source_table": null,
+        "result_origin": "primary",
+        "metric_name": "Voc",
+        "raw_value": "0.765",
+        "raw_unit": "V",
+        "spread_value": null,
+        "n_devices": null,
+        "time_point": null,
+        "time_unit": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_figure": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 39.01,
+    "input_tokens": 1559,
+    "output_tokens": 201
+  }
+}

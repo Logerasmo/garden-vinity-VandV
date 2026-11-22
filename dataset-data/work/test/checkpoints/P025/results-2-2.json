@@ -1,0 +1,74 @@
+{
+  "key": "44e8509ed1dc47e44266a1c296b8d4f82fec729ea28320d3b843244cae8eb0f4",
+  "data": {
+    "results": [
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 2,
+        "source_fragment": "exhibited a PCE of 22.59%",
+        "device_id": "DV1",
+        "measurement_id": "MS1",
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": null,
+        "time_unit": null,
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      },
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 2,
+        "source_fragment": "maintained 96.15% of initial efficiency after 500 h aging",
+        "device_id": "DV1",
+        "measurement_id": "MS3",
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": "500",
+        "time_unit": "h",
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      },
+      {
+        "extraction_status": "present_not_extractable",
+        "source_page": 2,
+        "source_fragment": "maintained 96.15% of initial efficiency after 500 h aging",
+        "device_id": "DV1",
+        "measurement_id": "MS3",
+        "result_origin": "primary",
+        "metric_name": "PCE",
+        "raw_value": null,
+        "raw_unit": "%",
+        "time_point": "500",
+        "time_unit": "h",
+        "spread_value": null,
+        "n_devices": null,
+        "cited_publication_id": null,
+        "aggregation": null,
+        "source_section": null,
+        "source_table": null,
+        "source_figure": null
+      }
+    ]
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 63.74,
+    "input_tokens": 2293,
+    "output_tokens": 388
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "key": "a6a958e59b1301ca89e12260e45286e7e1af2a4bf5e332e5e9358cf2f6d9d05e",
+  "data": {
+    "publication": {
+      "in_scope": false,
+      "title": "Charge transport modelling of perovskite solar cells accounting for non-Boltzmann statistics in organic and highly-doped transport layers",
+      "authors": "Will Clarke; Matthew J Wolf; Alison Walker; Giles Richardson",
+      "exclusion_reason": "Simulation-only study. The paper presents drift-diffusion modeling and numerical simulations using parameter sets taken from literature, but does not report on experimentally fabricated devices with new photovoltaic measurements.",
+      "year": null,
+      "DOI": null
+    },
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": []
+  },
+  "stats": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "seconds": 37.39,
+    "input_tokens": 2612,
+    "output_tokens": 144
+  }
+}

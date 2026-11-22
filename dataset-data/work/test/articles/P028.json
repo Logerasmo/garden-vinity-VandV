@@ -1,0 +1,33 @@
+{
+  "key": "45a8470cf60638abdcb4a0503f860ffc9d5dbb332995e4b7d5e258f5df2594e0",
+  "pdf_hash": "418681a0ec0ef802e031117161e05851ba2c83c6f8d006c64516765f820a9e1b",
+  "stats": [
+    {
+      "provider": "ollama",
+      "model": "qwen3.5:9b",
+      "seconds": 37.84,
+      "input_tokens": 2844,
+      "output_tokens": 142
+    }
+  ],
+  "tables": {
+    "publications": [
+      {
+        "publication_id": "P028",
+        "in_scope": false,
+        "exclusion_reason": "The study focuses on perovskite solar cells (PSCs), which are not included in the scope of this extraction task (single-junction perovskite, CIGS, CdTe, kesterite, Sb2Se3, or thin-film Si). Additionally, the provided text is an introduction and abstract without experimental data tables containing J-V, EQE, MPP, or stability measurements for fabricated devices.",
+        "title": null,
+        "year": null,
+        "DOI": null,
+        "authors": null
+      }
+    ],
+    "materials": [],
+    "devices": [],
+    "layers": [],
+    "measurements": [],
+    "results": [],
+    "issues": []
+  },
+  "review": []
+}

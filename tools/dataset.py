@@ -19,6 +19,9 @@ from records import METRIC_UNITS, TABLES, validate_tables, write_csv
 from score_dev import compare, read_csv
 
 
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = PROJECT_ROOT / "dataset-data"
+
 TABLE_PURPOSE = {
     "publications": "Публикации корпуса, включая исключённые",
     "materials": "Поглотители и их характеристики",
@@ -180,12 +183,13 @@ def parse_args(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", nargs="?", default="run", choices=("run", "prepare", "annotate", "build", "score"),
                         help="по умолчанию подготовка PDF, разметка и сборка")
-    parser.add_argument("--case", type=Path, default=Path(__file__).resolve().with_name("case"),
-                        help="материалы кейса, по умолчанию case/ рядом с dataset.py")
+    parser.add_argument("--case", type=Path, default=PROJECT_ROOT / "case",
+                        help="материалы кейса, по умолчанию case/ в проекте")
     parser.add_argument("--split", choices=("dev", "test"), help="test по умолчанию, dev для разработки и score")
     parser.add_argument("--id", action="append", help="ограничить запуск одной статьёй, можно повторять")
-    parser.add_argument("--work", type=Path, default=Path.home() / "dataset1-work", help="кэш, разметка и отчёты")
-    parser.add_argument("--out", type=Path, help="каталог CSV, по умолчанию ~/dataset1-output/<split>")
+    parser.add_argument("--work", type=Path, default=DATA_DIR / "work",
+                        help="кэш, разметка и отчёты, по умолчанию dataset-data/work")
+    parser.add_argument("--out", type=Path, help="каталог CSV, по умолчанию dataset-data/output/<split>")
     parser.add_argument("--provider", choices=("ollama", "openai"), default="ollama", help="по умолчанию Ollama")
     parser.add_argument("--model", help="Ollama: qwen3.5:9b или DATASET_OLLAMA_MODEL. OpenAI: DATASET_OPENAI_MODEL")
     parser.add_argument("--ollama-url", help="адрес Ollama, по умолчанию OLLAMA_HOST или http://127.0.0.1:11434")
@@ -209,7 +213,7 @@ def parse_args(argv=None):
     if min(args.timeout, args.max_output, args.chunk_chars, args.cpu_threads, args.context) < 1:
         parser.error("лимиты должны быть положительными")
     args.work = args.work.expanduser().resolve() / args.split
-    args.out = (args.out or Path.home() / "dataset1-output" / args.split).expanduser().resolve()
+    args.out = (args.out or DATA_DIR / "output" / args.split).expanduser().resolve()
     return args
 
 
@@ -223,6 +227,9 @@ def main(argv=None):
                 return 0
             ids = select_articles(case, args.split, args.id)
             if args.command in {"prepare", "annotate", "run"}:
+                log(f"Рабочие файлы → {args.work}")
+                if args.command == "run":
+                    log(f"Итоговые CSV → {args.out}")
                 process(case, args, ids, args.work)
             if args.command in {"build", "run"}:
                 build(case, args.split, ids, args.work, args.out, args.issues)

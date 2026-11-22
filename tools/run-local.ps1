@@ -15,7 +15,10 @@ try {
 } finally {
     $listener.Stop()
 }
-$logDirectory = New-Item -ItemType Directory -Path (Join-Path ([IO.Path]::GetTempPath()) ('dataset-ollama-' + [guid]::NewGuid()))
+$projectRoot = Split-Path -Parent $PSScriptRoot
+$logRoot = Join-Path $projectRoot 'dataset-data/logs'
+$null = New-Item -ItemType Directory -Path $logRoot -Force
+$logDirectory = New-Item -ItemType Directory -Path (Join-Path $logRoot ('dataset-ollama-' + [guid]::NewGuid()))
 $serverLog = Join-Path $logDirectory.FullName 'server.log'
 $ollamaEnvironment = @{
     OLLAMA_HOST = "127.0.0.1:$port"

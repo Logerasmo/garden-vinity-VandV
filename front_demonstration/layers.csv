@@ -1,0 +1,399 @@
+publication_id,layer_id,device_id,layer_order,layer_function,layer_material,layer_thickness,thickness_unit,deposition_method,annealing_temperature,annealing_time,atmosphere,note
+P001,L-ba11b5bdbfe5,DV-c485a128f7e7,1,back_contact,Mo foil,200000,nm,electrodeposition,,,,"с. 1 | с. 1, «The CZTS solar device shows a 0.55% power conversion efficiency on flexible Mo foil substrate and it constitutes the first prototype of this kind of solar cell produced by electrodeposition-annealing route without any surface modification o» | с. 3, «Flexible Mo foil substrates (200 μm thick, Goodfellow) with an exposed area of 1.6 × 2.0 cm2 and titanium mesh were used as a working electrode and counter inert electrode, respectively.»"
+P001,L-322fe2ac43fb,DV-c485a128f7e7,2,absorber,CZTS,,,Electrodeposition,550 °C,2 h,N2,"с. 1 | с. 1, «Subsequently, the co-electrodeposited CuZnSn (CZT) precursor is sulfurized in quartz tube furnace at 550 °C for 2 h in N2 atmosphere with the presence of elemental sulfur in order to form CZTS.» | с. 1, «Keywords CZTS · Flexible · Molybdenum · Electrodeposition · Sulfurization · Rotating electrode»"
+P001,L-8f5598049c7c,DV-c485a128f7e7,3,interlayer,CdS,70,nm,chemical bath deposition,,,,"с. 1 | с. 1, «A flexible Al/Al-ZnO/i-ZnO/CdS/CZTS/Mo foil solar cell is produced, where CdS is deposited by chemical bath deposition and transparent conducting oxide (TCO) is deposited by DC sputtering.» | с. 3, «At the end of the process, CZTS was allowed to naturally cooldown. 2.3 CZTS solar cell construction In order to form the p-n junction, n-type semiconductor CdS (≈70 nm) was deposited by chemical bath deposition on top of CZTS.»"
+P001,L-ae6ef2103f01,DV-c485a128f7e7,4,interlayer,i-ZnO,80,nm,RF sputtering,,,,"с. 1 | с. 3, «An 80 nm intrinsic i-ZnO buffer layer, which acts to prevent any shunts, was then deposited by RF sputtering.»"
+P001,L-32a1ca0f65fe,DV-c485a128f7e7,5,interlayer,Al-ZnO,350,nm,DC-pulsed sputtering,,,,"с. 1 | с. 3, «Later, a TCO layer consisting of 350 nm Al-doped ZnO (AZO) was grown by DC-pulsed (2 kHz) sputtering.»"
+P001,L-23736f0f9a26,DV-c485a128f7e7,6,front_contact,Al,,,,,,,с. 1
+P002,L-b8d22c49fa84,DV-c21768a5be33,1,front_contact,FTO,,,,,,,"с. 3, «tin oxide (FTO) glass was cleaned with acetone, ethanol and deionized water in ultraso»"
+P002,L-d14e9df34312,DV-c21768a5be33,2,ETL,compact TiO2,,,spray pyrolysis,,,,"с. 3, «quentially. Compact TiO2 layers were deposited by spray pyrolysis with 50 mmol mL 1 Ti(OPr)2(acetylacetone)2 et» | с. 3, «Compact TiO2 layers were deposited by spray pyrolysis with 50 mmol mL 1 Ti(OPr)2(acetylacetone)2 ethanol solution at 450 C.»"
+P002,L-d5ec0b338abb,DV-c21768a5be33,3,ETL,mesoporous TiO2,,,spin coating,,,,"с. 3, «450 C. And mesoporous TiO2 films were deposited on the compact TiO2 films by spin-coating with the TiO2 paste so» | с. 3, «And mesoporous TiO2 films were deposited on the compact TiO2 films by spin-coating with the TiO2 paste solution (18NRT, Dyesol, diluted with six times of ethanol in weight) at 5000 rpm for 30 s.»"
+P002,L-1aab1724ccc7,DV-c21768a5be33,4,absorber,perovskite,,,spin coating,100 °C,10 minutes,,"с. 3, «rature, the perovskite films were spincoated at 5000 rpm for 30 s and annealed at 100 C for 10 minutes. Then» | с. 1, «Previous investigations indicate that precursor solutions is an important factor to determine the quality of perovskite layers.12-14 For one step spin-coating of CH3NH3PbI3 layers, two kinds of precursor developed.» | с. 3, «After stirring the precursor solutions at room temperature, the perovskite films were spincoated at 5000 rpm for 30 s and annealed at 100 C for 10 minutes.»"
+P002,L-435b60661fb2,DV-c21768a5be33,5,HTL,Spiro-OMeTAD,,,spin coating,,,,"с. 3, «of 72.3 mg spiro-MeOTAD, 28.5 mL 4-tert-butylpyridine, 18.5 mL lithium bis(triuorometha» | с. 3, «Then hole transport material (HTM) solution was spincoated on perovskite films at 4000 rpm for 30 s.»"
+P002,L-e62676d88625,DV-c21768a5be33,6,back_contact,Au,,,thermal evaporation,,,,"с. 3, «r 12 hours, Au electrodes were deposited on the HTM layers by thermal evaporation. SEM images were invest» | с. 3, «After the storage in dry air for 12 hours, Au electrodes were deposited on the HTM layers by thermal evaporation.»"
+P002,L-26fd91192fe8,DV-ea2bc010eb5d,1,front_contact,FTO,,,,,,,"с. 3, «tin oxide (FTO) glass was cleaned with acetone, ethanol and deionized water in ultraso»"
+P002,L-e374ef285fc4,DV-ea2bc010eb5d,2,ETL,compact TiO2,,,spray pyrolysis,,,,"с. 3, «quentially. Compact TiO2 layers were deposited by spray pyrolysis with 50 mmol mL 1 Ti(OPr)2(acetylacetone)2 et» | с. 3, «Compact TiO2 layers were deposited by spray pyrolysis with 50 mmol mL 1 Ti(OPr)2(acetylacetone)2 ethanol solution at 450 C.»"
+P002,L-f543dc2c07c7,DV-ea2bc010eb5d,3,ETL,mesoporous TiO2,,,spin coating,,,,"с. 3, «450 C. And mesoporous TiO2 films were deposited on the compact TiO2 films by spin-coating with the TiO2 paste so» | с. 3, «And mesoporous TiO2 films were deposited on the compact TiO2 films by spin-coating with the TiO2 paste solution (18NRT, Dyesol, diluted with six times of ethanol in weight) at 5000 rpm for 30 s.»"
+P002,L-c362290c6c28,DV-ea2bc010eb5d,4,absorber,perovskite,,,spin coating,100 °C,10 minutes,,"с. 3, «rature, the perovskite films were spincoated at 5000 rpm for 30 s and annealed at 100 C for 10 minutes. Then» | с. 1, «Previous investigations indicate that precursor solutions is an important factor to determine the quality of perovskite layers.12-14 For one step spin-coating of CH3NH3PbI3 layers, two kinds of precursor developed.» | с. 3, «After stirring the precursor solutions at room temperature, the perovskite films were spincoated at 5000 rpm for 30 s and annealed at 100 C for 10 minutes.»"
+P002,L-f40b443be49b,DV-ea2bc010eb5d,5,HTL,Spiro-OMeTAD,,,spin coating,,,,"с. 3, «of 72.3 mg spiro-MeOTAD, 28.5 mL 4-tert-butylpyridine, 18.5 mL lithium bis(triuorometha» | с. 3, «Then hole transport material (HTM) solution was spincoated on perovskite films at 4000 rpm for 30 s.»"
+P002,L-9566b307a17d,DV-ea2bc010eb5d,6,back_contact,Au,,,thermal evaporation,,,,"с. 3, «r 12 hours, Au electrodes were deposited on the HTM layers by thermal evaporation. SEM images were invest» | с. 3, «After the storage in dry air for 12 hours, Au electrodes were deposited on the HTM layers by thermal evaporation.»"
+P002,L-80fba2a18d4c,DV-05fee8d6fa50,1,front_contact,FTO,,,,,,,"с. 3, «tin oxide (FTO) glass was cleaned with acetone, ethanol and deionized water in ultraso»"
+P002,L-e8845edc40e9,DV-05fee8d6fa50,2,ETL,compact TiO2,,,spray pyrolysis,,,,"с. 3, «quentially. Compact TiO2 layers were deposited by spray pyrolysis with 50 mmol mL 1 Ti(OPr)2(acetylacetone)2 et» | с. 3, «Compact TiO2 layers were deposited by spray pyrolysis with 50 mmol mL 1 Ti(OPr)2(acetylacetone)2 ethanol solution at 450 C.»"
+P002,L-8c5158223afc,DV-05fee8d6fa50,3,ETL,mesoporous TiO2,,,spin coating,,,,"с. 3, «450 C. And mesoporous TiO2 films were deposited on the compact TiO2 films by spin-coating with the TiO2 paste so» | с. 3, «And mesoporous TiO2 films were deposited on the compact TiO2 films by spin-coating with the TiO2 paste solution (18NRT, Dyesol, diluted with six times of ethanol in weight) at 5000 rpm for 30 s.»"
+P002,L-60a41b74a5b1,DV-05fee8d6fa50,4,absorber,perovskite,,,spin coating,100 °C,10 minutes,,"с. 3, «rature, the perovskite films were spincoated at 5000 rpm for 30 s and annealed at 100 C for 10 minutes. Then» | с. 1, «Previous investigations indicate that precursor solutions is an important factor to determine the quality of perovskite layers.12-14 For one step spin-coating of CH3NH3PbI3 layers, two kinds of precursor developed.» | с. 3, «After stirring the precursor solutions at room temperature, the perovskite films were spincoated at 5000 rpm for 30 s and annealed at 100 C for 10 minutes.»"
+P002,L-6db6e78c3141,DV-05fee8d6fa50,5,HTL,Spiro-OMeTAD,,,spin coating,,,,"с. 3, «of 72.3 mg spiro-MeOTAD, 28.5 mL 4-tert-butylpyridine, 18.5 mL lithium bis(triuorometha» | с. 3, «Then hole transport material (HTM) solution was spincoated on perovskite films at 4000 rpm for 30 s.»"
+P002,L-a46689dc4cd3,DV-05fee8d6fa50,6,back_contact,Au,,,thermal evaporation,,,,"с. 3, «r 12 hours, Au electrodes were deposited on the HTM layers by thermal evaporation. SEM images were invest» | с. 3, «After the storage in dry air for 12 hours, Au electrodes were deposited on the HTM layers by thermal evaporation.»"
+P002,L-3f5c6cd5254d,DV-a9b00fbc1e8f,1,front_contact,FTO,,,,,,,"с. 3, «tin oxide (FTO) glass was cleaned with acetone, ethanol and deionized water in ultraso»"
+P002,L-465fddfcd2a6,DV-a9b00fbc1e8f,2,ETL,compact TiO2,,,spray pyrolysis,,,,"с. 3, «quentially. Compact TiO2 layers were deposited by spray pyrolysis with 50 mmol mL 1 Ti(OPr)2(acetylacetone)2 et» | с. 3, «Compact TiO2 layers were deposited by spray pyrolysis with 50 mmol mL 1 Ti(OPr)2(acetylacetone)2 ethanol solution at 450 C.»"
+P002,L-6429bd3af221,DV-a9b00fbc1e8f,3,ETL,mesoporous TiO2,,,spin coating,,,,"с. 3, «450 C. And mesoporous TiO2 films were deposited on the compact TiO2 films by spin-coating with the TiO2 paste so» | с. 3, «And mesoporous TiO2 films were deposited on the compact TiO2 films by spin-coating with the TiO2 paste solution (18NRT, Dyesol, diluted with six times of ethanol in weight) at 5000 rpm for 30 s.»"
+P002,L-0c8c950d8dae,DV-a9b00fbc1e8f,4,absorber,perovskite,,,spin coating,100 °C,10 minutes,,"с. 3, «rature, the perovskite films were spincoated at 5000 rpm for 30 s and annealed at 100 C for 10 minutes. Then» | с. 1, «Previous investigations indicate that precursor solutions is an important factor to determine the quality of perovskite layers.12-14 For one step spin-coating of CH3NH3PbI3 layers, two kinds of precursor developed.» | с. 3, «After stirring the precursor solutions at room temperature, the perovskite films were spincoated at 5000 rpm for 30 s and annealed at 100 C for 10 minutes.»"
+P002,L-64922f2badde,DV-a9b00fbc1e8f,5,HTL,Spiro-OMeTAD,,,spin coating,,,,"с. 3, «of 72.3 mg spiro-MeOTAD, 28.5 mL 4-tert-butylpyridine, 18.5 mL lithium bis(triuorometha» | с. 3, «Then hole transport material (HTM) solution was spincoated on perovskite films at 4000 rpm for 30 s.»"
+P002,L-7215af08ec06,DV-a9b00fbc1e8f,6,back_contact,Au,,,thermal evaporation,,,,"с. 3, «r 12 hours, Au electrodes were deposited on the HTM layers by thermal evaporation. SEM images were invest» | с. 3, «After the storage in dry air for 12 hours, Au electrodes were deposited on the HTM layers by thermal evaporation.»"
+P008,L-c89c9abeb2e4,DV-3c45db8c7dd8,1,front_contact,FTO,,,,,,,"Regular glass/FTO device, p. 5"
+P008,L-69929833d72a,DV-3c45db8c7dd8,2,ETL,SnO2,,,,,,,"Regular glass/FTO device, p. 5"
+P008,L-34dddebde150,DV-3c45db8c7dd8,3,absorber,(FAPbI3)0.95(MAPbBr3)0.05,,,,,,,"Regular glass/FTO device, p. 5"
+P008,L-00b2ae794328,DV-3c45db8c7dd8,4,HTL,Spiro-OMeTAD,,,,,,,"Regular glass/FTO device, p. 5"
+P008,L-41ebb099e553,DV-3c45db8c7dd8,5,back_contact,Au,,,,,,,"Regular glass/FTO device, p. 5"
+P008,L-141cc56b654f,DV-c7e1d1f9f719,1,front_contact,FTO,,,,,,,"Glass/FTO stack + 30 mol% NVP, p. 5"
+P008,L-93475c7fb2a3,DV-c7e1d1f9f719,2,ETL,SnO2,,,,,,,"Glass/FTO stack + 30 mol% NVP, p. 5"
+P008,L-72adad15985a,DV-c7e1d1f9f719,3,absorber,(FAPbI3)0.95(MAPbBr3)0.05,,,,,,,"Glass/FTO stack + 30 mol% NVP, p. 5"
+P008,L-f4c1afe213ab,DV-c7e1d1f9f719,4,HTL,Spiro-OMeTAD,,,,,,,"Glass/FTO stack + 30 mol% NVP, p. 5"
+P008,L-fd597ce17354,DV-c7e1d1f9f719,5,back_contact,Au,,,,,,,"Glass/FTO stack + 30 mol% NVP, p. 5"
+P010,L-323129e024ea,DV-5d05c9464b24,1,front_contact,ITO,,,,,,,"Architecture and reference cell characteristics, pp. 2–3"
+P010,L-3ba46f0605c5,DV-5d05c9464b24,2,HTL,PTAA,,,,,,,"Architecture and reference cell characteristics, pp. 2–3"
+P010,L-dae48f6a7b8e,DV-5d05c9464b24,3,interlayer,PFN-Br,,,,,,,"Architecture and reference cell characteristics, pp. 2–3"
+P010,L-3032eefa5e49,DV-5d05c9464b24,4,absorber,Cs–FA–MA mixed perovskite,,,,,,,"Architecture and reference cell characteristics, pp. 2–3"
+P010,L-f7cfeb65a704,DV-5d05c9464b24,5,ETL,C60,,,,,,,"Architecture and reference cell characteristics, pp. 2–3"
+P010,L-27dabc78b859,DV-5d05c9464b24,6,interlayer,BCP,,,,,,,"Architecture and reference cell characteristics, pp. 2–3"
+P010,L-92799657e4ca,DV-5d05c9464b24,7,back_contact,Cu,,,,,,,"Architecture and reference cell characteristics, pp. 2–3"
+P011,L-0f276f5f5780,DV-fb4cbef2c1f8,1,front_contact,ITO,,,,,,,"Full rigid champion cell stack, pp. 3–4"
+P011,L-e11dfa0cba79,DV-fb4cbef2c1f8,2,HTL,Cu:NiOx,,,,,,,"Full rigid champion cell stack, pp. 3–4"
+P011,L-4b29fd84b781,DV-fb4cbef2c1f8,3,interlayer,2-PACz,,,,,,,"Full rigid champion cell stack, pp. 3–4"
+P011,L-8114a40e02fb,DV-fb4cbef2c1f8,4,absorber,perovskite,,,,,,,"Full rigid champion cell stack, pp. 3–4"
+P011,L-a4615a9032f6,DV-fb4cbef2c1f8,5,ETL,SnO2,,,,,,,"Full rigid champion cell stack, pp. 3–4"
+P011,L-ce2aeb72e10c,DV-fb4cbef2c1f8,6,ETL,PCBM,,,,,,,"Full rigid champion cell stack, pp. 3–4"
+P014,L-711ef52ae3a0,DV-91f5ad9822ef,1,front_contact,SnO2:F,,,,,,,"с. 3–4, 8"
+P014,L-2a69bce38cd7,DV-91f5ad9822ef,2,interlayer,SnO2,50,nm,,,,,"с. 3–4, 8"
+P014,L-7800fba86f22,DV-91f5ad9822ef,3,ETL,CdS,,,,,,,"с. 3–4, 8"
+P014,L-7662d6638217,DV-91f5ad9822ef,4,absorber,CdTe,,,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-e72de0efaaca,DV-91f5ad9822ef,5,back_contact,Cu,,,,,,,"с. 3–4, 8"
+P014,L-32bf5b81f651,DV-91f5ad9822ef,6,back_contact,Au,,,,,,,"с. 3–4, 8"
+P014,L-7be42555bd30,DV-bd08510b941d,1,front_contact,SnO2:F,,,,,,,"с. 3–4, 8"
+P014,L-aa847c0fc247,DV-bd08510b941d,2,interlayer,SnO2,50,nm,,,,,"с. 3–4, 8"
+P014,L-7a86386493a2,DV-bd08510b941d,3,ETL,CdS,,,,,,,"с. 3–4, 8"
+P014,L-b3932fd9f85e,DV-bd08510b941d,4,absorber,CdTe,,,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-fd26e75dea5a,DV-bd08510b941d,5,back_contact,Cu,,,,,,,"с. 3–4, 8"
+P014,L-0a134a10924e,DV-bd08510b941d,6,back_contact,Au,,,,,,,"с. 3–4, 8"
+P014,L-5a64ed1fc993,DV-c62ef101baf8,1,front_contact,SnO2:F,,,,,,,"с. 3–4, 8"
+P014,L-a0f36e698332,DV-c62ef101baf8,2,interlayer,SnO2,50,nm,,,,,"с. 3–4, 8"
+P014,L-b8acb3815a6f,DV-c62ef101baf8,3,ETL,CdS,,,,,,,"с. 3–4, 8"
+P014,L-86013b914b97,DV-c62ef101baf8,4,interlayer,CdTe,150,nm,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-a9b0b9a20aa9,DV-c62ef101baf8,5,absorber,CdTe,,,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-909be61f9153,DV-c62ef101baf8,6,back_contact,Cu,,,,,,,"с. 3–4, 8"
+P014,L-252a61e05fdf,DV-c62ef101baf8,7,back_contact,Au,,,,,,,"с. 3–4, 8"
+P014,L-7672df81cfc9,DV-ca7ae74141e5,1,front_contact,SnO2:F,,,,,,,"с. 3–4, 8"
+P014,L-0fa721137806,DV-ca7ae74141e5,2,interlayer,SnO2,50,nm,,,,,"с. 3–4, 8"
+P014,L-2e2b2f8b75b4,DV-ca7ae74141e5,3,ETL,CdS,,,,,,,"с. 3–4, 8"
+P014,L-9155c433f61d,DV-ca7ae74141e5,4,interlayer,CdTe,50,nm,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-2d93fbc82101,DV-ca7ae74141e5,5,absorber,CdTe,,,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-c942ffa8855e,DV-ca7ae74141e5,6,back_contact,Cu,,,,,,,"с. 3–4, 8"
+P014,L-093b68cf3a44,DV-ca7ae74141e5,7,back_contact,Au,,,,,,,"с. 3–4, 8"
+P014,L-81cea0c9a86e,DV-70f79269d014,1,front_contact,SnO2:F,,,,,,,"с. 3–4, 8"
+P014,L-80dc602c2693,DV-70f79269d014,2,interlayer,SnO2,50,nm,,,,,"с. 3–4, 8"
+P014,L-54e1f1411d10,DV-70f79269d014,3,ETL,CdS,,,,,,,"с. 3–4, 8"
+P014,L-a98eafd7d072,DV-70f79269d014,4,interlayer,CdTe,100,nm,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-76c81ad1ad6e,DV-70f79269d014,5,absorber,CdTe,,,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-4580f75c98cb,DV-70f79269d014,6,back_contact,Cu,,,,,,,"с. 3–4, 8"
+P014,L-1b47e18f43b0,DV-70f79269d014,7,back_contact,Au,,,,,,,"с. 3–4, 8"
+P014,L-b2ccc22de86d,DV-e897bd792f97,1,front_contact,SnO2:F,,,,,,,"с. 3–4, 8"
+P014,L-88e9347884bd,DV-e897bd792f97,2,interlayer,SnO2,50,nm,,,,,"с. 3–4, 8"
+P014,L-39b8b50eef3c,DV-e897bd792f97,3,ETL,CdS,,,,,,,"с. 3–4, 8"
+P014,L-16507ec15f1d,DV-e897bd792f97,4,interlayer,CdTe,150,nm,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-0f2b872e3484,DV-e897bd792f97,5,absorber,CdTe,,,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-923b9f0033c7,DV-e897bd792f97,6,back_contact,Cu,,,,,,,"с. 3–4, 8"
+P014,L-398c391f85d1,DV-e897bd792f97,7,back_contact,Au,,,,,,,"с. 3–4, 8"
+P014,L-3067b041f74d,DV-e6e5a14623c2,1,front_contact,SnO2:F,,,,,,,"с. 3–4, 8"
+P014,L-4f1091051971,DV-e6e5a14623c2,2,interlayer,SnO2,50,nm,,,,,"с. 3–4, 8"
+P014,L-d4a53ddb2f2c,DV-e6e5a14623c2,3,ETL,CdS,,,,,,,"с. 3–4, 8"
+P014,L-8d3bdb687769,DV-e6e5a14623c2,4,interlayer,CdTe,200,nm,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-1f64d6e80928,DV-e6e5a14623c2,5,absorber,CdTe,,,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-db12ff3d58f8,DV-e6e5a14623c2,6,back_contact,Cu,,,,,,,"с. 3–4, 8"
+P014,L-f81228714385,DV-e6e5a14623c2,7,back_contact,Au,,,,,,,"с. 3–4, 8"
+P014,L-db4c69855e91,DV-4b5e48361873,1,front_contact,SnO2:F,,,,,,,"с. 3–4, 8"
+P014,L-2be0a911b94c,DV-4b5e48361873,2,interlayer,SnO2,50,nm,,,,,"с. 3–4, 8"
+P014,L-a5e9ffc0fde2,DV-4b5e48361873,3,ETL,CdS,,,,,,,"с. 3–4, 8"
+P014,L-844b778fc4a5,DV-4b5e48361873,4,interlayer,CdTe,250,nm,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-6eadfd1aa58e,DV-4b5e48361873,5,absorber,CdTe,,,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-a1251422100c,DV-4b5e48361873,6,back_contact,Cu,,,,,,,"с. 3–4, 8"
+P014,L-17b2fcaa16dc,DV-4b5e48361873,7,back_contact,Au,,,,,,,"с. 3–4, 8"
+P014,L-6d216926641c,DV-036c9338aa71,1,front_contact,SnO2:F,,,,,,,"с. 3–4, 8"
+P014,L-94eb1b68e54b,DV-036c9338aa71,2,interlayer,SnO2,50,nm,,,,,"с. 3–4, 8"
+P014,L-ced7be374d5d,DV-036c9338aa71,3,ETL,CdS,,,,,,,"с. 3–4, 8"
+P014,L-f75397afdeda,DV-036c9338aa71,4,interlayer,CdTe,300,nm,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-49054a179ff7,DV-036c9338aa71,5,absorber,CdTe,,,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-415e76fda0d2,DV-036c9338aa71,6,back_contact,Cu,,,,,,,"с. 3–4, 8"
+P014,L-06aaaa2d082a,DV-036c9338aa71,7,back_contact,Au,,,,,,,"с. 3–4, 8"
+P014,L-a90ef9e844e7,DV-babdf2e58433,1,front_contact,SnO2:F,,,,,,,"с. 3–4, 8"
+P014,L-74b75fa79d51,DV-babdf2e58433,2,interlayer,SnO2,50,nm,,,,,"с. 3–4, 8"
+P014,L-08156c0fc228,DV-babdf2e58433,3,ETL,CdS,,,,,,,"с. 3–4, 8"
+P014,L-c84a10ee36ce,DV-babdf2e58433,4,interlayer,CdTe,350,nm,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-df050ecd0dcb,DV-babdf2e58433,5,absorber,CdTe,,,RF magnetron sputtering,,,Ar,"с. 3–4, 8"
+P014,L-8d3f53f3fb32,DV-babdf2e58433,6,back_contact,Cu,,,,,,,"с. 3–4, 8"
+P014,L-f87531dad949,DV-babdf2e58433,7,back_contact,Au,,,,,,,"с. 3–4, 8"
+P019,L-fac61f9f2a97,DV-23c236162444,1,back_contact,Mo,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-84ec571500e6,DV-23c236162444,2,absorber,CIGS,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-7d374d1d9d68,DV-23c236162444,3,ETL,CdS,20,nm,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-43101040008b,DV-23c236162444,4,interlayer,ZnO,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-1ea501f56943,DV-23c236162444,5,front_contact,ITO,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-950f88612c63,DV-23c236162444,6,front_contact,Al,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-6dd4bb55edef,DV-666328f920df,1,back_contact,Mo,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-7278b222dc64,DV-666328f920df,2,absorber,CIGS,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-fd5c6ac4667c,DV-666328f920df,3,ETL,CdS,30,nm,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-fc26e8f641a0,DV-666328f920df,4,interlayer,ZnO,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-d41f3907fec1,DV-666328f920df,5,front_contact,ITO,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-3d3ba62862ca,DV-666328f920df,6,front_contact,Al,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-87c8e30743e6,DV-aa8ba63b31fc,1,back_contact,Mo,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-fc6ca65d5661,DV-aa8ba63b31fc,2,absorber,CIGS,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-716beb4d28a0,DV-aa8ba63b31fc,3,ETL,CdS,40,nm,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-d78d1e6c580a,DV-aa8ba63b31fc,4,interlayer,ZnO,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-9e6916ec1a83,DV-aa8ba63b31fc,5,front_contact,ITO,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-084e56adcd3e,DV-aa8ba63b31fc,6,front_contact,Al,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-3d8f913fb68b,DV-40c047dc16a9,1,back_contact,Mo,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-ec71ec613631,DV-40c047dc16a9,2,absorber,CIGS,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-a9f6c6b4e2cc,DV-40c047dc16a9,3,ETL,CdS,50,nm,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-62620e5d0c8e,DV-40c047dc16a9,4,interlayer,ZnO,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-f68aa16bf7ed,DV-40c047dc16a9,5,front_contact,ITO,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P019,L-439de5148c4e,DV-40c047dc16a9,6,front_contact,Al,,,,,,,"Soda-lime glass/Mo/CIGS/CdS/ZnO/ITO/Al, pp. 6–7"
+P024,L-1b60ca149751,DV-79ec8b9dd774,1,front_contact,SnO2:F,,,,,,,"Glass/SnO2:F/TiO2/Sb2Se3/P3HT/Au, pp. 1, 10"
+P024,L-acda1d72bf3f,DV-79ec8b9dd774,2,ETL,TiO2,,,reactive sputtering,,,,"Glass/SnO2:F/TiO2/Sb2Se3/P3HT/Au, pp. 1, 10"
+P024,L-adc08cbc0877,DV-79ec8b9dd774,3,absorber,Sb2Se3,,,,,,,"Glass/SnO2:F/TiO2/Sb2Se3/P3HT/Au, pp. 1, 10"
+P024,L-2cf2f6570578,DV-79ec8b9dd774,4,HTL,P3HT,,,,,,,"Glass/SnO2:F/TiO2/Sb2Se3/P3HT/Au, pp. 1, 10"
+P024,L-2d88cedc52da,DV-79ec8b9dd774,5,back_contact,Au,,,,,,,"Glass/SnO2:F/TiO2/Sb2Se3/P3HT/Au, pp. 1, 10"
+P032,L-a0e10959d550,DV-82a2a9c92bac,1,front_contact,FTO,,,,,,,с. 7
+P032,L-dee9b4739dff,DV-82a2a9c92bac,2,ETL,TiO2,,,,,,,с. 7
+P032,L-1e0a685d56c7,DV-82a2a9c92bac,3,absorber,MAPbI3,,,,,,,с. 7
+P032,L-562f3e652a55,DV-82a2a9c92bac,4,back_contact,carbon,,,,,,,с. 7
+P032,L-a7ff8d27ad44,DV-9df53c348c18,1,front_contact,FTO,,,,,,,с. 7
+P032,L-86bb54e5d4e6,DV-9df53c348c18,2,ETL,TiO2,,,,,,,с. 7
+P032,L-c055d29d8336,DV-9df53c348c18,3,absorber,MAPbI3,,,,,,,с. 7
+P032,L-016c7899d90a,DV-9df53c348c18,4,back_contact,carbon + CuSCN,,,,,,,с. 7
+P032,L-faff7bcce268,DV-12a27dd73680,1,front_contact,FTO,,,,,,,с. 7
+P032,L-1d9e83da08de,DV-12a27dd73680,2,ETL,TiO2,,,,,,,с. 7
+P032,L-217c7ba1c592,DV-12a27dd73680,3,absorber,MAPbI3,,,,,,,с. 7
+P032,L-42d2388549a3,DV-12a27dd73680,4,HTL,CuSCN,,,,,,,с. 7
+P032,L-2ec6346d6474,DV-12a27dd73680,5,back_contact,carbon,,,,,,,с. 7
+P032,L-643d7e7e3819,DV-ad7f4bfff517,1,front_contact,FTO,,,,,,,с. 7
+P032,L-74b647c047c2,DV-ad7f4bfff517,2,ETL,TiO2,,,,,,,с. 7
+P032,L-3035612ed749,DV-ad7f4bfff517,3,absorber,MAPbI3,,,,,,,с. 7
+P032,L-f04935a0dcd7,DV-ad7f4bfff517,4,HTL,CuSCN,,,,,,,с. 7
+P032,L-65b3b2fa11d4,DV-ad7f4bfff517,5,back_contact,carbon + CuSCN,,,,,,,с. 7
+P032,L-97307f7fb033,DV-b6439ad22be8,1,front_contact,FTO,,,,,,,с. 7
+P032,L-fbd50f95fd32,DV-b6439ad22be8,2,ETL,TiO2,,,,,,,с. 7
+P032,L-f8929c269d39,DV-b6439ad22be8,3,absorber,MAPbI3,,,,,,,с. 7
+P032,L-9efab9b4072c,DV-b6439ad22be8,4,HTL,CuSCN,,,,,,,с. 7
+P032,L-e82c97d0b7df,DV-b6439ad22be8,5,back_contact,carbon + CuSCN,,,,,,,с. 7
+P032,L-2a8278e4fe76,DV-b6439ad22be8,6,back_contact,Pt,,,,,,,с. 7
+P043,L-7d07a02079da,DV-a05349b2723a,1,front_contact,FTO,,,,,,,"Figure 4a–b, pp. 6–7"
+P043,L-f18c04bca3c9,DV-a05349b2723a,2,ETL,SnO2,,,,,,,"Figure 4a–b, pp. 6–7"
+P043,L-51d876b90bec,DV-a05349b2723a,3,absorber,perovskite,,,,,,,"Figure 4a–b, pp. 6–7"
+P043,L-23c935ad12e7,DV-a05349b2723a,4,HTL,Spiro-OMeTAD,,,,,,,"Figure 4a–b, pp. 6–7"
+P043,L-2a2cfb687c3e,DV-a05349b2723a,5,back_contact,Ag,,,,,,,"Figure 4a–b, pp. 6–7"
+P043,L-41e030670d17,DV-ac6006cc18c2,1,front_contact,FTO,,,,,,,"Figure 4a–b, p. 6"
+P043,L-52f5d344173f,DV-ac6006cc18c2,2,ETL,SnO2,,,,,,,"Figure 4a–b, p. 6"
+P043,L-b28aa401ebc2,DV-ac6006cc18c2,3,absorber,perovskite,,,,,,,"Figure 4a–b, p. 6"
+P043,L-95e59bf2609b,DV-ac6006cc18c2,4,HTL,Spiro-OMeTAD,,,,,,,"Figure 4a–b, p. 6"
+P043,L-90898cd8e3a5,DV-ac6006cc18c2,5,back_contact,Ag,,,,,,,"Figure 4a–b, p. 6"
+P046,L-8315492ae0c4,DV-2acee27be846,1,back_contact,In2O3:W,,,,,,,с. 3
+P046,L-9a3cc159a7b4,DV-2acee27be846,2,absorber,"Ag(In,Ga)Se2",1050,nm,,,,,с. 3
+P046,L-a3a944d72ecd,DV-2acee27be846,3,ETL,CdS,35,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-a2ed90f2c7ac,DV-ebee9bff374e,1,back_contact,In2O3:W,,,,,,,с. 3
+P046,L-dfc02c481670,DV-ebee9bff374e,2,absorber,"Ag(In,Ga)Se2",1050,nm,,,,,с. 3
+P046,L-e5fe25f0497e,DV-ebee9bff374e,3,ETL,CdS,65,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-b974534a3e34,DV-927fb115da9b,1,back_contact,Mo,,,,,,,с. 3
+P046,L-a6bac618d8e4,DV-927fb115da9b,2,absorber,"Ag(In,Ga)Se2",1050,nm,,,,,с. 3
+P046,L-b7c0cd9d0c95,DV-927fb115da9b,3,ETL,CdS,35,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-8a1819ed5cb3,DV-56b7c1c0081b,1,back_contact,Mo,,,,,,,с. 3
+P046,L-342b21a01a0f,DV-56b7c1c0081b,2,absorber,"Ag(In,Ga)Se2",1050,nm,,,,,с. 3
+P046,L-6590e2ed33f9,DV-56b7c1c0081b,3,ETL,CdS,65,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-c5160a72ebc4,DV-0fc5513a8972,1,back_contact,In2O3:W,,,,,,,с. 3
+P046,L-4d52e53156ad,DV-0fc5513a8972,2,absorber,"Ag(In,Ga)Se2",1170,nm,,,,,с. 3
+P046,L-8d72264614f7,DV-0fc5513a8972,3,ETL,CdS,35,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-2f09303ca716,DV-15298d47f9bc,1,back_contact,In2O3:W,,,,,,,с. 3
+P046,L-85d33d00e36c,DV-15298d47f9bc,2,absorber,"Ag(In,Ga)Se2",1170,nm,,,,,с. 3
+P046,L-e9f42f277ca5,DV-15298d47f9bc,3,ETL,CdS,65,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-8299ab3bf348,DV-d1ca678b6a12,1,back_contact,Mo,,,,,,,с. 3
+P046,L-722be1fb7da3,DV-d1ca678b6a12,2,absorber,"Ag(In,Ga)Se2",1170,nm,,,,,с. 3
+P046,L-e656030e7339,DV-d1ca678b6a12,3,ETL,CdS,35,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-d53218c6f118,DV-dc50b7253fce,1,back_contact,Mo,,,,,,,с. 3
+P046,L-eb9f76d9447b,DV-dc50b7253fce,2,absorber,"Ag(In,Ga)Se2",1170,nm,,,,,с. 3
+P046,L-24679270bed4,DV-dc50b7253fce,3,ETL,CdS,65,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-d7850d6c0756,DV-56421634df4d,1,back_contact,In2O3:W,,,,,,,с. 3
+P046,L-61fdee1b3ddc,DV-56421634df4d,2,absorber,"Ag(In,Ga)Se2",1130,nm,,,,,с. 3
+P046,L-acf28614d7ea,DV-56421634df4d,3,ETL,CdS,35,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-b11ac6c5f89b,DV-1fe841e1f273,1,back_contact,In2O3:W,,,,,,,с. 3
+P046,L-6cb6822abfa3,DV-1fe841e1f273,2,absorber,"Ag(In,Ga)Se2",1130,nm,,,,,с. 3
+P046,L-9189e86b1e2d,DV-1fe841e1f273,3,ETL,CdS,65,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-e0f9996cefc2,DV-d4858e2e2778,1,back_contact,Mo,,,,,,,с. 3
+P046,L-b8c94f063366,DV-d4858e2e2778,2,absorber,"Ag(In,Ga)Se2",1130,nm,,,,,с. 3
+P046,L-1770d19df7a6,DV-d4858e2e2778,3,ETL,CdS,35,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-150821ed100a,DV-700b5d7dbb94,1,back_contact,Mo,,,,,,,с. 3
+P046,L-33d1334e287a,DV-700b5d7dbb94,2,absorber,"Ag(In,Ga)Se2",1130,nm,,,,,с. 3
+P046,L-f584d3a2f7ec,DV-700b5d7dbb94,3,ETL,CdS,65,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-fbc123e1cb92,DV-69a5dc3d205d,1,back_contact,In2O3:W,,,,,,,с. 3
+P046,L-95ea5d7fc2be,DV-69a5dc3d205d,2,absorber,"Ag(In,Ga)Se2",1080,nm,,,,,с. 3
+P046,L-d3444dd9542a,DV-69a5dc3d205d,3,ETL,CdS,35,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-46324be2577a,DV-5643229e7356,1,back_contact,In2O3:W,,,,,,,с. 3
+P046,L-bd2bed6b78c8,DV-5643229e7356,2,absorber,"Ag(In,Ga)Se2",1080,nm,,,,,с. 3
+P046,L-78237fdcbc36,DV-5643229e7356,3,ETL,CdS,65,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-27b404472780,DV-3ab8b3363ada,1,back_contact,Mo,,,,,,,с. 3
+P046,L-57d70fa7cf70,DV-3ab8b3363ada,2,absorber,"Ag(In,Ga)Se2",1080,nm,,,,,с. 3
+P046,L-bf49a5457640,DV-3ab8b3363ada,3,ETL,CdS,35,nm,,,,,"Approximate CdS thickness, p. 3"
+P046,L-f73258479956,DV-6728dfcdd936,1,back_contact,Mo,,,,,,,с. 3
+P046,L-ba79afe1e8f4,DV-6728dfcdd936,2,absorber,"Ag(In,Ga)Se2",1080,nm,,,,,с. 3
+P046,L-06cd817ed2eb,DV-6728dfcdd936,3,ETL,CdS,65,nm,,,,,"Approximate CdS thickness, p. 3"
+P052,L-065de1256a98,DV-3791f15e2b5a,1,back_contact,Mo,1000,nm,,,,,"с. 6, «Table 2 | Mo/Sb2Se3/CdS/ITO/Ag | PCE: 2.41 % | Voc: 0.312 V | Jsc: 22.72 mA cm-2 | FF: 34.02 %» | с. 13, «A double-pressure sputtering of Mo (≈1 μm thickness)1.160 eV.»"
+P052,L-d2150d9ce01b,DV-3791f15e2b5a,2,absorber,Sb2Se3,,,,,,,"с. 6, «Table 2 | Mo/Sb2Se3/CdS/ITO/Ag | PCE: 2.41 % | Voc: 0.312 V | Jsc: 22.72 mA cm-2 | FF: 34.02 %»"
+P052,L-c4493d5ad291,DV-3791f15e2b5a,3,interlayer,CdS,,,chemical bath deposition,,,,"с. 6, «Table 2 | Mo/Sb2Se3/CdS/ITO/Ag | PCE: 2.41 % | Voc: 0.312 V | Jsc: 22.72 mA cm-2 | FF: 34.02 %» | с. 3, «www.advancedsciencenews.com b) Post-selenization heat treatment of Sb2Se3. c) CdS buffer layer deposited via chemical bath deposition (CBD) method. d) ITO layer deposited by the magnetron sputtering. e) Ag electrode prepared via thermal eva»"
+P052,L-5e4c17b87872,DV-3791f15e2b5a,4,front_contact,ITO,,,magnetron sputtering,,,,"с. 6, «Table 2 | Mo/Sb2Se3/CdS/ITO/Ag | PCE: 2.41 % | Voc: 0.312 V | Jsc: 22.72 mA cm-2 | FF: 34.02 %» | с. 3, «www.advancedsciencenews.com b) Post-selenization heat treatment of Sb2Se3. c) CdS buffer layer deposited via chemical bath deposition (CBD) method. d) ITO layer deposited by the magnetron sputtering. e) Ag electrode prepared via thermal eva»"
+P052,L-9d06a798ab18,DV-3791f15e2b5a,5,front_contact,Ag,,,,,,,"с. 6, «Table 2 | Mo/Sb2Se3/CdS/ITO/Ag | PCE: 2.41 % | Voc: 0.312 V | Jsc: 22.72 mA cm-2 | FF: 34.02 %»"
+P052,L-d2b84a9a057f,DV-523d550c96d5,1,back_contact,Mo,1000,nm,,,,,"с. 6, «Table 2 | Mo/Sb2Se3/CdS/ITO/Ag | PCE: 7.40 % | Voc: 0.513 V | Jsc: 24.56 mA cm-2 | FF: 58.74 %» | с. 13, «A double-pressure sputtering of Mo (≈1 μm thickness)1.160 eV.»"
+P052,L-77fbc1f2a35d,DV-523d550c96d5,2,absorber,Sb2Se3,,,,,,,"с. 6, «Table 2 | Mo/Sb2Se3/CdS/ITO/Ag | PCE: 7.40 % | Voc: 0.513 V | Jsc: 24.56 mA cm-2 | FF: 58.74 %»"
+P052,L-b9b7ae6e90c9,DV-523d550c96d5,3,interlayer,CdS,,,chemical bath deposition,,,,"с. 6, «Table 2 | Mo/Sb2Se3/CdS/ITO/Ag | PCE: 7.40 % | Voc: 0.513 V | Jsc: 24.56 mA cm-2 | FF: 58.74 %» | с. 3, «www.advancedsciencenews.com b) Post-selenization heat treatment of Sb2Se3. c) CdS buffer layer deposited via chemical bath deposition (CBD) method. d) ITO layer deposited by the magnetron sputtering. e) Ag electrode prepared via thermal eva»"
+P052,L-579f2e4fe604,DV-523d550c96d5,4,front_contact,ITO,,,magnetron sputtering,,,,"с. 6, «Table 2 | Mo/Sb2Se3/CdS/ITO/Ag | PCE: 7.40 % | Voc: 0.513 V | Jsc: 24.56 mA cm-2 | FF: 58.74 %» | с. 3, «www.advancedsciencenews.com b) Post-selenization heat treatment of Sb2Se3. c) CdS buffer layer deposited via chemical bath deposition (CBD) method. d) ITO layer deposited by the magnetron sputtering. e) Ag electrode prepared via thermal eva»"
+P052,L-aaeca7975624,DV-523d550c96d5,5,front_contact,Ag,,,,,,,"с. 6, «Table 2 | Mo/Sb2Se3/CdS/ITO/Ag | PCE: 7.40 % | Voc: 0.513 V | Jsc: 24.56 mA cm-2 | FF: 58.74 %»"
+P056,L-4c1b72ca683a,DV-f59b3b72b69a,1,front_contact,ITO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-5bdddd2384d9,DV-f59b3b72b69a,2,ETL,ZnO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-ebf56f515529,DV-f59b3b72b69a,3,ETL,CdS,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-5d8d1f6821dc,DV-f59b3b72b69a,4,interlayer,CdSe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-c1f3d51a4513,DV-f59b3b72b69a,5,absorber,CdTe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-d35585cdae8e,DV-f59b3b72b69a,6,back_contact,Au,80,nm,vacuum thermal evaporation,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-2bea1cb01a5c,DV-45d4afab701b,1,front_contact,ITO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-2103888fcf19,DV-45d4afab701b,2,ETL,ZnO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-b32602822913,DV-45d4afab701b,3,ETL,CdS,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-86050b1f013d,DV-45d4afab701b,4,interlayer,CdSe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-3700697e906b,DV-45d4afab701b,5,absorber,CdTe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-3fdf44e08e91,DV-45d4afab701b,6,HTL,PTAA,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-167eec792b95,DV-45d4afab701b,7,back_contact,Au,80,nm,vacuum thermal evaporation,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-684834bc48d1,DV-bd7e1014cb86,1,front_contact,ITO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-a4653bf1acf6,DV-bd7e1014cb86,2,ETL,ZnO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-1cb8530b5f8c,DV-bd7e1014cb86,3,ETL,CdS,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-22f8020c5559,DV-bd7e1014cb86,4,interlayer,CdSe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-397794f1203f,DV-bd7e1014cb86,5,absorber,CdTe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-8bd3d4b00171,DV-bd7e1014cb86,6,HTL,PTAA,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-29c627e1bcd5,DV-bd7e1014cb86,7,back_contact,Au,80,nm,vacuum thermal evaporation,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-a0f2642f36d7,DV-1530e7a22656,1,front_contact,ITO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-5a282fa27554,DV-1530e7a22656,2,ETL,ZnO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-c1e7dcb47a41,DV-1530e7a22656,3,ETL,CdS,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-26f7d117e432,DV-1530e7a22656,4,interlayer,CdSe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-4340a382ddc2,DV-1530e7a22656,5,absorber,CdTe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-74f03937889b,DV-1530e7a22656,6,HTL,PTAA,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-55b8479b4a86,DV-1530e7a22656,7,back_contact,Au,80,nm,vacuum thermal evaporation,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-4f7a1fdecd86,DV-582e8921ee6b,1,front_contact,ITO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-762cb744c4fc,DV-582e8921ee6b,2,ETL,ZnO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-678eef6837b4,DV-582e8921ee6b,3,ETL,CdS,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-fdf084acd599,DV-582e8921ee6b,4,interlayer,CdSe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-289f5bb39f39,DV-582e8921ee6b,5,absorber,CdTe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-94874d72227d,DV-582e8921ee6b,6,HTL,PTAA,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-eb11b58c3b9f,DV-582e8921ee6b,7,back_contact,Au,80,nm,vacuum thermal evaporation,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-1ee8f557e7ec,DV-0fa6a1511084,1,front_contact,ITO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-0f83376ab7f0,DV-0fa6a1511084,2,ETL,ZnO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-811ff99a39fd,DV-0fa6a1511084,3,ETL,CdS,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-ab29409bc562,DV-0fa6a1511084,4,interlayer,CdSe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-dcbe41164faa,DV-0fa6a1511084,5,absorber,CdTe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-9ed026cf4201,DV-0fa6a1511084,6,HTL,PTAA,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-f18f8a05fed5,DV-0fa6a1511084,7,back_contact,Au,80,nm,vacuum thermal evaporation,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-f254f48bdc9a,DV-addbe1120867,1,front_contact,ITO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-3e62e37fc47c,DV-addbe1120867,2,ETL,ZnO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-459eed43d78c,DV-addbe1120867,3,ETL,CdS,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-6c21e7a264e5,DV-addbe1120867,4,interlayer,CdSe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-4eed9e42aaba,DV-addbe1120867,5,absorber,CdTe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-6f170c1f0ba7,DV-addbe1120867,6,HTL,PTAA,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-74a93bb54b5b,DV-addbe1120867,7,back_contact,Au,80,nm,vacuum thermal evaporation,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-13da03170ff4,DV-c7eb50502a91,1,front_contact,ITO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-d87ecf0e0b75,DV-c7eb50502a91,2,ETL,ZnO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-7b89bf827a38,DV-c7eb50502a91,3,ETL,CdS,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-ce94f231336f,DV-c7eb50502a91,4,interlayer,CdSe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-6383804e3b25,DV-c7eb50502a91,5,absorber,CdTe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-d76d05d886a8,DV-c7eb50502a91,6,back_contact,Au,80,nm,vacuum thermal evaporation,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-1235565b7e47,DV-58f82c37e35a,1,front_contact,ITO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-e621d2e001cd,DV-58f82c37e35a,2,ETL,ZnO,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-1b9a5e4585fb,DV-58f82c37e35a,3,ETL,CdS,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-4b9c21a3c6e3,DV-58f82c37e35a,4,interlayer,CdSe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-f65808ec845d,DV-58f82c37e35a,5,absorber,CdTe,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-7364f04419d8,DV-58f82c37e35a,6,HTL,PTAA,,,,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P056,L-4ba2939aca5a,DV-58f82c37e35a,7,back_contact,Au,80,nm,vacuum thermal evaporation,,,,"Materials and methods, p. 3; Table 1, p. 6"
+P061,L-ce8fcb899975,DV-763a3a6822f3,1,front_contact,ITO,,,,,,,"Control stack and Figure 5, p. 7"
+P061,L-ec1fe486b5b6,DV-763a3a6822f3,2,ETL,SnO2,,,,,,,"Control stack and Figure 5, p. 7"
+P061,L-06297713f945,DV-763a3a6822f3,3,absorber,perovskite,,,,,,,"Control stack and Figure 5, p. 7"
+P061,L-d330631638c9,DV-763a3a6822f3,4,HTL,Spiro-OMeTAD,,,,,,,"Control stack and Figure 5, p. 7"
+P061,L-8e02c9008ec9,DV-763a3a6822f3,5,back_contact,Ag,,,,,,,"Control stack and Figure 5, p. 7"
+P061,L-04f3252c12a9,DV-4240d87fdcf8,1,front_contact,ITO,,,,,,,"Additive configuration, p. 7"
+P061,L-17b99ee32474,DV-4240d87fdcf8,2,ETL,SnO2,,,,,,,"Additive configuration, p. 7"
+P061,L-1255272aea5b,DV-4240d87fdcf8,3,absorber,perovskite,,,,,,,"Additive configuration, p. 7"
+P061,L-c8523c27491f,DV-4240d87fdcf8,4,HTL,Spiro-OMeTAD,,,,,,,"Additive configuration, p. 7"
+P061,L-d2f4a4b3b903,DV-4240d87fdcf8,5,back_contact,Ag,,,,,,,"Additive configuration, p. 7"
+P061,L-9834a64663fc,DV-2ee934d68133,1,front_contact,ITO,,,,,,,"Wide-gap A&P device, pp. 3, 7"
+P061,L-21c72247b657,DV-2ee934d68133,2,ETL,SnO2,,,,,,,"Wide-gap A&P device, pp. 3, 7"
+P061,L-f90a4df16eb0,DV-2ee934d68133,3,absorber,perovskite,,,,,,,"Wide-gap A&P device, pp. 3, 7"
+P061,L-22e4bfa79546,DV-2ee934d68133,4,HTL,Spiro-OMeTAD,,,,,,,"Wide-gap A&P device, pp. 3, 7"
+P061,L-95f3f04c7f93,DV-2ee934d68133,5,back_contact,Ag,,,,,,,"Wide-gap A&P device, pp. 3, 7"
+P061,L-6dbb5bac048c,DV-f2fc3c89b344,1,front_contact,ITO,,,,,,,"Large-area J–V, Figure 5e, p. 7"
+P061,L-0b27d6602646,DV-f2fc3c89b344,2,ETL,SnO2,,,,,,,"Large-area J–V, Figure 5e, p. 7"
+P061,L-b45e439548de,DV-f2fc3c89b344,3,absorber,perovskite,,,,,,,"Large-area J–V, Figure 5e, p. 7"
+P061,L-1fb00fa0b9d2,DV-f2fc3c89b344,4,HTL,Spiro-OMeTAD,,,,,,,"Large-area J–V, Figure 5e, p. 7"
+P061,L-8148064e6dee,DV-f2fc3c89b344,5,back_contact,Ag,,,,,,,"Large-area J–V, Figure 5e, p. 7"
+P069,L-08c0233b4bbb,DV-70dada8b64f4,1,interlayer,G2-PAMAM,,,,,,,"Experimental stack, p. 6"
+P069,L-2e3db9e8b08a,DV-70dada8b64f4,2,ETL,ZnO,,,,,,,"Experimental stack, p. 6"
+P069,L-01340fe41480,DV-70dada8b64f4,3,absorber,a-Si:H,30,nm,,,,,"Experimental stack, p. 6"
+P069,L-7fc6fb02ff08,DV-70dada8b64f4,4,HTL,V2O5,,,,,,,"Experimental stack, p. 6"
+P069,L-a35ce1c1ce05,DV-70dada8b64f4,5,front_contact,AZO,,,,,,,"Experimental stack, p. 6"
+P074,L-3ecb06805343,DV-ca81f06172b9,1,back_contact,Mo,,,DC sputtering,,,,с. 11
+P074,L-b9344f4ac317,DV-ca81f06172b9,2,interlayer,NaF,,,evaporation,,,,с. 11
+P074,L-27a500b0285d,DV-ca81f06172b9,3,absorber,ACIGS,,,three-stage coevaporation,,,,с. 11
+P074,L-f2c8be7780dd,DV-ca81f06172b9,4,ETL,CdS,44,nm,chemical bath deposition,,,,с. 11
+P074,L-4b979db91261,DV-ca81f06172b9,5,interlayer,i-ZnO,60,nm,sputtering,,,,с. 11
+P074,L-2c09d54fb861,DV-ca81f06172b9,6,front_contact,ZnO:Al,200,nm,sputtering,,,,с. 11
+P074,L-09d7ab00c063,DV-3a2dff2f6bcf,1,back_contact,Mo,,,DC sputtering,,,,с. 11
+P074,L-8e771bbdedbd,DV-3a2dff2f6bcf,2,interlayer,NaF,,,evaporation,,,,с. 11
+P074,L-d1174bab0a35,DV-3a2dff2f6bcf,3,absorber,ACIGS,,,three-stage coevaporation,,,,с. 11
+P074,L-3f1df6ca20ed,DV-3a2dff2f6bcf,4,ETL,CdS,44,nm,chemical bath deposition,,,,с. 11
+P074,L-e7cd52cbb3f8,DV-3a2dff2f6bcf,5,interlayer,i-ZnO,60,nm,sputtering,,,,с. 11
+P074,L-dbd884e6e7d5,DV-3a2dff2f6bcf,6,front_contact,ZnO:Al,200,nm,sputtering,,,,с. 11
+P074,L-a21f38d662f0,DV-26632031d939,1,back_contact,Mo,,,DC sputtering,,,,с. 11
+P074,L-a33cf4d51b97,DV-26632031d939,2,interlayer,NaF,,,evaporation,,,,с. 11
+P074,L-ecff5bbd6ee4,DV-26632031d939,3,absorber,ACIGS,,,three-stage coevaporation,,,,с. 11
+P074,L-284ef276fb75,DV-26632031d939,4,ETL,CdS,44,nm,chemical bath deposition,,,,с. 11
+P074,L-644f41ea633b,DV-26632031d939,5,interlayer,i-ZnO,60,nm,sputtering,,,,с. 11
+P074,L-6abda075c742,DV-26632031d939,6,front_contact,ZnO:Al,200,nm,sputtering,,,,с. 11
+P082,L-723125bfebd9,DV-db63110fe52c,1,back_contact,Mo,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-bec2d6eac592,DV-db63110fe52c,2,absorber,CZTSSe,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-32b055f18b6b,DV-db63110fe52c,3,ETL,CdS,,,chemical bath deposition,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-86d81c0bca67,DV-db63110fe52c,4,interlayer,i-ZnO,50,nm,RF sputtering,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-f3757913f8de,DV-db63110fe52c,5,front_contact,ITO,200,nm,DC sputtering,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-bf14ba4fea64,DV-db63110fe52c,6,front_contact,Ag,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-eaf1e6492a69,DV-35a12c2d049b,1,back_contact,Mo,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-4ef1a1060758,DV-35a12c2d049b,2,absorber,CZTSSe,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-7d55b3d2fed1,DV-35a12c2d049b,3,ETL,CdS,,,chemical bath deposition,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-d3592baf514a,DV-35a12c2d049b,4,interlayer,i-ZnO,50,nm,RF sputtering,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-6b908f078049,DV-35a12c2d049b,5,front_contact,ITO,200,nm,DC sputtering,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-635a0b3c4b94,DV-35a12c2d049b,6,front_contact,Ag,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-a7c9fd1fbf5f,DV-c71823edb50b,1,back_contact,Mo,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-4348b18c6fc5,DV-c71823edb50b,2,absorber,CZTSSe,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-09a79d3b6402,DV-c71823edb50b,3,ETL,CdS,,,chemical bath deposition,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-9fb01ab0bf79,DV-c71823edb50b,4,interlayer,i-ZnO,50,nm,RF sputtering,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-1bcba1c80cd8,DV-c71823edb50b,5,front_contact,ITO,200,nm,DC sputtering,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-f45846d59fef,DV-c71823edb50b,6,front_contact,Ag,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-ee51e02e01bb,DV-f2c06fc52fba,1,back_contact,Mo,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-1c5f4d983867,DV-f2c06fc52fba,2,absorber,CZTSSe,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-dedbbcf9688b,DV-f2c06fc52fba,3,ETL,CdS,,,chemical bath deposition,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-210e1eccb6d4,DV-f2c06fc52fba,4,interlayer,i-ZnO,50,nm,RF sputtering,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-be3a77515016,DV-f2c06fc52fba,5,front_contact,ITO,200,nm,DC sputtering,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-aed6dac679cf,DV-f2c06fc52fba,6,front_contact,Ag,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-fba240d1712a,DV-687770fbd9ce,1,back_contact,Mo,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-ed4362ae365a,DV-687770fbd9ce,2,absorber,CZTSSe,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-ca28ba28de95,DV-687770fbd9ce,3,ETL,CdS,,,chemical bath deposition,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-f4647b039e95,DV-687770fbd9ce,4,interlayer,i-ZnO,50,nm,RF sputtering,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-3f8b36e4e76f,DV-687770fbd9ce,5,front_contact,ITO,200,nm,DC sputtering,,,,"Stack and deposition temperature series, pp. 2–3"
+P082,L-4edd656bae0c,DV-687770fbd9ce,6,front_contact,Ag,,,,,,,"Stack and deposition temperature series, pp. 2–3"
+P084,L-eda19b8af24e,DV-18cb28e06ae9,1,front_contact,FTO,,,,,,,с. 2
+P084,L-35d0e8e02d54,DV-18cb28e06ae9,2,ETL,CdS,,,chemical bath deposition,,,,с. 2
+P084,L-1d775f5638bb,DV-18cb28e06ae9,3,absorber,Sb2Se3,,,vapor transport deposition,,,,с. 2
+P084,L-4fb26ebbc853,DV-18cb28e06ae9,4,back_contact,Au,,,thermal evaporation,,,,с. 2
+P084,L-f997894181e0,DV-6979ccd67cfb,1,front_contact,FTO,,,,,,,с. 2
+P084,L-ab67b75ed5d2,DV-6979ccd67cfb,2,interlayer,TiO2,,,sol–gel,,,,с. 2
+P084,L-c9c469a07ae7,DV-6979ccd67cfb,3,ETL,CdS,,,chemical bath deposition,,,,с. 2
+P084,L-85bda326e59d,DV-6979ccd67cfb,4,absorber,Sb2Se3,,,vapor transport deposition,,,,с. 2
+P084,L-c4fe859f59d1,DV-6979ccd67cfb,5,back_contact,Au,,,thermal evaporation,,,,с. 2
+P084,L-c5da1e64f14c,DV-82b13a5e2def,1,front_contact,FTO,,,,,,,с. 2
+P084,L-d871589c8584,DV-82b13a5e2def,2,interlayer,ZnO,,,sol–gel,,,,с. 2
+P084,L-03cf0cb2a5c4,DV-82b13a5e2def,3,ETL,CdS,,,chemical bath deposition,,,,с. 2
+P084,L-71f638a0ced1,DV-82b13a5e2def,4,absorber,Sb2Se3,,,vapor transport deposition,,,,с. 2
+P084,L-b13c6b802001,DV-82b13a5e2def,5,back_contact,Au,,,thermal evaporation,,,,с. 2
+P085,L-96efcc06d9a8,DV-56b09e059c52,1,front_contact,ITO,,,,,,,"Figure 2 and comparison of average efficiencies, pp. 3, 7–8"
+P085,L-112363030e2e,DV-56b09e059c52,2,ETL,3 mol% Mg-doped SnO2,,,,,,,"Figure 2 and comparison of average efficiencies, pp. 3, 7–8"
+P085,L-b92a0d21d084,DV-56b09e059c52,3,absorber,CsPbBr3,,,,,,,"Figure 2 and comparison of average efficiencies, pp. 3, 7–8"
+P085,L-403a0bfb4900,DV-56b09e059c52,4,back_contact,carbon,,,,,,,"Figure 2 and comparison of average efficiencies, pp. 3, 7–8"
+P085,L-490bd99d4d51,DV-1927ddb1acf0,1,front_contact,ITO,,,,,,,"Figure 2 and comparison of average efficiencies, pp. 3, 7–8"
+P085,L-587db31ed2d2,DV-1927ddb1acf0,2,ETL,Undoped SnO2 reference,,,,,,,"Figure 2 and comparison of average efficiencies, pp. 3, 7–8"
+P085,L-8d76e0ce8d2a,DV-1927ddb1acf0,3,absorber,CsPbBr3,,,,,,,"Figure 2 and comparison of average efficiencies, pp. 3, 7–8"
+P085,L-87ff36f94106,DV-1927ddb1acf0,4,back_contact,carbon,,,,,,,"Figure 2 and comparison of average efficiencies, pp. 3, 7–8"

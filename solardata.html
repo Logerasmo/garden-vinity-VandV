@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SolarData Research Database · 2.6</title>
+<style>
+:root{
+ --bg:#101722;--sidebar:#0b121c;--surface:#172231;--surface2:#1c293a;--surface3:#223247;
+ --line:#2a3a4e;--line2:#34485f;--text:#e7edf5;--muted:#9aabc0;--faint:#72849a;
+ --accent:#7ea5d6;--accent2:#a9c5e8;--accentbg:#213a58;--green:#72c29a;--greenbg:#19382e;
+ --amber:#e1b56f;--amberbg:#3b3020;--red:#e28b8b;--redbg:#402629;--shadow:0 14px 38px rgba(0,0,0,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.48 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.app{display:flex;min-height:100vh}
+.sidebar{width:254px;flex:0 0 254px;background:var(--sidebar);border-right:1px solid #202d3c;padding:23px 15px 16px;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:12px;padding:4px 10px 25px;border-bottom:1px solid #202d3c}
+.brand-symbol{height:37px;width:37px;border:1px solid #56769c;border-radius:7px;display:grid;place-items:center;color:#a8c5e7;font-size:20px}
+.brand-name{font-size:13px;font-weight:700;letter-spacing:.3px;color:#f0f4fa}
+.brand-sub{font-size:10px;color:#879ab1;letter-spacing:.8px;text-transform:uppercase;margin-top:2px}
+.nav-caption{font-size:10px;color:#71849b;text-transform:uppercase;letter-spacing:1.3px;padding:23px 12px 9px}
+.nav{display:grid;gap:4px}
+.nav button{border:1px solid transparent;background:transparent;color:#a9b8ca;padding:10px 12px;border-radius:6px;text-align:left;display:flex;align-items:center;gap:12px;font-size:12px;transition:.15s}
+.nav button:hover{background:#172436;color:#f3f6fb}
+.nav button.active{background:#1c3048;border-color:#2e4969;color:#eaf2fc}
+.nav-icon{width:17px;text-align:center;color:#89a8ce;font-size:15px}
+.sidebar-foot{margin-top:auto;border-top:1px solid #202d3c;padding:15px 10px 2px;color:#74869c;font-size:10px}
+.sidebar-foot strong{display:block;color:#aebdd0;font-size:11px;font-weight:600;margin-bottom:3px}
+.main{min-width:0;flex:1}
+.topbar{height:61px;background:#121c29;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px}
+.breadcrumb{font-size:11px;color:var(--faint);letter-spacing:.2px}
+.breadcrumb strong{color:#c3cfdd;font-weight:600}
+.topmeta{display:flex;gap:17px;align-items:center;color:var(--muted);font-size:11px}
+.statusline{display:flex;align-items:center;gap:7px}
+.statusdot{width:6px;height:6px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(114,194,154,.12)}
+.profile{height:29px;width:29px;border:1px solid var(--line2);border-radius:50%;display:grid;place-items:center;color:#bacbe0;font-size:10px;background:#1a293a}
+.content{max-width:1580px;margin:0 auto;padding:28px 30px 48px}
+.page{display:none}.page.active{display:block}
+.page-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:21px}
+.eyebrow{font-size:10px;letter-spacing:1.25px;text-transform:uppercase;color:#8ea8c6;margin-bottom:7px}
+h1{font-size:25px;line-height:1.2;letter-spacing:-.45px;font-weight:650;margin:0;color:#f0f4fa}
+.page-desc{margin:7px 0 0;color:var(--muted);font-size:12px;max-width:780px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.btn{border:1px solid var(--line2);background:#1a2737;color:#d3deeb;border-radius:5px;padding:8px 12px;font-size:11px;font-weight:600;transition:.15s}
+.btn:hover{background:#24364b;border-color:#57759b}
+.btn.primary{background:#315477;border-color:#42688f;color:#f6f9fc}
+.btn.primary:hover{background:#3b638b}
+.btn.ghost{background:transparent}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:17px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:7px;padding:15px 17px;min-height:103px;box-shadow:var(--shadow)}
+.kpi-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px}
+.kpi-symbol{width:27px;height:27px;border:1px solid #38516e;border-radius:5px;display:grid;place-items:center;color:#9bb9df;font-size:13px}.kpi-symbol svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.kpi-value{font-size:27px;letter-spacing:-.7px;font-weight:650;color:#edf3fa;margin-top:7px}
+.kpi-note{font-size:10px;color:#7f91a8;margin-top:1px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow);overflow:hidden}
+.panel-head{padding:15px 17px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:15px}
+.panel-title{font-size:13px;font-weight:650;color:#e7edf5}
+.panel-sub{font-size:10px;color:var(--muted);margin-top:3px}
+.panel-body{padding:15px 17px}
+.split{display:grid;grid-template-columns:1.3fr .9fr;gap:13px;margin-top:13px}
+.filterbar{padding:12px 14px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#182536}
+.searchbox{position:relative;flex:1;min-width:220px}
+.searchbox .glass{position:absolute;left:10px;top:8px;color:#8297b1;font-size:14px}
+.searchbox input{padding-left:31px;width:100%}
+input,select{background:#111c29;border:1px solid #35475d;color:#dce5ef;border-radius:5px;padding:8px 10px;font-size:11px;outline:none;min-height:33px}
+input::placeholder{color:#71839a}
+input:focus,select:focus{border-color:#6c8fb9;box-shadow:0 0 0 2px rgba(126,165,214,.12)}
+select option{background:#172231}
+.filterbar select{min-width:125px}
+.table-wrap{overflow:hidden;max-width:100%;width:100%}
+table{border-collapse:collapse;width:100%;min-width:0;table-layout:fixed;white-space:normal}
+th{background:#1b2a3b;color:#8fa2ba;text-transform:uppercase;letter-spacing:.65px;font-size:9px;font-weight:650;text-align:left;padding:9px 9px;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+td{border-bottom:1px solid #263648;padding:8px 9px;color:#c8d3e0;font-size:10px;vertical-align:middle;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+td > div:not(.relation-list){white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis;max-width:100%!important;min-width:0!important}
+td .relation-list{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+td a.textlink{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom;white-space:nowrap}
+tbody tr:hover{background:#1b2b3e}
+tbody tr:last-child td{border-bottom:0}
+.col-resizer{position:absolute;right:0;top:0;width:7px;height:100%;cursor:col-resize;z-index:3;touch-action:none;opacity:.45;background:linear-gradient(90deg,transparent 5px,rgba(126,165,214,.28) 5px)}
+.col-resizer:hover,.col-resizer.active{opacity:1;background:rgba(126,165,214,.28);border-right:2px solid #8fb1dc}
+body.col-resizing{cursor:col-resize!important;user-select:none!important}
+body.col-resizing *{cursor:col-resize!important;user-select:none!important}
+.primary-cell{font-size:11px;font-weight:600;color:#e3ebf5}
+.secondary-cell{font-size:10px;color:#8497ae;margin-top:3px;max-width:330px;overflow:hidden;text-overflow:ellipsis}
+.metric{font-variant-numeric:tabular-nums;font-weight:650;color:#e7eff9}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:3px 7px;border-radius:3px;font-size:9px;font-weight:650;border:1px solid #3a506b;background:#21354b;color:#b9d0ec}
+.pill.good{border-color:#315e4d;background:var(--greenbg);color:#9dd9b9}
+.pill.warn{border-color:#6b5736;background:var(--amberbg);color:#eac58b}
+.pill.bad{border-color:#704147;background:var(--redbg);color:#efa2a2}
+.pill.neutral{border-color:#435367;background:#253141;color:#b6c2d0}
+.textlink{border:0;background:none;color:#a5c5ec;font-size:10px;font-weight:650;padding:3px}
+.textlink:hover{color:#e5f0ff;text-decoration:underline}
+.relation-list{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.relation-chip{display:inline-flex;align-items:center;border:1px solid #38516e;background:#1a2b40;border-radius:4px;padding:2px 5px}
+.topmeta .btn{white-space:nowrap}
+@media(max-width:900px){.topbar{height:auto;min-height:61px;padding:10px 16px;gap:10px}.topmeta{gap:8px;flex-wrap:wrap;justify-content:flex-end}}
+.table-foot{border-top:1px solid var(--line);padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;color:#8698ad;font-size:10px}
+.pager{display:flex;align-items:center;gap:7px;order:1}
+.page-controls{display:flex;align-items:center;justify-content:flex-end;gap:14px;flex-wrap:wrap;order:2}
+.page-range{color:#aab8c8;white-space:nowrap}
+.page-size{display:flex;align-items:center;gap:7px;color:#9aabc0;white-space:nowrap}
+.page-size select{min-width:68px;padding:5px 8px;min-height:28px}
+th.sortable{cursor:pointer;user-select:none;white-space:nowrap;padding-right:15px}
+th.sortable:hover{color:#d8e5f5;background:#22344a}
+.sort-indicator{display:inline-block;margin-left:7px;color:#8eabcD;font-size:11px;opacity:.8}
+th[aria-sort="ascending"] .sort-indicator,th[aria-sort="descending"] .sort-indicator{color:#d6e6fb;opacity:1}
+@media(max-width:700px){.table-foot{align-items:flex-start;flex-direction:column}.pager,.page-controls{width:100%;justify-content:space-between}.page-controls{gap:8px}}
+.pager button{background:#1a293a;border:1px solid var(--line2);color:#bdcbdc;border-radius:4px;padding:4px 8px;font-size:10px}
+.pager button:disabled{opacity:.35;cursor:not-allowed}
+.empty{padding:30px!important;text-align:center;color:#8fa0b4}
+.chart-list{display:grid;gap:12px}
+.chart-row{display:grid;grid-template-columns:115px 1fr 32px;align-items:center;gap:10px;font-size:10px;color:#bdc9d8}
+.track{height:7px;background:#0f1925;border:1px solid #27394d;border-radius:2px;overflow:hidden}
+.track span{display:block;height:100%;background:#668eb9}
+.chart-count{text-align:right;color:#d4dfec;font-variant-numeric:tabular-nums}
+.summary-list{display:grid}
+.summary-item{display:grid;grid-template-columns:56px 1fr auto;align-items:start;gap:10px;padding:10px 0;border-bottom:1px solid #28394c}
+.summary-item:last-child{border:0}
+.summary-id{color:#90a7c4;font-size:10px;font-weight:650}
+.summary-title{font-size:11px;color:#d5deea;font-weight:600}
+.summary-desc{font-size:10px;color:#8799af;margin-top:3px;white-space:normal}
+.summary-meta{font-size:9px;color:#7f92a8;text-align:right}
+.notice{background:#202f41;border:1px solid #3a4d65;border-left:3px solid #9ab6d8;padding:11px 13px;border-radius:4px;color:#aebdd0;font-size:10px;margin-bottom:14px}
+.notice strong{color:#e2eaf4}
+.relation-notice{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.relation-notice button{white-space:nowrap}
+@media(max-width:700px){.relation-notice{align-items:flex-start;flex-direction:column}}
+.detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.detail-box{border:1px solid #2b3e53;background:#121d2a;padding:10px 11px;border-radius:4px;min-width:0}
+.detail-box label{display:block;font-size:9px;color:#8599b1;text-transform:uppercase;letter-spacing:.6px;margin-bottom:4px}
+.detail-box div{font-size:11px;color:#e0e8f2;white-space:normal;overflow-wrap:anywhere}
+.detail-section{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:#9ab2cf;margin:17px 0 8px}
+.small-note{font-size:10px;color:#8294aa;margin-top:10px}
+.toast{position:fixed;right:23px;bottom:22px;z-index:30;background:#263d57;border:1px solid #54769d;color:#eff5fb;padding:11px 15px;border-radius:5px;font-size:11px;box-shadow:var(--shadow);opacity:0;transform:translateY(8px);transition:.2s;pointer-events:none}
+.toast.show{opacity:1;transform:translateY(0)}
+.no-wrap{white-space:nowrap}
+@media(max-width:1050px){.sidebar{width:220px;flex-basis:220px}.content{padding:22px 20px}.topbar{padding:0 20px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}}
+@media(max-width:700px){.app{display:block}.sidebar{width:100%;padding:12px}.brand{padding:3px 8px 12px}.nav-caption,.sidebar-foot{display:none}.nav{grid-template-columns:repeat(4,1fr);display:grid;padding-top:10px}.nav button{justify-content:center;padding:9px 4px;font-size:9px;gap:5px;flex-direction:column}.nav-icon{font-size:14px}.topbar{height:48px;padding:0 13px}.content{padding:18px 11px}.page-head{display:block}.actions{justify-content:flex-start;margin-top:13px}.kpis{gap:7px}.kpi{padding:11px;min-height:88px}.kpi-value{font-size:23px}.kpi-top{font-size:10px}h1{font-size:21px}.detail-grid{grid-template-columns:1fr}.topmeta{gap:9px}}
+
+.statusline.loading .statusdot{background:#d3a24f}.statusline.error .statusdot{background:#d36b6b}.statusline.waiting .statusdot{background:#71849a;box-shadow:none}
+
+
+/* Full CSV catalogue: every source column is present; narrow cells keep all fields in view. */
+.table-wrap{overflow:hidden!important}
+table{width:100%;min-width:0;table-layout:fixed}
+thead th{position:relative;min-width:0}
+.header-clip{display:inline-block;max-width:calc(100% - 15px);overflow:hidden;text-overflow:ellipsis;vertical-align:middle}
+.cell-clip{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+tbody td{min-width:0;max-width:0}
+tbody td .textlink{max-width:100%;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom;white-space:nowrap}
+.null-value{color:#71849a}
+
+
+/* Collapsible navigation and compact headerless workspace. */
+.app{min-height:100vh}
+.sidebar{position:relative;flex:0 0 254px;width:254px;transition:width .2s ease,flex-basis .2s ease;padding-top:17px}
+.brand{gap:10px;padding:3px 3px 18px}
+.sidebar-toggle{width:31px;height:31px;flex:0 0 31px;border:1px solid #34485f;border-radius:5px;background:#142131;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0;transition:background .15s,border-color .15s}
+.sidebar-toggle:hover{background:#20334a;border-color:#6b8db5}
+.sidebar-toggle span{display:block;width:14px;height:1.5px;background:#b9cbe0;border-radius:2px}
+.brand-symbol{flex:0 0 37px}
+.brand-copy{min-width:0}
+.sidebar-foot{display:flex;flex-direction:column;gap:11px;padding:14px 5px 3px}
+.sidebar-foot-copy strong{margin:0 0 3px}
+.sidebar-foot-copy span{display:block;color:#74869c;font-size:10px}
+.sidebar-foot .statusline{gap:8px;color:#879ab1;font-size:10px;min-width:0}
+.sidebar-foot .statusdot{flex:0 0 6px}
+.folder-button{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:9px;white-space:nowrap}
+.folder-icon{font-size:14px;color:#a9c5e8}
+.main{min-width:0;flex:1}
+.content{max-width:none;width:100%;padding:24px 25px 42px}
+.app.sidebar-collapsed .sidebar{width:72px;flex-basis:72px;padding-left:8px;padding-right:8px}
+.app.sidebar-collapsed .brand{justify-content:center;gap:0;padding:3px 0 18px}
+.app.sidebar-collapsed .brand-copy,.app.sidebar-collapsed .brand-symbol,.app.sidebar-collapsed .nav-caption,.app.sidebar-collapsed .nav-label,.app.sidebar-collapsed .sidebar-foot-copy,.app.sidebar-collapsed .status-text,.app.sidebar-collapsed .folder-label{display:none!important}
+.app.sidebar-collapsed .sidebar-toggle{margin:0 auto}
+.app.sidebar-collapsed .nav{gap:7px}
+.app.sidebar-collapsed .nav button{justify-content:center;padding:11px 3px;gap:0;font-size:0;min-height:39px}
+.app.sidebar-collapsed .nav-icon{width:auto;font-size:17px;line-height:1}
+.app.sidebar-collapsed .sidebar-foot{align-items:center;padding:13px 0 0;gap:10px}
+.app.sidebar-collapsed .sidebar-foot .statusline{justify-content:center;width:100%;min-height:16px}
+.app.sidebar-collapsed .folder-button{width:40px;height:36px;padding:0;justify-content:center;gap:0}
+.app.sidebar-collapsed .folder-icon{font-size:16px}
+@media(max-width:1050px){.sidebar{width:226px;flex-basis:226px}.content{padding:20px 18px 36px}}
+@media(max-width:700px){
+ .app{display:flex;flex-direction:column}
+ .sidebar{width:100%;flex:0 0 auto;padding:10px 12px 8px;border-right:0;border-bottom:1px solid #202d3c}
+ .brand{padding:0 2px 10px}
+ .nav-caption{display:none}
+ .nav{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding-top:8px}
+ .nav button{justify-content:center;padding:8px 3px;gap:4px;font-size:9px;flex-direction:column}
+ .nav-icon{font-size:14px}
+ .sidebar-foot{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:8px;padding:8px 2px 0;border-top:0}
+ .sidebar-foot-copy{display:none}
+ .sidebar-foot .statusline{flex:1;min-width:0}
+ .folder-button{width:auto;padding:7px 9px}
+ .app.sidebar-collapsed .sidebar{width:100%;flex:0 0 auto;padding:10px 12px 8px}
+ .app.sidebar-collapsed .brand{justify-content:flex-start;gap:10px;padding:0 2px 8px}
+ .app.sidebar-collapsed .brand-symbol{display:grid!important}
+ .app.sidebar-collapsed .brand-copy{display:block!important}
+ .app.sidebar-collapsed .nav{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding-top:8px}
+ .app.sidebar-collapsed .nav button{justify-content:center;padding:8px 3px;gap:4px;font-size:9px;flex-direction:column}
+ .app.sidebar-collapsed .nav-label{display:inline!important}
+ .app.sidebar-collapsed .nav-icon{width:17px;font-size:14px}
+ .app.sidebar-collapsed .sidebar-foot{display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:8px 2px 0}
+ .app.sidebar-collapsed .sidebar-foot-copy{display:none!important}
+ .app.sidebar-collapsed .status-text{display:inline!important}
+ .app.sidebar-collapsed .folder-label{display:inline!important}
+ .app.sidebar-collapsed .folder-button{width:auto;height:auto;padding:7px 9px}
+ .content{padding:17px 11px 30px}
+}
+
+
+/* Fixed navigation rail: it stays visible while the content scrolls. */
+html,body{min-height:100%;}
+.app{display:block;min-height:100vh;}
+.sidebar{position:fixed!important;left:0;top:0;bottom:0;height:100vh;height:100dvh;z-index:100;overflow:hidden;display:flex;flex-direction:column;flex-wrap:nowrap;width:254px;flex:0 0 254px;padding:17px 15px 16px;}
+.sidebar .nav{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;align-content:start;padding:4px 2px 12px;scrollbar-width:thin;scrollbar-color:#34485f transparent;}
+.sidebar .nav::-webkit-scrollbar{width:5px}.sidebar .nav::-webkit-scrollbar-thumb{background:#34485f;border-radius:8px}
+.sidebar-foot{flex:0 0 auto;margin-top:auto;}
+.main{margin-left:254px;min-width:0;transition:margin-left .2s ease;}
+.app.sidebar-collapsed .sidebar{width:72px;flex-basis:72px;padding-left:8px;padding-right:8px;}
+.app.sidebar-collapsed .main{margin-left:72px;}
+.brand-symbol svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+.nav-icon{width:22px;min-width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;color:#9bb9df;}
+.nav-icon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;}
+.nav button{min-height:42px;}
+.app.sidebar-collapsed .nav-icon{width:22px;height:22px;}
+.app.sidebar-collapsed .nav-icon svg{width:21px;height:21px;}
+/* All column labels are centered; compact-value columns are centered as well. */
+thead th{text-align:center!important;}
+thead th .header-clip{max-width:calc(100% - 15px);text-align:center;}
+tbody td.compact-column{text-align:center!important;}
+tbody td.compact-column .cell-clip{text-align:center;}
+tbody td.compact-column .relation-list{justify-content:center;}
+tbody td.compact-column a.textlink{display:inline-block;}
+/* On narrow screens keep a slim fixed icon rail so navigation remains available. */
+@media(max-width:700px){
+ .sidebar,.app.sidebar-collapsed .sidebar{width:64px;flex-basis:64px;padding:10px 6px;}
+ .sidebar .brand{justify-content:center;padding:2px 0 12px;}
+ .sidebar .brand-copy,.sidebar .brand-symbol,.sidebar .nav-caption,.sidebar .nav-label,.sidebar .sidebar-foot-copy,.sidebar .status-text,.sidebar .folder-label{display:none!important;}
+ .sidebar .sidebar-toggle{margin:0 auto;}
+ .sidebar .nav{display:flex;flex-direction:column;gap:5px;padding-top:8px;}
+ .sidebar .nav button{justify-content:center;padding:10px 2px;min-height:40px;}
+ .sidebar .nav-icon{width:22px;font-size:0;}
+ .sidebar .sidebar-foot{display:flex;flex-direction:column;align-items:center;gap:9px;padding:10px 0 0;}
+ .sidebar .sidebar-foot .statusline{justify-content:center;width:100%;}
+ .sidebar .folder-button,.app.sidebar-collapsed .folder-button{width:40px;height:36px;padding:0;justify-content:center;}
+ .main,.app.sidebar-collapsed .main{margin-left:64px;}
+ .content{padding:17px 10px 30px;}
+}
+
+
+/* v2.1: refined folder control, clean sidebar and consistent centered tables */
+.folder-button{justify-content:center;min-height:40px}
+.folder-icon{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;flex:0 0 20px;color:#b9d2f1}
+.folder-icon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.app.sidebar-collapsed .folder-icon{width:22px;height:22px}
+.sidebar-foot{padding-top:13px}
+.sidebar-foot-copy{display:none!important}
+.eyebrow{display:none!important}
+/* Center every table heading, value, relation and link for a uniform catalog appearance. */
+table th,table td{text-align:center!important}
+table th .header-clip,table td .cell-clip,table td>div,table td a,table td .relation-list{ text-align:center!important }
+table td .relation-list{justify-content:center!important}
+table td .textlink{display:inline-block;text-align:center!important}
+
+
+/* v2.2: stable CSV column sizing and identity-based pinned columns, per-field visibility, horizontal browsing and pinned identity columns */
+.table-wrap{overflow:auto!important;max-width:100%;width:100%;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#405875 #111c29}
+.table-wrap::-webkit-scrollbar{height:9px;width:9px}
+.table-wrap::-webkit-scrollbar-thumb{background:#405875;border-radius:8px}
+.table-wrap::-webkit-scrollbar-track{background:#111c29}
+.table-wrap table{width:max-content;min-width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0}
+.table-wrap th,.table-wrap td{min-width:0;max-width:none}
+.table-wrap th{height:43px;white-space:normal;line-height:1.25;padding:9px 22px 9px 9px}
+.table-wrap td{height:39px;white-space:nowrap}
+.table-wrap .cell-clip{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.table-wrap th.pinned-column{position:sticky;z-index:12;background:#203248;backface-visibility:hidden}
+.table-wrap td.pinned-column{position:sticky;z-index:6;background:#19283a;backface-visibility:hidden}
+/* Keep pinned cells on a stable paint layer while the wide results table scrolls. */
+.table-wrap th.pinned-column,.table-wrap td.pinned-column{background-clip:padding-box}
+.table-wrap thead th.pinned-column{z-index:14}
+.table-wrap tbody td.pinned-column{z-index:8}
+.table-wrap tbody tr:hover td.pinned-column{background:#22364c}
+.table-wrap .pinned-last{box-shadow:5px 0 8px -6px rgba(0,0,0,.9);border-right:1px solid #49617e}
+.column-toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:9px 14px;border-bottom:1px solid var(--line);background:#152232}
+.column-toolbar-label{font-size:10px;color:#9aabc0;font-weight:650;letter-spacing:.2px;margin-right:2px}
+.column-toolbar .btn{padding:6px 9px;font-size:10px}
+.column-config{position:relative;margin-left:auto}
+.column-config>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid #405875;border-radius:5px;background:#1b2b3e;color:#d4e0ee;font-size:10px;font-weight:650;white-space:nowrap}
+.column-config>summary::-webkit-details-marker{display:none}
+.column-config>summary:after{content:'⌄';font-size:13px;color:#9db8d9}
+.column-config[open]>summary:after{content:'⌃'}
+.column-config-menu{position:absolute;right:0;top:calc(100% + 7px);z-index:30;width:min(560px,calc(100vw - 100px));max-height:min(68vh,560px);overflow:auto;padding:12px;background:#172536;border:1px solid #405875;border-radius:7px;box-shadow:0 16px 38px rgba(0,0,0,.42)}
+.column-config-actions{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid #304258}
+.column-group{border:1px solid #2e4259;border-radius:5px;margin:7px 0;background:#142131}
+.column-group>summary{cursor:pointer;list-style:none;padding:9px 10px;display:flex;align-items:center;gap:9px;color:#dce6f2;font-size:11px;font-weight:650}
+.column-group>summary::-webkit-details-marker{display:none}
+.column-group>summary:after{content:'＋';margin-left:auto;color:#8ea9ca;font-size:12px}
+.column-group[open]>summary:after{content:'−'}
+.column-group-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;padding:2px 11px 11px 31px}
+.column-field-row{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;padding:3px 0;border-bottom:1px solid rgba(65,85,111,.25)}
+.column-field-option,.column-group-option{display:flex;align-items:flex-start;gap:7px;color:#aebed0;font-size:10px;line-height:1.35;min-width:0}
+.column-pin-option{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;color:#8fa9c8;font-size:9px;flex:0 0 auto}
+.column-pin-option input{accent-color:#82a9d8;min-height:auto;margin:0;padding:0;width:12px;height:12px}
+.column-field-option input,.column-group-option input{accent-color:#82a9d8;min-height:auto;margin:1px 0 0;padding:0;flex:0 0 auto}
+.column-field-option span{overflow-wrap:anywhere}
+.column-count{font-size:9px;color:#8da4bf;font-weight:500;margin-left:auto}
+.column-hint{font-size:9px;color:#8194aa;margin:0 0 9px;line-height:1.45}
+@media(max-width:700px){.column-config-menu{position:fixed;left:72px;right:10px;top:auto;width:auto;max-height:65vh}.column-group-fields{grid-template-columns:1fr}.column-toolbar{padding:8px}.column-config{margin-left:0}}
+
+
+
+/* v2.6: Safari sticky-column paint stabilization. */
+.page#results .table-wrap th.pinned-column,
+.page#results .table-wrap td.pinned-column{
+ -webkit-transform:translate3d(0,0,0);
+ transform:translate3d(0,0,0);
+ -webkit-backface-visibility:visible;
+ backface-visibility:visible;
+ will-change:transform;
+}
+.page#results .table-wrap .pinned-last{
+ box-shadow:2px 0 4px -3px rgba(0,0,0,.75);
+}
+
+/* v2.5: make related-record navigation reversible and keep table browsing usable. */
+.relation-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.relation-notice{align-items:center}
+.relation-back{border-color:#58799f;background:#263e59;color:#edf5ff;font-weight:700}
+.relation-back:hover{background:#345477;border-color:#83a9d5}
+.table-wrap{height:clamp(390px,66vh,760px);min-height:390px;overflow:auto!important;overscroll-behavior:contain;scrollbar-width:auto;scrollbar-color:#6684a8 #111c29}
+.table-wrap::-webkit-scrollbar{width:13px;height:15px}
+.table-wrap::-webkit-scrollbar-thumb{background:#587493;border:3px solid #111c29;border-radius:9px}
+.table-wrap::-webkit-scrollbar-thumb:hover{background:#83a4ca}
+.table-wrap::-webkit-scrollbar-track{background:#111c29;border-radius:8px}
+.table-wrap thead th{position:sticky;top:0;z-index:10}
+@media(max-width:700px){
+ .table-wrap{height:62vh;min-height:330px}
+ .relation-notice{align-items:flex-start;flex-direction:column}
+ .relation-actions{width:100%;flex-wrap:wrap}
+}
+
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand">
+  <button class="sidebar-toggle" type="button" onclick="toggleSidebar()" aria-label="Свернуть меню" title="Свернуть меню"><span></span><span></span><span></span></button>
+  <div class="brand-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3.5 8 12 12.5 20.5 8M12 12.5V21"/></svg></div>
+  <div class="brand-copy"><div class="brand-name">SOLAR DATA</div><div class="brand-sub">Research database</div></div>
+ </div>
+ <div class="nav-caption">Исследовательская база</div>
+ <nav class="nav">
+  <button class="active" data-page="dashboard" title="Обзор" aria-label="Обзор"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></svg></span><span class="nav-label">Обзор</span></button>
+  <button data-page="publications" title="Публикации" aria-label="Публикации"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3.5h9l4 4V21H6z"/><path d="M15 3.5V8h4M9 12h7M9 16h7"/></svg></span><span class="nav-label">Публикации</span></button>
+  <button data-page="materials" title="Материалы" aria-label="Материалы"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 2.8 8.5 4.7v9L12 21.2l-8.5-4.7v-9z"/><path d="m3.8 7.7 8.2 4.6 8.2-4.6M12 12.3v8.5"/></svg></span><span class="nav-label">Материалы</span></button>
+  <button data-page="devices" title="Приборы" aria-label="Приборы"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 8h10M7 12h6"/></svg></span><span class="nav-label">Приборы</span></button>
+  <button data-page="layers" title="Слои" aria-label="Слои"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg></span><span class="nav-label">Слои</span></button>
+  <button data-page="measurements" title="Измерения" aria-label="Измерения"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19V5M4 19h16"/><path d="m7 15 3-4 3 2 5-7"/><circle cx="18" cy="6" r="1.5"/></svg></span><span class="nav-label">Измерения</span></button>
+  <button data-page="results" title="Результаты" aria-label="Результаты"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19V5M4 19h17"/><rect x="7" y="11" width="3" height="6" rx=".7"/><rect x="12" y="8" width="3" height="9" rx=".7"/><rect x="17" y="4" width="3" height="13" rx=".7"/></svg></span><span class="nav-label">Результаты</span></button>
+  <button data-page="issues" title="Проверки" aria-label="Проверки"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 21 19H3z"/><path d="M12 9v4M12 16.5h.01"/></svg></span><span class="nav-label">Проверки</span></button>
+  <button data-page="sources" title="Источники" aria-label="Источники"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5M8 10.8h5.5M10.75 8v5.5"/></svg></span><span class="nav-label">Источники</span></button>
+ </nav>
+ <div class="sidebar-foot">
+  <span class="statusline waiting" id="dataStatus" title="Папка данных не выбрана"><i class="statusdot"></i><span class="status-text">Папка данных не выбрана</span></span>
+  <button class="btn folder-button" type="button" onclick="chooseDataFolder()" title="Выбрать папку данных"><span class="folder-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 7.5a2 2 0 0 1 2-2h4l2 2h7a2 2 0 0 1 2 2v.8"/><path d="M3 10h17.4a1.6 1.6 0 0 1 1.5 2l-1.7 6a2 2 0 0 1-1.9 1.4H4.7a2 2 0 0 1-1.9-2.3z"/></svg></span><span class="folder-label">Выбрать папку данных</span></button>
+ </div>
+</aside>
+<main class="main">
+ <div class="content">
+  <div class="notice" id="loadWarning" style="display:block;margin-bottom:18px"><strong>Локальные данные не подключены.</strong><br>Нажмите «Выбрать папку данных» и выберите папку, в которой лежат этот HTML и семь CSV-файлов.</div>
+  <div class="notice relation-notice" id="relationNotice" style="display:none"><span id="relationNoticeText"></span><div class="relation-actions"><button class="btn relation-back" type="button" onclick="returnToPreviousTable()">← Назад</button><button class="btn" type="button" onclick="clearRelationFocus()">Показать всю таблицу</button></div></div>
+  <section class="page active" id="dashboard">
+   <div class="page-head"><div><h1>Обзор исследовательской базы</h1><p class="page-desc">Структурированные сведения о тонкоплёночных солнечных элементах, измерениях и результатах публикаций.</p></div><div class="actions"><button class="btn primary" onclick="nav('results')">Перейти к результатам&nbsp; →</button></div></div>
+   <div class="kpis" id="kpiGrid"></div>
+   <div class="split">
+    <div class="panel"><div class="panel-head"><div><div class="panel-title">Состав материалов</div><div class="panel-sub">Количество записей по классу материала</div></div><span class="pill">materials.csv</span></div><div class="panel-body"><div class="chart-list" id="materialChart"></div></div></div>
+    <div class="panel"><div class="panel-head"><div><div class="panel-title">Состояние корпуса</div><div class="panel-sub">Статус включения публикаций</div></div></div><div class="panel-body" id="scopeSummary"></div></div>
+   </div>
+   <div class="split">
+    <div class="panel"><div class="panel-head"><div><div class="panel-title">Последние записи результатов</div><div class="panel-sub">Фрагмент results.csv</div></div><button class="textlink" onclick="nav('results')">Все записи →</button></div><div class="table-wrap"><table><thead><tr><th>ID</th><th>Публикация</th><th>Показатель</th><th>Нормализованное значение</th><th>Страница</th></tr></thead><tbody id="recentResults"></tbody></table></div></div>
+    <div class="panel"><div class="panel-head"><div><div class="panel-title">Замечания к данным</div><div class="panel-sub">Примеры записей из issues.csv</div></div><button class="textlink" onclick="nav('issues')">Все замечания →</button></div><div class="panel-body"><div class="summary-list" id="recentIssues"></div></div></div>
+   </div>
+   <p class="small-note">Показатели панели рассчитываются непосредственно по загруженным CSV. Пустые поля в источниках сохраняются как отсутствующие значения и не заменяются предположениями.</p>
+  </section>
+
+  <section class="page" id="publications">
+   <div class="page-head"><div><h1>Научные публикации</h1><p class="page-desc">Библиографические сведения, статус включения в корпус и связанные экспериментальные данные.</p></div></div>
+   <div class="panel"><div class="filterbar"><div class="searchbox"><span class="glass">⌕</span><input id="pubQ" placeholder="Название, автор, DOI или ID…" oninput="renderPublications()"></div><select id="pubYear" onchange="renderPublications()"><option value="">Все годы</option></select><select id="pubScope" onchange="renderPublications()"><option value="">Любой статус</option><option value="true">В корпусе</option><option value="false">Исключена</option></select><button class="btn" onclick="resetFilters('publications')">Сбросить</button></div><div class="table-wrap"><table><thead><tr id="pubHead"></tr></thead><tbody id="pubRows"></tbody></table></div><div class="table-foot" id="pubFoot"></div></div>
+  </section>
+
+  <section class="page" id="materials">
+   <div class="page-head"><div><h1>Материалы</h1><p class="page-desc">Состав, класс, размерность, добавки и ширина запрещённой зоны — в соответствии с материалами публикаций.</p></div></div>
+   <div class="panel"><div class="filterbar"><div class="searchbox"><span class="glass">⌕</span><input id="matQ" placeholder="Название, формула, добавка или ID…" oninput="renderMaterials()"></div><select id="matClass" onchange="renderMaterials()"><option value="">Все классы</option></select><button class="btn" onclick="resetFilters('materials')">Сбросить</button></div><div class="table-wrap"><table><thead><tr id="matHead"></tr></thead><tbody id="matRows"></tbody></table></div><div class="table-foot" id="matFoot"></div></div>
+  </section>
+
+  <section class="page" id="devices">
+   <div class="page-head"><div><h1>Приборы</h1><p class="page-desc">Архитектура, роль устройства, активная площадь, подложка и инкапсуляция.</p></div></div>
+   <div class="panel"><div class="filterbar"><div class="searchbox"><span class="glass">⌕</span><input id="devQ" placeholder="ID, обозначение, материал или публикация…" oninput="renderDevices()"></div><select id="devArch" onchange="renderDevices()"><option value="">Все архитектуры</option></select><select id="devRole" onchange="renderDevices()"><option value="">Все роли</option><option value="control">Control</option><option value="target">Target</option></select><button class="btn" onclick="resetFilters('devices')">Сбросить</button></div><div class="table-wrap"><table><thead><tr id="devHead"></tr></thead><tbody id="devRows"></tbody></table></div><div class="table-foot" id="devFoot"></div></div>
+  </section>
+
+  <section class="page" id="layers">
+   <div class="page-head"><div><h1>Слои структуры</h1><p class="page-desc">Порядок слоёв, функциональное назначение, материал и технологические параметры.</p></div></div>
+   <div class="panel"><div class="filterbar"><div class="searchbox"><span class="glass">⌕</span><input id="layerQ" placeholder="Материал слоя, ID прибора, метод нанесения…" oninput="renderLayers()"></div><select id="layerFunction" onchange="renderLayers()"><option value="">Все функции слоёв</option></select><button class="btn" onclick="resetFilters('layers')">Сбросить</button></div><div class="table-wrap"><table><thead><tr id="layerHead"></tr></thead><tbody id="layerRows"></tbody></table></div><div class="table-foot" id="layerFoot"></div></div>
+  </section>
+
+  <section class="page" id="measurements">
+   <div class="page-head"><div><h1>Условия измерений</h1><p class="page-desc">Тип измерения, спектр, интенсивность освещения, направление развёртки, сертификация и протокол стабильности.</p></div></div>
+   <div class="panel"><div class="filterbar"><div class="searchbox"><span class="glass">⌕</span><input id="measQ" placeholder="ID измерения, прибор, протокол…" oninput="renderMeasurements()"></div><select id="measType" onchange="renderMeasurements()"><option value="">Все типы измерений</option></select><select id="measCert" onchange="renderMeasurements()"><option value="">Сертификация: все</option><option value="true">Сертифицировано</option><option value="false">Не сертифицировано</option></select><button class="btn" onclick="resetFilters('measurements')">Сбросить</button></div><div class="table-wrap"><table><thead><tr id="measHead"></tr></thead><tbody id="measRows"></tbody></table></div><div class="table-foot" id="measFoot"></div></div>
+  </section>
+
+  <section class="page" id="results">
+   <div class="page-head"><div><h1>Результаты</h1><p class="page-desc">Значения PCE, Voc, Jsc, FF и других показателей с исходными и нормализованными единицами и ссылкой на место извлечения.</p></div></div>
+   <div class="panel"><div class="filterbar"><div class="searchbox"><span class="glass">⌕</span><input id="resQ" placeholder="ID результата, публикация, прибор, фрагмент…" oninput="renderResults()"></div><select id="resMetric" onchange="renderResults()"><option value="">Все показатели</option></select><select id="resStatus" onchange="renderResults()"><option value="">Все статусы</option><option value="extracted">Извлечено</option><option value="present_not_extractable">Присутствует, не извлечено</option></select><select id="resOrigin" onchange="renderResults()"><option value="">Все источники</option><option value="primary">Первичный</option><option value="cited">Цитируемый</option></select><button class="btn" onclick="resetFilters('results')">Сбросить</button></div><div class="table-wrap"><table><thead><tr id="resHead"></tr></thead><tbody id="resRows"></tbody></table></div><div class="table-foot" id="resFoot"></div></div>
+  </section>
+
+  <section class="page" id="issues">
+   <div class="page-head"><div><h1>Проверки и замечания</h1><p class="page-desc">Обнаруженные противоречия, неоднозначности, проблемы нормализации и ограничения сопоставимости.</p></div></div>
+   <div class="kpis" id="issueKpis"></div>
+   <div class="panel"><div class="filterbar"><div class="searchbox"><span class="glass">⌕</span><input id="issueQ" placeholder="Описание, ID записи, ID публикации…" oninput="renderIssues()"></div><select id="issueType" onchange="renderIssues()"><option value="">Все типы замечаний</option></select><button class="btn" onclick="resetFilters('issues')">Сбросить</button></div><div class="table-wrap"><table><thead><tr id="issueHead"></tr></thead><tbody id="issueRows"></tbody></table></div><div class="table-foot" id="issueFoot"></div></div>
+  </section>
+
+  <section class="page" id="sources">
+   <div class="page-head"><div><h1>Источники и происхождение значений</h1><p class="page-desc">Сведения о происхождении результата, сохранённые в results.csv: публикация, страница, раздел, таблица, рисунок и фрагмент текста.</p></div></div>
+   <div class="notice"><strong>Прослеживаемость.</strong> Таблица построена по строкам results.csv. Здесь показаны только сведения об источнике, которые уже записаны в CSV: без открытия внешних документов.</div>
+   <div class="panel"><div class="filterbar"><div class="searchbox"><span class="glass">⌕</span><input id="srcQ" placeholder="Фрагмент, страница, таблица, ID результата…" oninput="renderSources()"></div><select id="srcOrigin" onchange="renderSources()"><option value="">Любое происхождение</option><option value="primary">Первичный</option><option value="cited">Цитируемый</option></select><button class="btn" onclick="resetFilters('sources')">Сбросить</button></div><div class="table-wrap"><table><thead><tr id="srcHead"></tr></thead><tbody id="srcRows"></tbody></table></div><div class="table-foot" id="srcFoot"></div></div>
+  </section>
+ </div>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<input id="folderPicker" type="file" webkitdirectory directory multiple hidden aria-label="Выбрать папку проекта">
+<input id="filesPicker" type="file" multiple accept=".csv,text/csv" hidden aria-label="Выбрать CSV-файлы">
+<script>
+let DB = {publications:[], materials:[], devices:[], layers:[], measurements:[], results:[], issues:[]};
+
+// Pagination and navigation state. These values are required by pageShell() and nav().
+const PAGES = {
+ overview: "Обзор",
+ publications: "Научные публикации",
+ materials: "Материалы",
+ devices: "Приборы",
+ layers: "Слои структуры",
+ measurements: "Условия измерений",
+ results: "Результаты",
+ issues: "Проверки и замечания",
+ sources: "Источники и происхождение значений"
+};
+const currentPage = {
+ publications: 1, materials: 1, devices: 1, layers: 1,
+ measurements: 1, results: 1, issues: 1, sources: 1
+};
+const pageSizes = {
+ publications: 20, materials: 20, devices: 20, layers: 20,
+ measurements: 20, results: 20, issues: 20, sources: 20
+};
+const sortState = {};
+const visibleColumns = {};
+const columnWidths = {};
+let renderingTablePage = null;
+let tableFocus = null;
+let relationReturnPage = null;
+let relationReturnScrollY = 0;
+
+const $=id=>document.getElementById(id);
+
+// Local-only loading: the user explicitly selects the project folder. No HTTP requests are made.
+const CSV_FILES = {
+ publications: "publications.csv", materials: "materials.csv", devices: "devices.csv",
+ layers: "layers.csv", measurements: "measurements.csv", results: "results.csv", issues: "issues.csv"
+};
+let selectedLocalFiles = [];
+function parseCSV(text){
+ text=String(text??"").replace(/^\uFEFF/,"");
+ const rows=[];let row=[],field="",quoted=false;
+ for(let i=0;i<text.length;i++){
+  const ch=text[i];
+  if(quoted){
+   if(ch==='"'&&text[i+1]==='"'){field+='"';i++}
+   else if(ch==='"')quoted=false;
+   else field+=ch;
+  }else{
+   if(ch==='"'&&field.length===0)quoted=true;
+   else if(ch===','){row.push(field);field="";}
+   else if(ch==='\n'){row.push(field);rows.push(row);row=[];field="";}
+   else if(ch==='\r'){/* CRLF: newline is handled by LF */}
+   else field+=ch;
+  }
+ }
+ if(field.length||row.length){row.push(field);rows.push(row);}
+ if(!rows.length)return [];
+ const headers=rows.shift().map((h,i)=>String(h??"").replace(/^\uFEFF/,"").trim()||`column_${i+1}`);
+ return rows.filter(r=>r.some(v=>String(v??"").trim()!=="")).map(r=>{
+  const obj={};headers.forEach((h,i)=>obj[h]=(r[i]??"").trim());return obj;
+ });
+}
+const NUMERIC_FIELDS={
+ publications:["year"],materials:["bandgap_value"],devices:["active_area"],
+ layers:["layer_order","layer_thickness"],measurements:["light_intensity","temperature"],
+ results:["metric_value","spread_value","n_devices","time_point","source_page","raw_value","normalized_value"],
+ issues:["source_page"]
+};
+const BOOLEAN_FIELDS={publications:["in_scope"],measurements:["mask_used","certified"]};
+function convertCsvRows(key,rows){
+ const nums=new Set(NUMERIC_FIELDS[key]||[]),bools=new Set(BOOLEAN_FIELDS[key]||[]);
+ return rows.map(row=>{const out={};for(const [k,v0] of Object.entries(row)){
+  const v=String(v0??"").trim();
+  if(v===""){out[k]=null;continue;}
+  if(bools.has(k)){out[k]=/^(true|1|yes|да)$/i.test(v);continue;}
+  // Keep numeric-looking values as strings so the UI preserves the exact CSV representation.
+  // Sorting still compares numeric strings numerically in compareSortValues().
+  out[k]=v;
+ }return out;});
+}
+function setDataStatus(state,message){
+ const el=$("dataStatus");if(!el)return;el.className="statusline "+state;el.title=message;el.innerHTML='<i class="statusdot"></i><span class="status-text">'+esc(message)+'</span>';
+}
+function chooseDataFolder(){ if("webkitdirectory" in document.createElement("input")){ $("folderPicker").value=""; $("folderPicker").click(); } else { toast("Выберите семь CSV-файлов кнопкой выбора отдельных файлов"); chooseDataFiles(); } }
+function chooseDataFiles(){ $("filesPicker").value=""; $("filesPicker").click(); }
+function relativePathOf(file){return String(file.webkitRelativePath||file.name||"").replace(/\\/g,"/").replace(/^\/+/,"");}
+function findLocalFile(path){
+ const wanted=String(path||"").replace(/\\/g,"/").replace(/^\.\//,"").toLowerCase();
+ if(!wanted)return null;
+ return selectedLocalFiles.find(f=>relativePathOf(f).toLowerCase()===wanted)
+  || selectedLocalFiles.find(f=>relativePathOf(f).toLowerCase().endsWith("/"+wanted))
+  || selectedLocalFiles.find(f=>String(f.name).toLowerCase()===wanted.split("/").pop())
+  || null;
+}
+async function readLocalText(file){
+ if(file && typeof file.text==="function")return await file.text();
+ return await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result||""));reader.onerror=()=>reject(reader.error||new Error("Не удалось прочитать "+file.name));reader.readAsText(file,"UTF-8");});
+}
+function showLoadError(message){
+ setDataStatus("error","Ошибка чтения локальных файлов");
+ const box=$("loadWarning");box.style.display="block";
+ box.innerHTML=`<strong>Не удалось прочитать набор данных.</strong><br>${esc(message)}<br><span class="small-note">Убедитесь, что выбранная папка содержит семь CSV-файлов в корне.</span><div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" onclick="chooseDataFolder()">Выбрать папку</button><button class="btn" onclick="chooseDataFiles()">Выбрать CSV-файлы отдельно</button></div>`;
+}
+async function loadLocalDatabase(fileList){
+ const incoming=Array.from(fileList||[]);
+ if(!incoming.length)return;
+ selectedLocalFiles=incoming;
+ setDataStatus("loading","Чтение локальных CSV…");
+ const next={};
+ try{
+  for(const [key,fileName] of Object.entries(CSV_FILES)){
+   const file=findLocalFile(fileName);
+   if(!file)throw new Error(`Не найден файл ${fileName}`);
+   const rows=parseCSV(await readLocalText(file));
+   if(!rows.length)throw new Error(`${fileName} не содержит строк данных`);
+   next[key]=convertCsvRows(key,rows);
+  }
+  DB=next;
+  try{init();}
+  catch(initError){console.error("Interface initialization failed:",initError);showLoadError("CSV прочитаны, но интерфейс не удалось подготовить: "+(initError.message||initError));return;}
+  const total=Object.values(DB).reduce((n,a)=>n+a.length,0);
+  const rootName=(relativePathOf(incoming[0]).split("/")[0]||"выбранная папка");
+  setDataStatus("","Локальные CSV загружены · "+total.toLocaleString("ru-RU")+" записей");
+  $("loadWarning").style.display="none";
+  toast("Данные прочитаны непосредственно с диска · "+rootName);
+ }catch(error){console.error("Local CSV loading failed:",error);showLoadError(error.message||String(error));}
+}
+$("folderPicker").addEventListener("change",e=>loadLocalDatabase(e.target.files));
+$("filesPicker").addEventListener("change",e=>loadLocalDatabase(e.target.files));
+
+
+const blank=v=>v===null||v===undefined||String(v).trim()==="";
+const str=v=>blank(v)?"—":String(v);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=v=>blank(v)?"—":(typeof v==="number"?v.toLocaleString("ru-RU",{maximumFractionDigits:4}):esc(v));
+const byPub=id=>DB.publications.find(x=>x.publication_id===id);
+const pubTitle=id=>byPub(id)?.title||id||"—";
+const matFor=(pub,id)=>DB.materials.find(x=>x.publication_id===pub&&x.material_id===id);
+const deviceFor=(pub,id)=>DB.devices.find(x=>x.publication_id===pub&&x.device_id===id);
+const layerFor=(pub,id)=>DB.layers.find(x=>x.publication_id===pub&&x.layer_id===id);
+const measurementFor=(pub,id)=>DB.measurements.find(x=>x.publication_id===pub&&x.measurement_id===id);
+const resultFor=(pub,id)=>DB.results.find(x=>x.publication_id===pub&&x.result_id===id);
+const issueFor=(pub,id)=>DB.issues.find(x=>x.publication_id===pub&&x.issue_id===id);
+const norm=v=>String(v??"").toLowerCase();
+const contains=(row,q)=>!q||Object.values(row).some(v=>norm(v).includes(norm(q)));
+function pill(text,kind="neutral"){return `<span class="pill ${kind}">${esc(text)}</span>`}
+const RELATION_TARGETS = {
+ publication: {page:"publications", field:"publication_id", label:"публикацию"},
+ material: {page:"materials", field:"material_id", label:"материал"},
+ device: {page:"devices", field:"device_id", label:"прибор"},
+ layer: {page:"layers", field:"layer_id", label:"слой"},
+ measurement: {page:"measurements", field:"measurement_id", label:"измерение"},
+ result: {page:"results", field:"result_id", label:"результат"},
+ issue: {page:"issues", field:"issue_id", label:"замечание"},
+ source: {page:"sources", field:"result_id", label:"происхождение результата"}
+};
+function tableLink(page,filters,label){
+ const text=label??"Открыть таблицу";
+ // A record must not link to the table that is already displaying that record.
+ if(renderingTablePage===page)return `<span class="no-wrap">${esc(text)}</span>`;
+ const params=new URLSearchParams();
+ Object.entries(filters||{}).forEach(([key,value])=>{if(!blank(value))params.set(key,String(value));});
+ const href=`#/${page}?${params.toString()}`;
+ return `<a class="textlink" href="${esc(href)}" onclick="rememberRelationReturn()">${esc(text)} ↗</a>`;
+}
+function relationLink(type,pub,id,label){
+ if(blank(id))return '<span class="secondary-cell">—</span>';
+ const target=RELATION_TARGETS[type];if(!target)return esc(label??id);
+ const filters=type==="publication"?{publication_id:id}:{publication_id:pub,[target.field]:id};
+ return tableLink(target.page,filters,label??id);
+}
+function publicationLink(id,label){return relationLink("publication",id,id,label??id)}
+function splitRefs(value){return String(value??"").split(/[;,]/).map(s=>s.trim()).filter(Boolean)}
+function multiLinks(type,pub,value){const ids=splitRefs(value);return ids.length?`<span class="relation-list">${ids.map(id=>relationLink(type,pub,id,id)).join("")}</span>`:'<span class="secondary-cell">—</span>'}
+function sourceMeta(r){let a=[];if(!blank(r.source_page))a.push("с. "+r.source_page);if(!blank(r.source_table))a.push(r.source_table);if(!blank(r.source_figure))a.push(r.source_figure);return a.join(" · ")||"Источник не указан"}
+function sourceButton(r){return tableLink("sources",{publication_id:r.publication_id,result_id:r.result_id},sourceMeta(r))}
+function setOptions(id,values,label){const el=$(id);if(!el)return;const first=el.options[0].outerHTML;el.innerHTML=first+values.filter(v=>!blank(v)).sort((a,b)=>String(a).localeCompare(String(b),"ru")).map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join("")}
+const TABLE_RENDERERS = {
+ publications:renderPublications, materials:renderMaterials, devices:renderDevices,
+ layers:renderLayers, measurements:renderMeasurements, results:renderResults,
+ issues:renderIssues, sources:renderSources
+};
+function nav(page,preserveFocus=false){
+ if(!preserveFocus){
+  tableFocus=null;
+  const notice=$("relationNotice");if(notice)notice.style.display="none";
+  if(location.hash.startsWith("#/"))location.hash="";
+  if(TABLE_RENDERERS[page]&&DB.publications.length){currentPage[page]=1;TABLE_RENDERERS[page]();}
+ }
+ document.querySelectorAll(".page").forEach(x=>x.classList.toggle("active",x.id===page));
+ document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x.dataset.page===page));
+ // Recalculate table width only after the target page becomes visible. Hidden
+ // pages report clientWidth=0, which previously left short tables narrow.
+ requestAnimationFrame(()=>document.querySelectorAll(`#${page} .table-wrap table`).forEach(table=>{updateTableWidth(table);applyPinnedColumns(table,table.dataset.pageKey);}));
+ const crumb=$("crumb");if(crumb)crumb.textContent=PAGES[page]||page;window.scrollTo(0,0);
+}
+function toggleSidebar(){
+ const app=document.querySelector(".app");if(!app)return;
+ const collapsed=app.classList.toggle("sidebar-collapsed");
+ const button=document.querySelector(".sidebar-toggle");
+ const label=collapsed?"Развернуть меню":"Свернуть меню";
+ if(button){button.title=label;button.setAttribute("aria-label",label);}
+ try{localStorage.setItem("solarSidebarCollapsed",collapsed?"1":"0");}catch(_){/* storage may be unavailable for file:// pages */}
+}
+function initSidebar(){
+ try{if(localStorage.getItem("solarSidebarCollapsed")==="1"){const app=document.querySelector(".app");if(app)app.classList.add("sidebar-collapsed");const button=document.querySelector(".sidebar-toggle");if(button){button.title="Развернуть меню";button.setAttribute("aria-label","Развернуть меню");}}}catch(_){/* optional preference */}
+}
+initSidebar();
+document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>nav(b.dataset.page)));
+function matchesTableFocus(page,row){
+ if(!tableFocus||tableFocus.page!==page)return true;
+ return Object.entries(tableFocus.filters).every(([field,value])=>{
+  if(page==="measurements"&&field==="device_id")return splitRefs(row[field]).includes(value);
+  return String(row[field]??"")===String(value);
+ });
+}
+function clearPageInputs(page){
+ const ids={publications:["pubQ","pubYear","pubScope"],materials:["matQ","matClass"],devices:["devQ","devArch","devRole"],layers:["layerQ","layerFunction"],measurements:["measQ","measType","measCert"],results:["resQ","resMetric","resStatus","resOrigin"],issues:["issueQ","issueType"],sources:["srcQ","srcOrigin"]};
+ (ids[page]||[]).forEach(id=>{if($(id))$(id).value="";});
+}
+function renderPage(page){if(TABLE_RENDERERS[page])TABLE_RENDERERS[page]();}
+function applyHashRoute(){
+ if(!location.hash.startsWith("#/"))return;
+ const [pagePart,queryPart=""]=location.hash.slice(2).split("?");
+ if(!TABLE_RENDERERS[pagePart])return;
+ const params=new URLSearchParams(queryPart),filters={};
+ const allowed=new Set(["publication_id","material_id","device_id","layer_id","measurement_id","result_id","issue_id"]);
+ for(const [key,value] of params.entries())if(allowed.has(key)&&value)filters[key]=value;
+ if(!Object.keys(filters).length)return;
+ tableFocus={page:pagePart,filters};currentPage[pagePart]=1;clearPageInputs(pagePart);
+ nav(pagePart,true);
+ const summary=Object.entries(filters).map(([key,value])=>`${key}: ${value}`).join(" · ");
+ $("relationNoticeText").innerHTML=`<strong>Связанная таблица:</strong> ${esc(PAGES[pagePart])} · фильтр ${esc(summary)}`;
+ $("relationNotice").style.display="flex";
+ renderPage(pagePart);
+}
+function rememberRelationReturn(){
+ relationReturnPage=document.querySelector(".page.active")?.id||null;
+ relationReturnScrollY=window.scrollY||0;
+}
+function returnToPreviousTable(){
+ const page=relationReturnPage;
+ if(!page){clearRelationFocus();return;}
+ tableFocus=null;
+ $("relationNotice").style.display="none";
+ if(location.hash.startsWith("#/"))history.replaceState(null,"",location.pathname+location.search);
+ nav(page);
+ requestAnimationFrame(()=>window.scrollTo(0,relationReturnScrollY));
+ relationReturnPage=null;
+}
+function clearRelationFocus(){
+ const page=tableFocus?.page;tableFocus=null;
+ $("relationNotice").style.display="none";
+ if(location.hash.startsWith("#/"))history.replaceState(null,"",location.pathname+location.search);
+ if(page){currentPage[page]=1;renderPage(page);}
+}
+window.addEventListener("hashchange",applyHashRoute);
+const SOURCE_COLUMNS = ["result_id","publication_id","source_page","source_section","source_table","source_figure","source_fragment","result_origin","cited_publication_id","extraction_status","duplicate_of","note"];
+function csvColumns(key){
+ // Headers are derived after the selected CSV files have been parsed, not at script startup.
+ return key==="sources" ? SOURCE_COLUMNS : Object.keys(DB[key]?.[0]||{});
+}
+const FIELD_LABELS = {
+ publication_id:"Публикация ID", title:"Название статьи", year:"Год", DOI:"DOI", authors:"Авторы", in_scope:"В корпусе", exclusion_reason:"Причина исключения",
+ material_id:"ID материала", material_name_raw:"Название материала (исходное)", formula_normalized:"Нормализованная формула", material_class:"Класс материала", dimensionality:"Размерность", additives:"Добавки", bandgap_value:"Ширина запрещённой зоны", bandgap_unit:"Единица Eg", bandgap_method:"Метод Eg", note:"Примечание",
+ device_id:"ID прибора", absorber_material_id:"ID материала поглотителя", device_label:"Обозначение прибора", device_role:"Роль прибора", device_type:"Тип прибора", architecture:"Архитектура", substrate_type:"Тип подложки", active_area:"Активная площадь", area_unit:"Единица площади", area_definition:"Определение площади", encapsulation:"Инкапсуляция",
+ layer_id:"ID слоя", layer_order:"Порядок слоя", layer_function:"Функция слоя", layer_material:"Материал слоя", layer_thickness:"Толщина слоя", thickness_unit:"Единица толщины", deposition_method:"Метод нанесения", annealing_temperature:"Температура отжига", annealing_time:"Время отжига", atmosphere:"Атмосфера",
+ measurement_id:"ID измерения", measurement_type:"Тип измерения", spectrum:"Спектр", light_intensity:"Интенсивность света", intensity_unit:"Единица интенсивности", scan_direction:"Направление развёртки", scan_rate:"Скорость развёртки", mask_used:"Использована маска", certified:"Сертифицировано", certification_lab:"Лаборатория сертификации", temperature:"Температура", stability_protocol:"Протокол стабильности", stress_conditions:"Условия воздействия",
+ result_id:"ID результата", metric_name:"Показатель", metric_value:"Исходное значение показателя", metric_unit:"Единица показателя", aggregation:"Тип агрегации", spread_value:"Разброс", n_devices:"Количество приборов", time_point:"Временная точка", time_unit:"Единица времени", raw_value:"Исходное значение", raw_unit:"Исходная единица", normalized_value:"Нормализованное значение", normalized_unit:"Нормализованная единица", result_origin:"Происхождение результата", cited_publication_id:"ID цитируемой публикации", source_page:"Страница источника", source_section:"Раздел источника", source_table:"Таблица источника", source_figure:"Рисунок источника", source_fragment:"Фрагмент источника", extraction_status:"Статус извлечения", duplicate_of:"Дубликат записи", 
+ issue_id:"ID замечания", record_ids:"ID связанных записей", check_name:"Название проверки", description:"Описание замечания"
+};
+
+function valueForSort(row,field,key){
+ if(field==="__result_count")return DB.results.filter(x=>x.publication_id===row.publication_id).length;
+ if(field==="__layer_count")return DB.layers.filter(x=>x.publication_id===row.publication_id&&x.device_id===row.device_id).length;
+ return row[field];
+}
+function compareSortValues(a,b){
+ if(blank(a))return blank(b)?0:1;
+ if(blank(b))return -1;
+ if(typeof a==="boolean"||typeof b==="boolean")return Number(Boolean(a))-Number(Boolean(b));
+ const na=Number(a),nb=Number(b);
+ if(String(a).trim()!==""&&String(b).trim()!==""&&Number.isFinite(na)&&Number.isFinite(nb))return na-nb;
+ return String(a).localeCompare(String(b),"ru",{numeric:true,sensitivity:"base"});
+}
+function toggleSort(key,field){
+ if(!field)return;
+ const old=sortState[key];
+ // Three states: ascending -> descending -> original CSV order.
+ if(old&&old.field===field&&old.dir===-1){delete sortState[key];}
+ else if(old&&old.field===field&&old.dir===1){sortState[key]={field,dir:-1};}
+ else{sortState[key]={field,dir:1};}
+ currentPage[key]=1;
+ renderPage(key);
+}
+function setPageSize(key,value){
+ const size=Number(value);
+ const allowedSizes=key==="results"?[10,20,50,100]:[10,20,50,100,250];
+ if(!allowedSizes.includes(size))return;
+ pageSizes[key]=size;currentPage[key]=1;renderPage(key);
+}
+const COLUMN_GROUPS = {
+ publications:[
+  {id:"core",label:"Основное",fields:["publication_id","title","year","DOI","authors","in_scope"]},
+  {id:"review",label:"Статус и примечания",fields:["exclusion_reason"]}
+ ],
+ materials:[
+  {id:"core",label:"Основное",fields:["publication_id","material_id","material_name_raw","formula_normalized","material_class"]},
+  {id:"properties",label:"Свойства материала",fields:["dimensionality","additives","bandgap_value","bandgap_unit","bandgap_method"]},
+  {id:"notes",label:"Примечания",fields:["note"]}
+ ],
+ devices:[
+  {id:"core",label:"Идентификация прибора",fields:["publication_id","device_id","absorber_material_id","device_label","device_role"]},
+  {id:"architecture",label:"Архитектура и конструкция",fields:["device_type","architecture","substrate_type"]},
+  {id:"area",label:"Площадь и защита",fields:["active_area","area_unit","area_definition","encapsulation"]},
+  {id:"notes",label:"Примечания",fields:["note"]}
+ ],
+ layers:[
+  {id:"core",label:"Структура слоя",fields:["publication_id","layer_id","device_id","layer_order","layer_function","layer_material"]},
+  {id:"process",label:"Толщина и технология",fields:["layer_thickness","thickness_unit","deposition_method","annealing_temperature","annealing_time","atmosphere"]},
+  {id:"notes",label:"Примечания",fields:["note"]}
+ ],
+ measurements:[
+  {id:"core",label:"Основное",fields:["publication_id","measurement_id","device_id","measurement_type"]},
+  {id:"measurement",label:"Параметры измерения",fields:["spectrum","light_intensity","intensity_unit","scan_direction","scan_rate"]},
+  {id:"conditions",label:"Условия и сертификация",fields:["mask_used","certified","certification_lab","temperature","stability_protocol","stress_conditions"]},
+  {id:"notes",label:"Примечания",fields:["note"]}
+ ],
+ results:[
+  {id:"core",label:"Основные показатели",fields:["publication_id","result_id","device_id","measurement_id","material_id","metric_name","normalized_value","normalized_unit"]},
+  {id:"raw",label:"Исходные и статистические значения",fields:["metric_value","metric_unit","aggregation","spread_value","n_devices","time_point","time_unit","raw_value","raw_unit"]},
+  {id:"provenance",label:"Происхождение и проверка",fields:["result_origin","cited_publication_id","source_page","source_section","source_table","source_figure","source_fragment","extraction_status","duplicate_of"]},
+  {id:"notes",label:"Примечания",fields:["note"]}
+ ],
+ issues:[
+  {id:"core",label:"Замечание",fields:["publication_id","issue_id","record_ids","check_name","description"]},
+  {id:"source",label:"Источник замечания",fields:["source_page","source_fragment"]}
+ ],
+ sources:[
+  {id:"core",label:"Идентификация и место источника",fields:["result_id","publication_id","source_page","source_fragment"]},
+  {id:"provenance",label:"Подробности происхождения",fields:["source_section","source_table","source_figure","result_origin","cited_publication_id"]},
+  {id:"status",label:"Статус и примечания",fields:["extraction_status","duplicate_of","note"]}
+ ]
+};
+const COLUMN_DEFAULT_GROUPS = {publications:["core"],materials:["core"],devices:["core"],layers:["core"],measurements:["core"],results:["core"],issues:["core"],sources:["core"]};
+function groupDefinitions(key,fields){
+ const defs=(COLUMN_GROUPS[key]||[]).map(g=>({...g,fields:g.fields.filter(f=>fields.includes(f))})).filter(g=>g.fields.length);
+ const known=new Set(defs.flatMap(g=>g.fields));
+ const extra=fields.filter(f=>!known.has(f));
+ if(extra.length)defs.push({id:"other",label:"Дополнительные поля",fields:extra});
+ return defs;
+}
+function defaultVisibleFields(key,fields){
+ // Every CSV column is visible on first load; users can customize visibility afterward.
+ return new Set(fields);
+}
+function getVisibleFields(key,allFields){
+ if(!visibleColumns[key])visibleColumns[key]=defaultVisibleFields(key,allFields);
+ // Keep newly introduced CSV columns accessible even if the CSV schema changes.
+ for(const field of allFields)if(![...groupDefinitions(key,allFields)].some(g=>g.fields.includes(field)))visibleColumns[key].add(field);
+ const selected=allFields.filter(f=>visibleColumns[key].has(f));
+ return selected;
+}
+function updateColumnVisibility(key,field,checked){
+ if(!visibleColumns[key])visibleColumns[key]=defaultVisibleFields(key,csvColumns(key));
+ if(checked)visibleColumns[key].add(field);else visibleColumns[key].delete(field);
+ renderPage(key);
+}
+function toggleColumnGroup(key,groupId,checked){
+ const defs=groupDefinitions(key,csvColumns(key));
+ const group=defs.find(g=>g.id===groupId);if(!group)return;
+ if(!visibleColumns[key])visibleColumns[key]=defaultVisibleFields(key,csvColumns(key));
+ group.fields.forEach(field=>checked?visibleColumns[key].add(field):visibleColumns[key].delete(field));
+ renderPage(key);
+}
+function setColumnPreset(key,showAll){
+ const fields=csvColumns(key);
+ visibleColumns[key]=showAll?new Set(fields):defaultVisibleFields(key,fields);
+ renderPage(key);
+}
+function ensureColumnTools(key,allFields,visibleFields){
+ const table=$(`${key==='publications'?'pub':key==='materials'?'mat':key==='devices'?'dev':key==='layers'?'layer':key==='measurements'?'meas':key==='results'?'res':key==='issues'?'issue':'src'}Rows`).closest('table');
+ const panel=table.closest('.panel');
+ let toolbar=panel.querySelector('.column-toolbar');
+ if(!toolbar){toolbar=document.createElement('div');toolbar.className='column-toolbar';const filterbar=panel.querySelector('.filterbar');panel.insertBefore(toolbar,filterbar||panel.firstChild);}
+ const previousConfigOpen=!!toolbar.querySelector('.column-config')?.open;
+ const previousOpenGroups=new Set([...toolbar.querySelectorAll('.column-group[open]')].map(el=>el.dataset.groupId));
+ const defs=groupDefinitions(key,allFields),visibleSet=new Set(visibleFields);
+ const selectedCount=visibleFields.length,total=allFields.length;
+ const groupsHtml=defs.map(group=>{
+  const count=group.fields.filter(f=>visibleSet.has(f)).length;
+  const checked=count===group.fields.length?'checked':'';
+  const indeterminate=count>0&&count<group.fields.length?'data-indeterminate="true"':'';
+  const open=previousOpenGroups.has(group.id)?'open':'';
+  const fieldsHtml=group.fields.map(field=>`<div class="column-field-row"><label class="column-field-option"><input type="checkbox" data-column-field="${esc(field)}" ${visibleSet.has(field)?'checked':''}><span>${esc(FIELD_LABELS[field]||field)}</span></label><label class="column-pin-option" title="Закрепить этот столбец"><input type="checkbox" data-column-pin="${esc(field)}" ${(userPinnedFields[key]||[]).includes(field)?'checked':''}><span>Закрепить</span></label></div>`).join('');
+  return `<details class="column-group" data-group-id="${esc(group.id)}" ${open}><summary><label class="column-group-option" onclick="event.stopPropagation()"><input type="checkbox" data-column-group="${esc(group.id)}" ${checked} ${indeterminate}><span>${esc(group.label)}</span></label><span class="column-count">${count}/${group.fields.length}</span></summary><div class="column-group-fields">${fieldsHtml}</div></details>`;
+ }).join('');
+ toolbar.innerHTML=`<span class="column-toolbar-label">Столбцы: ${selectedCount} из ${total}</span><button class="btn" type="button" data-column-preset="all">Показать все</button><details class="column-config" ${previousConfigOpen?'open':''}><summary>Настроить столбцы</summary><div class="column-config-menu"><p class="column-hint">Группы можно раскрывать и скрывать целиком. Внутри каждой группы можно включать отдельные поля. Все данные CSV сохраняются — здесь меняется только отображение.</p><div class="column-config-actions"><button class="btn" type="button" data-column-preset="all">Показать все столбцы</button><button class="btn" type="button" data-clear-pins>Снять все закрепления</button></div>${groupsHtml}</div></details>`;
+ toolbar.querySelectorAll('[data-column-preset]').forEach(btn=>btn.addEventListener('click',()=>setColumnPreset(key,btn.dataset.columnPreset==='all')));
+ toolbar.querySelectorAll('[data-column-field]').forEach(input=>input.addEventListener('change',()=>updateColumnVisibility(key,input.dataset.columnField,input.checked)));
+ toolbar.querySelectorAll('[data-column-pin]').forEach(input=>input.addEventListener('change',()=>setPinnedField(key,input.dataset.columnPin,input.checked)));
+ toolbar.querySelector('[data-clear-pins]')?.addEventListener('click',()=>clearPinnedFields(key));
+ toolbar.querySelectorAll('[data-column-group]').forEach(input=>{
+  if(input.dataset.indeterminate)input.indeterminate=true;
+  input.addEventListener('change',()=>toggleColumnGroup(key,input.dataset.columnGroup,input.checked));
+ });
+}
+function defaultWidth(field){
+ if(/^(publication_id|.*_id|DOI|year|in_scope|certified|mask_used)$/.test(field))return 112;
+ if(/(title|name_raw|description|fragment|reason|note|authors|protocol|conditions|definition|substrate|architecture|encapsulation)/i.test(field))return 230;
+ if(/(metric|normalized|raw|bandgap|thickness|temperature|intensity|area|value|unit|spread|time)/i.test(field))return 150;
+ return 135;
+}
+function ensureColumnGroup(table,key,fields){
+ // Reconcile the colgroup on every render. Safari can otherwise retain stale or
+ // implicit column sizing after a visibility change and squeeze many columns together.
+ let group=table.querySelector('colgroup');
+ const current=[...(group?.children||[])].map(c=>c.dataset.field);
+ if(!group||current.join('|')!==fields.join('|')){
+  const next=document.createElement('colgroup');
+  fields.forEach(field=>{
+   const col=document.createElement('col');col.dataset.field=field;
+   col.style.width=(columnWidths[key]?.[field]||defaultWidth(field))+'px';
+   next.appendChild(col);
+  });
+  if(group)group.replaceWith(next);else table.insertBefore(next,table.firstChild);
+  group=next;
+ }else{
+  [...group.children].forEach((col,index)=>{
+   const field=fields[index];
+   if(field)col.style.width=(columnWidths[key]?.[field]||parseFloat(col.style.width)||defaultWidth(field))+'px';
+  });
+ }
+ table.style.tableLayout='fixed';
+ return group;
+}
+function updateTableWidth(table){
+ const cols=[...table.querySelectorAll('colgroup col')];
+ const sum=cols.reduce((n,c)=>n+(parseFloat(c.style.width)||defaultWidth(c.dataset.field)),0);
+ const wrapper=table.parentElement;
+ // Explicit pixel width is more reliable than max-content + table-layout:fixed,
+ // particularly in Safari when all CSV fields are visible on first load.
+ table.style.width=Math.max(sum,wrapper?.clientWidth||0)+'px';
+ table.style.minWidth=Math.max(sum,wrapper?.clientWidth||0)+'px';
+}
+const PINNED_FIELDS = {
+ publications:[],
+ materials:["publication_id","material_id","material_name_raw"],
+ devices:["publication_id","device_id","absorber_material_id"],
+ layers:["publication_id","layer_id","device_id"],
+ measurements:["publication_id","measurement_id","device_id"],
+ results:["publication_id","result_id","device_id","measurement_id","material_id"],
+ issues:[],
+ sources:["result_id","publication_id","source_page"]
+};
+// User-adjustable pinned fields. Start from table defaults, but keep the
+// publication and issues tables fully unpinned.
+const userPinnedFields = Object.fromEntries(Object.entries(PINNED_FIELDS).map(([key,fields])=>[key,[...fields]]));
+function setPinnedField(key,field,checked){
+ const fields=userPinnedFields[key]||(userPinnedFields[key]=[]);
+ const index=fields.indexOf(field);
+ if(checked&&index<0)fields.push(field);
+ if(!checked&&index>=0)fields.splice(index,1);
+ renderPage(key);
+}
+function clearPinnedFields(key){userPinnedFields[key]=[];renderPage(key);}
+function applyPinnedColumns(table,key=table?.dataset.pageKey){
+ if(!table)return;
+ const headers=[...table.querySelectorAll('thead th')],rows=[...table.querySelectorAll('tbody tr')];
+ headers.forEach(th=>{th.classList.remove('pinned-column','pinned-last');th.style.left='';});
+ rows.forEach(row=>[...row.children].forEach(td=>{td.classList.remove('pinned-column','pinned-last');td.style.left='';}));
+ const configured=userPinnedFields[key]||[];
+ // Read final rendered widths from the colgroup after the browser has distributed
+ // any extra table width. This prevents cumulative sticky-offset drift in Safari.
+ const colWidths=new Map([...table.querySelectorAll('colgroup col')].map(col=>{
+  const measured=col.getBoundingClientRect().width;
+  return [col.dataset.field, measured>0?measured:(parseFloat(col.style.width)||defaultWidth(col.dataset.field))];
+ }));
+ const visiblePinned=headers.filter(th=>configured.includes(th.dataset.field));
+ let left=0;
+ visiblePinned.forEach((th,pinnedIndex)=>{
+  const field=th.dataset.field;
+  const width=colWidths.get(field)||defaultWidth(field);
+  const offset=Math.round(left*100)/100;
+  th.classList.add('pinned-column');
+  if(pinnedIndex===visiblePinned.length-1)th.classList.add('pinned-last');
+  th.style.left=offset+'px';
+  rows.forEach(row=>{
+   const td=[...row.children].find(cell=>cell.dataset.field===field);
+   if(!td)return;
+   td.classList.add('pinned-column');
+   if(pinnedIndex===visiblePinned.length-1)td.classList.add('pinned-last');
+   td.style.left=offset+'px';
+  });
+  left+=width;
+ });
+}
+function attachColumnResizers(table,key,fields){
+ const group=ensureColumnGroup(table,key,fields),cols=[...group.children];
+ table.querySelectorAll('thead th').forEach((th,index)=>{
+  const grip=document.createElement('span');grip.className='col-resizer';grip.title='Перетащите, чтобы изменить ширину столбца';grip.setAttribute('aria-label','Изменить ширину столбца');
+  grip.addEventListener('pointerdown',event=>{
+   event.preventDefault();event.stopPropagation();
+   const col=cols[index],field=fields[index],startX=event.clientX,startWidth=parseFloat(col.style.width)||defaultWidth(field);
+   grip.classList.add('active');document.body.classList.add('col-resizing');
+   const onMove=moveEvent=>{const next=Math.max(82,Math.min(520,startWidth+moveEvent.clientX-startX));col.style.width=next+'px';columnWidths[key]={...(columnWidths[key]||{}),[field]:next};updateTableWidth(table);applyPinnedColumns(table);};
+   const onUp=()=>{document.removeEventListener('pointermove',onMove);document.removeEventListener('pointerup',onUp);grip.classList.remove('active');document.body.classList.remove('col-resizing');};
+   document.addEventListener('pointermove',onMove);document.addEventListener('pointerup',onUp,{once:true});
+  });
+  th.appendChild(grip);
+ });
+ updateTableWidth(table);
+}
+function applyCellTooltips(table){
+ table.querySelectorAll("tbody td").forEach(td=>{
+  const full=String(td.dataset.fullValue??td.innerText??td.textContent??"").replace(/\s+/g," ").trim();
+  if(full&&full!=="—")td.title=full;
+ });
+ table.querySelectorAll("thead th").forEach(th=>{
+  const label=th.dataset.field||th.textContent.trim();
+  if(label)th.title=label+" · нажмите для сортировки; потяните правую границу для изменения ширины";
+ });
+}
+const RELATION_FIELDS = {
+ publications:{},
+ materials:{publication_id:"publication"},
+ devices:{publication_id:"publication",absorber_material_id:"material"},
+ layers:{publication_id:"publication",device_id:"device"},
+ measurements:{publication_id:"publication",device_id:"device_list"},
+ results:{publication_id:"publication",device_id:"device",measurement_id:"measurement",material_id:"material",cited_publication_id:"publication",duplicate_of:"result"},
+ issues:{publication_id:"publication",record_ids:"result_list"},
+ sources:{publication_id:"publication",result_id:"result",cited_publication_id:"publication",duplicate_of:"result"}
+};
+function relationCell(page,row,field,value){
+ const relation=(RELATION_FIELDS[page]||{})[field];
+ if(!relation||blank(value))return null;
+ if(relation==="publication")return relationLink("publication",value,value,value);
+ if(relation==="device_list")return multiLinks("device",row.publication_id,value);
+ if(relation==="result_list")return multiLinks("result",row.publication_id,value);
+ return relationLink(relation,row.publication_id,value,value);
+}
+function csvCellHtml(page,row,field){
+ const value=row[field];
+ const linked=relationCell(page,row,field,value);
+ let content;
+ if(linked!==null)content=linked;
+ else if(blank(value))content='<span class="null-value">—</span>';
+ else if(typeof value==="boolean")content=esc(value?"true":"false");
+ else content=esc(String(value));
+ const full=blank(value)?"—":String(value);
+ return `<td data-field="${esc(field)}" data-full-value="${esc(full)}"><span class="cell-clip">${content}</span></td>`;
+}
+function csvRowHtml(page,row,fields){return `<tr>${fields.map(field=>csvCellHtml(page,row,field)).join("")}</tr>`}
+function isCompactColumn(rows,field){
+ const values=rows.map(row=>String(row?.[field]??"").trim()).filter(Boolean);
+ if(!values.length)return false;
+ // Center fields whose complete dataset consists of compact tokens: dates, numbers,
+ // booleans, IDs, short codes and other short single-token values.
+ return values.every(value=>value.length<=14&&!/\s/.test(value));
+}
+function fieldHeaderHtml(field){const label=FIELD_LABELS[field]||field;return `<th class="sortable" data-field="${esc(field)}" aria-sort="none"><span class="header-clip">${esc(label)}</span><span class="sort-indicator">↕</span></th>`}
+function pageShell(rows,key,tbodyId,footId,renderRow){
+ const size=pageSizes[key]||20;
+ const sort=sortState[key];
+ let ordered=rows.slice();
+ if(sort)ordered.sort((a,b)=>compareSortValues(valueForSort(a,sort.field,key),valueForSort(b,sort.field,key))*sort.dir);
+ let page=currentPage[key]||1;
+ const pages=Math.max(1,Math.ceil(ordered.length/size));
+ if(page>pages)page=currentPage[key]=pages;
+ const start=(page-1)*size,slice=ordered.slice(start,start+size);
+ const allFields=csvColumns(key),fields=getVisibleFields(key,allFields);
+ const tbody=$(tbodyId),table=tbody.closest('table');
+ if(table)table.dataset.pageKey=key;
+ ensureColumnTools(key,allFields,fields);
+ if(table){
+  const head=table.querySelector('thead tr');
+  if(head){
+   head.innerHTML=fields.map(field=>fieldHeaderHtml(field)).join('');
+   const compactSource=key==='sources'?DB.results:(DB[key]||rows);
+   const compactFields=new Set(fields.filter(field=>isCompactColumn(compactSource,field)));
+   head.querySelectorAll('th').forEach(th=>{
+    if(compactFields.has(th.dataset.field))th.classList.add('compact-column');
+    const field=th.dataset.field,active=sort&&sort.field===field;
+    th.setAttribute('aria-sort',active?(sort.dir===1?'ascending':'descending'):'none');
+    th.querySelector('.sort-indicator').textContent=active?(sort.dir===1?'↑':'↓'):'↕';
+    th.onclick=event=>{if(event.target.closest('.col-resizer'))return;toggleSort(key,field);};
+   });
+  }
+ }
+ renderingTablePage=key;
+ try{
+  tbody.innerHTML=slice.length?slice.map(row=>{
+   if(key==='sources'&&renderRow)return renderRow(row);
+   return csvRowHtml(key,row,fields);
+  }).join(''):`<tr><td colspan="${Math.max(fields.length,1)}" class="empty">Нет записей, соответствующих выбранным условиям.</td></tr>`;
+ }finally{renderingTablePage=null;}
+ if(table){
+  const compactSource=key==='sources'?DB.results:(DB[key]||rows);
+  const compactFields=new Set(fields.filter(field=>isCompactColumn(compactSource,field)));
+  tbody.querySelectorAll('tr').forEach(tr=>tr.querySelectorAll('td[data-field]').forEach(td=>{if(compactFields.has(td.dataset.field))td.classList.add('compact-column');}));
+  attachColumnResizers(table,key,fields);applyCellTooltips(table);applyPinnedColumns(table,key);
+ }
+ const from=ordered.length?start+1:0,to=Math.min(start+size,ordered.length);
+ const rangeText=`Показано ${from}–${to} из ${ordered.length.toLocaleString('ru-RU')} записей`;
+ $(footId).innerHTML=`<div class="pager"><button aria-label="Предыдущая страница" ${page<=1?'disabled':''} onclick="changePage('${key}',-1)">←</button><span>Страница ${page} / ${pages}</span><button aria-label="Следующая страница" ${page>=pages?'disabled':''} onclick="changePage('${key}',1)">→</button></div><div class="page-controls"><span class="page-range">${rangeText}</span><label class="page-size">Строк на странице <select aria-label="Число строк на странице" onchange="setPageSize('${key}',this.value)">${[10,20,50,100,250].map(n=>`<option value="${n}" ${size===n?'selected':''}>${n}</option>`).join('')}</select></label></div>`;
+}
+
+function changePage(key,delta){currentPage[key]=Math.max(1,(currentPage[key]||1)+delta);renderPage(key)}
+function kpi(label,value,note,symbol){const glyph=String(symbol);const iconMap={"▤":"<path d=\"M6 3.5h9l4 4V21H6z\"/><path d=\"M15 3.5V8h4M9 12h7M9 16h7\"/>","▱":"<rect x=\"3\" y=\"4\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M8 21h8M12 17v4\"/>","▥":"<path d=\"M4 19V5M4 19h17\"/><rect x=\"7\" y=\"11\" width=\"3\" height=\"6\"/><rect x=\"12\" y=\"8\" width=\"3\" height=\"9\"/><rect x=\"17\" y=\"4\" width=\"3\" height=\"13\"/>","⚑":"<path d=\"M5 21V4m0 1c6-4 8 4 14 0v10c-6 4-8-4-14 0\"/>"};const mark=iconMap[glyph]?`<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">${iconMap[glyph]}</svg>`:esc(glyph);return `<div class=\"kpi\"><div class=\"kpi-top\">${esc(label)}<span class=\"kpi-symbol\">${mark}</span></div><div class=\"kpi-value\">${Number(value).toLocaleString("ru-RU")}</div><div class=\"kpi-note\">${esc(note)}</div></div>`}
+function initDashboard(){
+ const inScope=DB.publications.filter(x=>x.in_scope===true||String(x.in_scope).toLowerCase()==="true").length;
+ $("kpiGrid").innerHTML=kpi("Публикации в корпусе",inScope,`${DB.publications.length-inScope} исключено из области`, "▤")+kpi("Приборы",DB.devices.length,"Записи устройств из devices.csv","▱")+kpi("Результаты",DB.results.length,"Измеренные и приведённые значения","▥")+kpi("Замечания",DB.issues.length,"Записи контроля качества","⚑");
+ const classCounts={};DB.materials.forEach(x=>classCounts[x.material_class]=(classCounts[x.material_class]||0)+1);
+ const max=Math.max(...Object.values(classCounts),1);
+ $("materialChart").innerHTML=Object.entries(classCounts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="chart-row"><span>${esc(k)}</span><div class="track"><span style="width:${v/max*100}%"></span></div><span class="chart-count">${v}</span></div>`).join("");
+ $("scopeSummary").innerHTML=`<div class="detail-grid"><div class="detail-box"><label>Включено в корпус</label><div>${inScope} публикаций</div></div><div class="detail-box"><label>Исключено</label><div>${DB.publications.length-inScope} публикации</div></div><div class="detail-box"><label>Материалы</label><div>${DB.materials.length} записей</div></div><div class="detail-box"><label>Слои</label><div>${DB.layers.length} записей</div></div></div><div class="small-note">Причины исключения доступны в карточках публикаций.</div>`;
+ $("recentResults").innerHTML=DB.results.slice(0,7).map(r=>`<tr><td>${relationLink("result",r.publication_id,r.result_id,r.result_id)}</td><td>${publicationLink(r.publication_id)}</td><td>${esc(r.metric_name)}</td><td class="metric">${fmt(r.normalized_value)} ${esc(str(r.normalized_unit))}</td><td>${fmt(r.source_page)}</td></tr>`).join("");
+ $("recentIssues").innerHTML=DB.issues.slice(0,4).map(x=>`<div class="summary-item"><div class="summary-id">${relationLink("issue",x.publication_id,x.issue_id,x.issue_id)}</div><div><div class="summary-title">${esc(x.check_name)}</div><div class="summary-desc">${esc(x.description)}</div></div><div class="summary-meta">${publicationLink(x.publication_id)}</div></div>`).join("");
+}
+function initFilters(){
+ setOptions("pubYear",[...new Set(DB.publications.map(x=>x.year))]);
+ setOptions("matClass",[...new Set(DB.materials.map(x=>x.material_class))]);
+ setOptions("devArch",[...new Set(DB.devices.map(x=>x.architecture))]);
+ setOptions("layerFunction",[...new Set(DB.layers.map(x=>x.layer_function))]);
+ setOptions("measType",[...new Set(DB.measurements.map(x=>x.measurement_type))]);
+ setOptions("resMetric",[...new Set(DB.results.map(x=>x.metric_name))]);
+ setOptions("issueType",[...new Set(DB.issues.map(x=>x.check_name))]);
+}
+function renderPublications(){
+ let q=$("pubQ").value,yr=$("pubYear").value,scope=$("pubScope").value;
+ let rows=DB.publications.filter(x=>matchesTableFocus("publications",x)&&contains(x,q)&&(!yr||String(x.year)===yr)&&(!scope||String(x.in_scope).toLowerCase()===scope));
+ pageShell(rows,"publications","pubRows","pubFoot");
+}
+function renderMaterials(){
+ let q=$("matQ").value,c=$("matClass").value;
+ let rows=DB.materials.filter(x=>matchesTableFocus("materials",x)&&contains(x,q)&&(!c||x.material_class===c));
+ pageShell(rows,"materials","matRows","matFoot");
+}
+function renderDevices(){
+ let q=$("devQ").value,a=$("devArch").value,r=$("devRole").value;
+ let rows=DB.devices.filter(x=>matchesTableFocus("devices",x)&&contains(x,q)&&(!a||x.architecture===a)&&(!r||x.device_role===r));
+ pageShell(rows,"devices","devRows","devFoot");
+}
+function renderLayers(){
+ let q=$("layerQ").value,f=$("layerFunction").value;
+ let rows=DB.layers.filter(x=>matchesTableFocus("layers",x)&&contains(x,q)&&(!f||x.layer_function===f));
+ pageShell(rows,"layers","layerRows","layerFoot");
+}
+function renderMeasurements(){
+ let q=$("measQ").value,t=$("measType").value,c=$("measCert").value;
+ let rows=DB.measurements.filter(x=>matchesTableFocus("measurements",x)&&contains(x,q)&&(!t||x.measurement_type===t)&&(!c||String(x.certified).toLowerCase()===c));
+ pageShell(rows,"measurements","measRows","measFoot");
+}
+function renderResults(){
+ let q=$("resQ").value,m=$("resMetric").value,s=$("resStatus").value,o=$("resOrigin").value;
+ let rows=DB.results.filter(x=>matchesTableFocus("results",x)&&contains(x,q)&&(!m||x.metric_name===m)&&(!s||x.extraction_status===s)&&(!o||x.result_origin===o));
+ pageShell(rows,"results","resRows","resFoot");
+}
+function renderIssues(){
+ let q=$("issueQ").value,t=$("issueType").value;
+ let rows=DB.issues.filter(x=>matchesTableFocus("issues",x)&&contains(x,q)&&(!t||x.check_name===t));
+ const types=DB.issues.reduce((a,x)=>(a[x.check_name]=(a[x.check_name]||0)+1,a),{});
+ $("issueKpis").innerHTML=kpi("Всего замечаний",DB.issues.length,"Строки issues.csv","⚑")+kpi("Типов проверок",Object.keys(types).length,"Различные check_name","✓")+kpi("Публикаций с замечаниями",new Set(DB.issues.map(x=>x.publication_id)).size,"По уникальным publication_id","▤")+kpi("Связаны с записями",DB.issues.filter(x=>!blank(x.record_ids)).length,"Указан record_ids","↔");
+ pageShell(rows,"issues","issueRows","issueFoot");
+}
+function renderSources(){
+ let q=$("srcQ").value,o=$("srcOrigin").value;
+ let rows=DB.results.filter(x=>matchesTableFocus("sources",x)&&contains({result_id:x.result_id,publication_id:x.publication_id,source_page:x.source_page,source_section:x.source_section,source_table:x.source_table,source_figure:x.source_figure,source_fragment:x.source_fragment,result_origin:x.result_origin,cited_publication_id:x.cited_publication_id,extraction_status:x.extraction_status,duplicate_of:x.duplicate_of,note:x.note},q)&&(!o||x.result_origin===o));
+ pageShell(rows,"sources","srcRows","srcFoot");
+}
+
+function resetFilters(page){
+ const ids={publications:["pubQ","pubYear","pubScope"],materials:["matQ","matClass"],devices:["devQ","devArch","devRole"],layers:["layerQ","layerFunction"],measurements:["measQ","measType","measCert"],results:["resQ","resMetric","resStatus","resOrigin"],issues:["issueQ","issueType"],sources:["srcQ","srcOrigin"]};
+ (ids[page]||[]).forEach(id=>$(id).value="");currentPage[page]=1;
+ // Reset both column filters and active sorting (including descending state).
+ delete sortState[page];
+ if(tableFocus?.page===page){tableFocus=null;$("relationNotice").style.display="none";if(location.hash.startsWith("#/"))location.hash="";}
+ ({publications:renderPublications,materials:renderMaterials,devices:renderDevices,layers:renderLayers,measurements:renderMeasurements,results:renderResults,issues:renderIssues,sources:renderSources})[page]();
+}
+let toastTimer;function toast(msg){const el=$("toast");el.textContent=msg;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2400)}
+window.addEventListener("resize",()=>document.querySelectorAll(".page.active .table-wrap table").forEach(table=>{updateTableWidth(table);applyPinnedColumns(table,table.dataset.pageKey);}));
+function init(){
+ initFilters();initDashboard();
+ renderPublications();renderMaterials();renderDevices();renderLayers();renderMeasurements();renderResults();renderIssues();renderSources();
+}
+setDataStatus("waiting","Папка данных не выбрана");
+if(location.hash.startsWith("#/"))applyHashRoute();
+</script>
+</body>
+</html>
